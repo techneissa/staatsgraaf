@@ -4674,8 +4674,8 @@
     "summary": "Benoeming: Martin van Hees wordt Bestuurslid Koninklijke Nederlandse Akademie van Wetenschappen.",
     "source": {
       "source": "src:roo-zbo-export-xml",
-      "retrieved": "2026-09-18",
-      "confidence": "high"
+      "retrieved": "2026-11-29",
+      "confidence": "medium"
     },
     "position": "pos:zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid",
     "organization": "org:zbo-koninklijke-nederlandse-akademie-van-wetenschappen",
@@ -13344,8 +13344,8 @@
     "kind": "appointment",
     "summary": "Benoeming: Hestia Reukema-Gevers wordt Vicevoorzitter Kiesraad.",
     "source": {
-      "source": "src:roo-zbo-export-xml",
-      "retrieved": "2026-09-18",
+      "source": "src:kiesraad-el-boumeshouli",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     },
     "position": "pos:zbo-kiesraad-vicevoorzitter",
@@ -17507,8 +17507,8 @@
     "kind": "appointment",
     "summary": "Benoeming: Mariëtte Hamer wordt Voorzitter Raad voor het Openbaar Bestuur.",
     "source": {
-      "source": "src:rob-hamer",
-      "retrieved": "2026-09-18",
+      "source": "src:rob-vertrek-hamer",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     },
     "position": "pos:voorzitter-rob",
@@ -29670,6 +29670,29 @@
     "id": "change:2026-08-15-appointment-justitiele-ict-organisatie-algemeendirecteur"
   },
   {
+    "date": "2026-08-31",
+    "kind": "departure",
+    "summary": "Martin van Hees vertrekt als Bestuurslid Koninklijke Nederlandse Akademie van Wetenschappen.",
+    "source": {
+      "source": "src:roo-zbo-export-xml",
+      "retrieved": "2026-11-29",
+      "confidence": "medium"
+    },
+    "position": "pos:zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid",
+    "organization": "org:zbo-koninklijke-nederlandse-akademie-van-wetenschappen",
+    "out": {
+      "tenure": "tenure:zbo-koninklijke-nederlandse-akademie-van-wetenschappen-martin-van-hees-bestuurslid",
+      "person": "person:martin-van-hees",
+      "label": "Martin van Hees - Bestuurslid Koninklijke Nederlandse Akademie van Wetenschappen"
+    },
+    "in": {
+      "tenure": null,
+      "person": null,
+      "label": "Geen opvolger bekend"
+    },
+    "id": "change:2026-08-31-departure-zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid"
+  },
+  {
     "date": "2026-09-01",
     "kind": "appointment",
     "summary": "Waarnemend benoemd: Wendy Verkleij-Eimers als Burgemeester van Beverwijk.",
@@ -30036,6 +30059,98 @@
       "label": "Queeny-Aimée Magdalena Rajkowski - Voorzitter Vaste commissie voor Asiel en Migratie"
     },
     "id": "change:2026-09-09-appointment-voorzitter-tweede-kamer-commissie-am"
+  },
+  {
+    "date": "2026-09-30",
+    "kind": "departure",
+    "summary": "Mariëtte Hamer vertrekt als Voorzitter Raad voor het Openbaar Bestuur (afgetreden).",
+    "source": {
+      "source": "src:rob-vertrek-hamer",
+      "retrieved": "2026-11-29",
+      "confidence": "high"
+    },
+    "position": "pos:voorzitter-rob",
+    "organization": "org:raad-voor-het-openbaar-bestuur",
+    "out": {
+      "tenure": "tenure:hamer-voorzitter-rob-2025",
+      "person": "person:mariette-hamer",
+      "label": "Mariëtte Hamer - Voorzitter Raad voor het Openbaar Bestuur"
+    },
+    "in": {
+      "tenure": "tenure:braun-voorzitter-rob-2026",
+      "person": "person:caelesta-braun",
+      "label": "Caelesta Braun - Voorzitter Raad voor het Openbaar Bestuur"
+    },
+    "id": "change:2026-09-30-departure-voorzitter-rob"
+  },
+  {
+    "date": "2026-09-30",
+    "kind": "departure",
+    "summary": "Hestia Reukema-Gevers vertrekt als Vicevoorzitter Kiesraad (einde termijn).",
+    "source": {
+      "source": "src:kiesraad-el-boumeshouli",
+      "retrieved": "2026-11-29",
+      "confidence": "high"
+    },
+    "position": "pos:zbo-kiesraad-vicevoorzitter",
+    "organization": "org:kiesraad",
+    "out": {
+      "tenure": "tenure:zbo-kiesraad-hestia-reukema-gevers-vicevoorzitter",
+      "person": "person:hestia-reukema-gevers",
+      "label": "Hestia Reukema-Gevers - Vicevoorzitter Kiesraad"
+    },
+    "in": {
+      "tenure": null,
+      "person": null,
+      "label": "Geen opvolger bekend"
+    },
+    "id": "change:2026-09-30-departure-zbo-kiesraad-vicevoorzitter"
+  },
+  {
+    "date": "2026-10-01",
+    "kind": "appointment",
+    "summary": "Waarnemend benoemd: Caelesta Braun als Voorzitter Raad voor het Openbaar Bestuur.",
+    "source": {
+      "source": "src:rob-vertrek-hamer",
+      "retrieved": "2026-11-29",
+      "confidence": "high"
+    },
+    "position": "pos:voorzitter-rob",
+    "organization": "org:raad-voor-het-openbaar-bestuur",
+    "out": {
+      "tenure": "tenure:hamer-voorzitter-rob-2025",
+      "person": "person:mariette-hamer",
+      "label": "Mariëtte Hamer - Voorzitter Raad voor het Openbaar Bestuur"
+    },
+    "in": {
+      "tenure": "tenure:braun-voorzitter-rob-2026",
+      "person": "person:caelesta-braun",
+      "label": "Caelesta Braun - Voorzitter Raad voor het Openbaar Bestuur"
+    },
+    "id": "change:2026-10-01-appointment-voorzitter-rob"
+  },
+  {
+    "date": "2026-10-01",
+    "kind": "appointment",
+    "summary": "Benoeming: Mustapha el Boumeshouli wordt Lid Kiesraad.",
+    "source": {
+      "source": "src:stcrt-2026-33837",
+      "retrieved": "2026-11-29",
+      "confidence": "high"
+    },
+    "position": "pos:zbo-kiesraad-lid",
+    "organization": "org:kiesraad",
+    "out": {
+      "tenure": null,
+      "person": null,
+      "label": "Geen voorganger bekend"
+    },
+    "in": {
+      "tenure": "tenure:zbo-kiesraad-mustapha-el-boumeshouli-lid",
+      "person": "person:mustapha-el-boumeshouli",
+      "label": "Mustapha el Boumeshouli - Lid Kiesraad"
+    },
+    "id": "change:2026-10-01-appointment-zbo-kiesraad-lid"
   },
   {
     "date": "2026-10-06",
@@ -30818,5 +30933,51 @@
       "label": "1 vacante zetel"
     },
     "id": "change:2026-11-29-vacancy-procureur-generaal-lid-college"
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "vacancy",
+    "summary": "Vacature: Vicevoorzitter Kiesraad bij Kiesraad heeft één onvervulde zetel.",
+    "source": {
+      "source": "src:roo-zbo-export-xml",
+      "retrieved": "2026-09-18",
+      "confidence": "high"
+    },
+    "position": "pos:zbo-kiesraad-vicevoorzitter",
+    "organization": "org:kiesraad",
+    "out": {
+      "tenure": null,
+      "person": null,
+      "label": "0 van 1 zetels vervuld"
+    },
+    "in": {
+      "tenure": null,
+      "person": null,
+      "label": "1 vacante zetel"
+    },
+    "id": "change:2026-11-29-vacancy-zbo-kiesraad-vicevoorzitter"
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "vacancy",
+    "summary": "Vacature: Bestuurslid Koninklijke Nederlandse Akademie van Wetenschappen bij Koninklijke Nederlandse Akademie van Wetenschappen heeft één onvervulde zetel.",
+    "source": {
+      "source": "src:roo-zbo-export-xml",
+      "retrieved": "2026-09-18",
+      "confidence": "high"
+    },
+    "position": "pos:zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid",
+    "organization": "org:zbo-koninklijke-nederlandse-akademie-van-wetenschappen",
+    "out": {
+      "tenure": null,
+      "person": null,
+      "label": "3 van 4 zetels vervuld"
+    },
+    "in": {
+      "tenure": null,
+      "person": null,
+      "label": "1 vacante zetel"
+    },
+    "id": "change:2026-11-29-vacancy-zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid"
   }
 ]

@@ -18568,6 +18568,17 @@
     "translated": "2026-10-01"
   },
   {
+    "id": "person:caelesta-braun",
+    "field": "description",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "text": "Vice-chair of the Raad voor het Openbaar Bestuur; acting chair since 01-10-2026.",
+    "sourceHash": "dc3bab81af59",
+    "engine": "claude-opus-5-5",
+    "method": "claude-code-session",
+    "translated": "2026-11-29"
+  },
+  {
     "id": "person:calluna-euving",
     "field": "description",
     "language": "en",
@@ -19716,11 +19727,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "Vice-chair of the Kiesraad, appointed in 2023.",
-    "sourceHash": "36dab8aa5847",
-    "engine": "claude-sonnet-5-5",
+    "text": "Member of the Kiesraad from 2018 to 30-09-2026, from 2023 as vice-chair; she completed two terms of appointment.",
+    "sourceHash": "02062dd8c4a7",
+    "engine": "claude-opus-5-5",
     "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "translated": "2026-11-29"
   },
   {
     "id": "person:hidde-derek-heutink",
@@ -20475,11 +20486,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "Board member of Bureau Architectenregister since 01-2019. Urban planner and director at the firm SVP in Amersfoort.",
-    "sourceHash": "321c28157dfe",
-    "engine": "claude-sonnet-5-5",
+    "text": "Board member of Bureau Architectenregister since 01-2019. Urban planner and partner at the firm SVP in Amersfoort since 2008.",
+    "sourceHash": "94f09c4ed3f1",
+    "engine": "claude-opus-5-5",
     "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "translated": "2026-11-29"
   },
   {
     "id": "person:maes-reinier-hugo-van-lanschot",
@@ -20673,11 +20684,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "Chair of the Raad voor het Openbaar Bestuur; the Council of Ministers approved her appointment effective 01-11-2025. Was chair of the SER (2014-2022) and government commissioner for sexual misconduct.",
-    "sourceHash": "f58f60cdd697",
-    "engine": "claude-sonnet-5-5",
+    "text": "Chair of the Raad voor het Openbaar Bestuur from 01-11-2025 until she stepped down as of 01-10-2026, after her election as lead candidate of PRO for the Eerste Kamer. Was chair of the SER (2014-2022) and government commissioner for sexual misconduct.",
+    "sourceHash": "ba96c968596e",
+    "engine": "claude-opus-5-5",
     "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "translated": "2026-11-29"
   },
   {
     "id": "person:marije-lely",
@@ -20838,11 +20849,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "Board member of the Royal Netherlands Academy of Arts and Sciences (KNAW) since 01-09-2020. Professor of ethics at Vrije Universiteit and chair of the Humanities domain.",
-    "sourceHash": "b85e52d79fcf",
-    "engine": "claude-sonnet-5-5",
+    "text": "Board member of the KNAW and chair of its Humanities domain from 01-09-2020 to 31-08-2026; re-elected in 2023. Professor of ethics; dean of Amsterdam University College at his re-election.",
+    "sourceHash": "088556d81add",
+    "engine": "claude-opus-5-5",
     "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "translated": "2026-11-29"
   },
   {
     "id": "person:martina-bijker",
@@ -21085,6 +21096,17 @@
     "engine": "claude-sonnet-5-5",
     "method": "claude-code-session",
     "translated": "2026-10-01"
+  },
+  {
+    "id": "person:mustapha-el-boumeshouli",
+    "field": "description",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "text": "Member of the Kiesraad since 01-10-2026. At his appointment he was director of Social Development at the municipality of Rotterdam.",
+    "sourceHash": "c6c3d305bfdb",
+    "engine": "claude-opus-5-5",
+    "method": "claude-code-session",
+    "translated": "2026-11-29"
   },
   {
     "id": "person:nicole-christina-johanna-maes",

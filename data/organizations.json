@@ -69864,7 +69864,7 @@
     "parent": "org:ministerie-van-defensie",
     "partOf": [],
     "description": "De Inspecteur-Generaal der Krijgsmacht (IGK) adviseert de minister van Defensie over alle zaken die de krijgsmacht raken, doet onderzoek en bemiddelt in individuele zaken. Hij is ook inspecteur voor veteranen en reservisten.",
-    "website": "https://www.defensie.nl/organisatie/bestuursstaf/bijzondere-organisatie-eenheden/igk",
+    "website": "https://www.defensie.nl/defensieonderdelen/bestuursstaf/bijzondere-organisatie-eenheden/igk",
     "established": null,
     "dissolved": null,
     "seatsCount": null,
@@ -70174,7 +70174,7 @@
     "parent": "org:ministerie-van-defensie",
     "partOf": [],
     "description": "De Inspectie Militaire Gezondheidszorg (IMG) is een onafhankelijke toezichthouder binnen het ministerie van Defensie. Zij ziet toe op de kwaliteit van de militaire gezondheidszorg, ook tijdens uitzendingen. Zij valt rechtstreeks onder de secretaris-generaal.",
-    "website": "https://www.defensie.nl/organisatie/bestuursstaf/bijzondere-organisatie-eenheden/img",
+    "website": "https://www.defensie.nl/defensieonderdelen/bestuursstaf/bijzondere-organisatie-eenheden/img",
     "established": null,
     "dissolved": null,
     "seatsCount": null,
@@ -70350,7 +70350,7 @@
     "parent": "org:ministerie-van-defensie",
     "partOf": [],
     "description": "De Inspectie Veiligheid Defensie (IVD) is sinds 2018 een onafhankelijke toezichthouder op de fysieke en sociale veiligheid bij Defensie. Zij doet incident-, thema- en systeemonderzoek.",
-    "website": "https://www.defensie.nl/organisatie/bestuursstaf/bijzondere-organisatie-eenheden/ivd",
+    "website": "https://www.defensie.nl/defensieonderdelen/bestuursstaf/bijzondere-organisatie-eenheden/ivd",
     "established": null,
     "dissolved": null,
     "seatsCount": null,
@@ -71193,7 +71193,7 @@
     "parent": "org:ministerie-van-defensie",
     "partOf": [],
     "description": "De Militaire Inlichtingen- en Veiligheidsdienst (MIVD) is de militaire inlichtingendienst, onderdeel van het ministerie van Defensie en opgericht in 2002. Hij verzamelt militaire inlichtingen over het buitenland, verricht veiligheidsonderzoeken en werkt onder de Wet op de inlichtingen- en veiligheidsdiensten 2017.",
-    "website": "https://www.defensie.nl/organisatie/bestuursstaf/bijzondere-organisatie-eenheden/mivd",
+    "website": "https://www.defensie.nl/defensieonderdelen/bestuursstaf/bijzondere-organisatie-eenheden/mivd",
     "established": null,
     "dissolved": null,
     "seatsCount": null,
@@ -71255,7 +71255,7 @@
     "parent": "org:ministerie-van-defensie",
     "partOf": [],
     "description": "De Militaire Luchtvaart Autoriteit (MLA) is sinds 01-07-2005 een onafhankelijke toezichthouder binnen het ministerie van Defensie. Zij stelt namens de minister regels voor de veiligheid van militaire luchtvaart vast, certificeert personen, materieel en organisaties en ziet toe op naleving.",
-    "website": "https://www.defensie.nl/organisatie/bestuursstaf/bijzondere-organisatie-eenheden/mla",
+    "website": "https://www.defensie.nl/defensieonderdelen/bestuursstaf/bijzondere-organisatie-eenheden/mla",
     "established": null,
     "dissolved": null,
     "seatsCount": null,
@@ -71289,6 +71289,11 @@
       {
         "source": "src:desc-organisaties-overheid-nl-4d67489b",
         "retrieved": "2026-10-16",
+        "confidence": "high"
+      },
+      {
+        "source": "src:stcrt-2005-241-mla",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ],

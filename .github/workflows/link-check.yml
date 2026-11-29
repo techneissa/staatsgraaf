@@ -4,7 +4,9 @@ name: link-check
 # internal href in the built export and every source URL in data/sources.json.
 # It never evades a block: allowlisted hosts are reported as WARN, not FAIL.
 # A FAIL means a source died or moved; the fetcher gets fixed, the fact keeps
-# its source or gets a replacement with a note.
+# its source or gets a replacement with a note. A dead source with no new URL
+# keeps its url and gets an archiveUrl; the checker then reports it as WARN
+# ("dead, archived copy"), not FAIL.
 on:
   schedule:
     # Mondays 04:23 UTC (not on the hour: GitHub delays scheduled runs at the start of the hour).
