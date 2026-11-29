@@ -1322,10 +1322,10 @@
     "seatNumber": null,
     "fractie": "VVD",
     "start": "2022-11-28",
-    "end": null,
+    "end": "2026-11-16",
     "source": {
-      "source": "src:tk-odata-fractiezetelpersonen",
-      "retrieved": "2026-09-17",
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },
@@ -1406,10 +1406,10 @@
     "seatNumber": null,
     "fractie": "PvdD",
     "start": "2026-06-05",
-    "end": null,
+    "end": "2026-11-23",
     "source": {
-      "source": "src:tk-odata-fractiezetelpersonen",
-      "retrieved": "2026-09-17",
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },
@@ -1470,6 +1470,20 @@
     }
   },
   {
+    "id": "membership:tweede-kamer-deborah-debbie-mathijsen",
+    "organization": "org:tweede-kamer",
+    "person": "person:deborah-debbie-mathijsen",
+    "seatNumber": null,
+    "fractie": "PvdD",
+    "start": "2026-11-24",
+    "end": null,
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-11-29",
+      "confidence": "high"
+    }
+  },
+  {
     "id": "membership:tweede-kamer-diederik-thomas-boomsma",
     "organization": "org:tweede-kamer",
     "person": "person:diederik-thomas-boomsma",
@@ -1480,6 +1494,20 @@
     "source": {
       "source": "src:tk-odata-fractiezetelpersonen",
       "retrieved": "2026-09-17",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "membership:tweede-kamer-dieke-annemiek-van-groningen",
+    "organization": "org:tweede-kamer",
+    "person": "person:dieke-annemiek-van-groningen",
+    "seatNumber": null,
+    "fractie": "VVD",
+    "start": "2026-11-17",
+    "end": null,
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },
@@ -1924,10 +1952,10 @@
     "seatNumber": null,
     "fractie": "FVD",
     "start": "2026-09-01",
-    "end": null,
+    "end": "2026-11-25",
     "source": {
-      "source": "src:tk-odata-fractiezetelpersonen",
-      "retrieved": "2026-09-17",
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },
@@ -2264,6 +2292,20 @@
     "source": {
       "source": "src:tk-odata-fractiezetelpersonen",
       "retrieved": "2026-09-17",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "membership:tweede-kamer-lidewij-guinevere-de-vos",
+    "organization": "org:tweede-kamer",
+    "person": "person:lidewij-guinevere-de-vos",
+    "seatNumber": null,
+    "fractie": "FVD",
+    "start": "2026-11-26",
+    "end": null,
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },

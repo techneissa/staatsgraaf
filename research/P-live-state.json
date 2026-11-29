@@ -1,16 +1,16 @@
 {
   "bewindspersonen": {
     "cabinetSlug": "kabinet-jetten",
-    "lastRun": "2026-11-25T19:12:06.663Z",
+    "lastRun": "2026-11-29T16:58:11.939Z",
     "slugsHash": null
   },
   "decentral": {
     "commissarissen": {
-      "lastAttempt": "2026-11-25T19:12:06.663Z",
+      "lastAttempt": "2026-11-29T16:58:11.939Z",
       "lastCounts": {
         "items": 12
       },
-      "lastRun": "2026-11-25T19:12:06.663Z",
+      "lastRun": "2026-11-29T16:58:11.939Z",
       "pendingGuard": null,
       "pendingRetry": false
     },
@@ -361,13 +361,13 @@
         "gm1992": "org:gemeente-voorne-aan-zee"
       },
       "holdersBootstrapped": "2026-10-06",
-      "lastAttempt": "2026-11-25T19:12:06.663Z",
+      "lastAttempt": "2026-11-29T16:58:11.939Z",
       "lastCounts": {
         "cbs": 342,
         "register": 342,
         "tooi": 342
       },
-      "lastRun": "2026-11-25T19:12:06.663Z",
+      "lastRun": "2026-11-29T16:58:11.939Z",
       "names": {
         "gm0014": "Groningen",
         "gm0034": "Almere",
@@ -732,13 +732,13 @@
         "pv31": "org:provincie-limburg"
       },
       "holdersBootstrapped": "2026-10-06",
-      "lastAttempt": "2026-11-25T19:12:06.663Z",
+      "lastAttempt": "2026-11-29T16:58:11.939Z",
       "lastCounts": {
         "cbs": 12,
         "register": 12,
         "tooi": 12
       },
-      "lastRun": "2026-11-25T19:12:06.663Z",
+      "lastRun": "2026-11-29T16:58:11.939Z",
       "names": {
         "pv20": "Groningen",
         "pv21": "Fryslân",
@@ -782,13 +782,13 @@
         "ws0665": "org:waterschap-limburg"
       },
       "holdersBootstrapped": "2026-10-06",
-      "lastAttempt": "2026-11-25T19:12:06.663Z",
+      "lastAttempt": "2026-11-29T16:58:11.939Z",
       "lastCounts": {
         "cbs": null,
         "register": 21,
         "tooi": 21
       },
-      "lastRun": "2026-11-25T19:12:06.663Z",
+      "lastRun": "2026-11-29T16:58:11.939Z",
       "names": {
         "ws0152": "Rijn en IJssel",
         "ws0155": "Amstel, Gooi en Vecht",
@@ -829,7 +829,7 @@
       "fracties": "0c1a14c56c26b6052121358d62eda103f1045bf4e4a06bcc0e2bf3a6ff07dd26",
       "mutaties": "18011dbde2e6953e03db4f58422a8e59066b7046ce6d84a8c96950819d87a555"
     },
-    "lastFullRun": "2026-11-25T19:12:06.663Z"
+    "lastFullRun": "2026-11-29T16:58:11.939Z"
   },
   "electionDates": {
     "gaps": [
@@ -986,27 +986,24 @@
     ]
   },
   "lastRun": {
-    "at": "2026-11-25T19:12:06.663Z",
-    "outcome": "stopped-by-guard"
+    "at": "2026-11-29T16:58:11.939Z",
+    "outcome": "updated"
   },
   "news": {
-    "lastRun": "2026-11-25T19:12:06.663Z",
+    "lastRun": "2026-11-29T16:58:11.939Z",
     "sitemapLastmod": null
   },
   "note": "State of `bun run live` (ADR 0024). Cursors are Tweede Kamer ApiGewijzigdOp values; personMap maps a Tweede Kamer Persoon.Id to a person id in data/people.json. Written by the pipeline, not by hand.",
   "tk": {
     "cursors": {
       "fractie": "2026-06-23T07:15:12.2663106Z",
-      "fzp": "2026-09-02T13:39:19.6078662Z",
+      "fzp": "2026-11-25T23:00:18.3502617Z",
       "presidium": "2026-08-25T07:42:19.8423017Z",
-      "vacature": "2026-09-02T13:39:18.4481246Z"
+      "vacature": "2026-11-24T10:16:23.9912165Z"
     },
     "lastCounts": null,
-    "lastFullRun": "2026-11-17T07:49:18.021Z",
-    "pendingGuard": [
-      "seat-total: 149 actieve zetels (met 0 recente vacatures), verwacht 150",
-      "fractie-count: FVD: 6 actieve leden, Fractie.AantalZetels 7"
-    ],
+    "lastFullRun": "2026-11-29T16:58:11.939Z",
+    "pendingGuard": null,
     "personMap": {
       "0004fa63-2652-43fe-9866-4130ca4652d8": "person:maikel-christiaan-hendrikus-boon",
       "0079c245-1bd8-45fb-8cb8-afa4b7bc5d36": "person:heera-liza-olga-dijk",
@@ -1021,6 +1018,7 @@
       "0d036fcf-a456-4798-9b76-3f44eb74a451": "person:jesse-feras-klaver",
       "0ea8e29d-3bfe-4982-8594-9350b527d553": "person:sandra-mariet-beckerman",
       "0f5bdaad-ea3e-4d01-a85f-46010d9fb514": "person:rachel-francis-van-meetelen",
+      "0fa85a58-19e2-4a9e-8d13-0c2bf8ec38da": "person:lidewij-guinevere-de-vos",
       "10c4f889-d7de-48bb-a0b7-9a7125f1fc98": "person:anna-naomi-lammers",
       "12d92cdf-9eb4-4e5c-8d1b-b2fa2b00a8ab": "person:ulas-irfan-kose",
       "13d5095e-c5df-4cbb-a2f4-c0bb142e9397": "person:rudolf-verkuijlen",
@@ -1029,6 +1027,7 @@
       "1a02adff-bc47-4d06-bc1e-fec2d3ed193d": "person:simon-ceulemans",
       "1b823081-5a38-41cf-9d21-63a635df7b06": "person:johanna-maria-zwinkels",
       "1c16919b-5c3f-486c-9cc7-bdd00e29e9a4": "person:esther-ouwehand",
+      "1de8bdc0-4c69-446c-a3e4-25a8e80ee251": "person:deborah-debbie-mathijsen",
       "1ee767b9-67f3-47e5-9e28-045da1c37b05": "person:inge-van-dijk",
       "209ce05e-66ee-4999-928c-00f152b40ead": "person:ismail-el-abassi",
       "21674d1a-d86e-46e4-bff5-7cc3e4c7d270": "person:jan-albert-struijs",
@@ -1115,6 +1114,7 @@
       "a8ec9ff1-6a91-4063-9a8d-c3af07a11a0d": "person:ahlam-oualhadj",
       "a962ffcb-a300-45e1-8850-70c7173c233e": "person:bente-becker",
       "a9b2e7ac-3f50-4f60-bea6-4d78d3d2aefa": "person:judith-gerarda-lambertina-maria-buhler",
+      "afc7a846-0edb-4172-a6ac-f924caf1b69b": "person:dieke-annemiek-van-groningen",
       "b29c0e00-7ac2-4c28-ab4f-8fceb156337b": "person:cornelia-maria-van-brenk",
       "b41b2403-9f06-4d55-adc5-b0777373ca7e": "person:caroline-ann-maria-van-der-plas",
       "b4bbefe3-6926-4d81-b8a4-b1bb6ae2e3c6": "person:jeremy-mooiman",

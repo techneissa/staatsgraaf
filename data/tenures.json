@@ -8857,16 +8857,16 @@
     "position": "pos:fractievoorzitter-pvdd",
     "seat": null,
     "start": "2026-06-05",
-    "end": null,
+    "end": "2026-11-23",
     "acting": false,
     "entryMode": "gekozen",
     "appointedBy": null,
     "predecessor": "tenure:fvp-fractievoorzitter-pvdd-esther-ouwehand-20231026",
-    "successor": null,
+    "successor": "tenure:fvp-fractievoorzitter-pvdd-ines-kostic-20261124",
     "endReason": null,
     "source": {
-      "source": "src:tk-odata-fractiezetelpersoon",
-      "retrieved": "2026-09-18",
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },
@@ -8886,6 +8886,25 @@
     "source": {
       "source": "src:tk-odata-fractiezetelpersoon",
       "retrieved": "2026-09-18",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "tenure:fvp-fractievoorzitter-pvdd-ines-kostic-20261124",
+    "person": "person:ines-kostic",
+    "position": "pos:fractievoorzitter-pvdd",
+    "seat": null,
+    "start": "2026-11-24",
+    "end": null,
+    "acting": false,
+    "entryMode": "gekozen",
+    "appointedBy": null,
+    "predecessor": "tenure:fvp-fractievoorzitter-pvdd-christine-teunissen-20260605",
+    "successor": null,
+    "endReason": null,
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },

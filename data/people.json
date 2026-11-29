@@ -3060,6 +3060,11 @@
         "source": "src:desc-nl-wikipedia-org-6a4d16f8",
         "retrieved": "2026-10-01",
         "confidence": "medium"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-11-17",
+        "confidence": "high"
       }
     ]
   },
@@ -4197,6 +4202,11 @@
         "source": "src:desc-nl-wikipedia-org-dbc5a085",
         "retrieved": "2026-10-01",
         "confidence": "medium"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-11-17",
+        "confidence": "high"
       }
     ]
   },
@@ -5133,6 +5143,23 @@
     ]
   },
   {
+    "id": "person:deborah-debbie-mathijsen",
+    "slug": "deborah-debbie-mathijsen",
+    "name": "Deborah Debbie Mathijsen",
+    "aliases": [
+      "Debbie Mathijsen",
+      "D.D. Debbie Mathijsen"
+    ],
+    "birthDate": "1983-07-26",
+    "sources": [
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-11-29",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
     "id": "person:derk-alssema",
     "slug": "derk-alssema",
     "name": "Derk Alssema",
@@ -5266,6 +5293,23 @@
         "source": "src:desc-nl-wikipedia-org-ac591892",
         "retrieved": "2026-10-01",
         "confidence": "medium"
+      }
+    ]
+  },
+  {
+    "id": "person:dieke-annemiek-van-groningen",
+    "slug": "dieke-annemiek-van-groningen",
+    "name": "Dieke Annemiek van Groningen",
+    "aliases": [
+      "Dieke van Groningen",
+      "D.A. Annemiek van Groningen"
+    ],
+    "birthDate": "1979-10-19",
+    "sources": [
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-11-29",
+        "confidence": "high"
       }
     ]
   },
@@ -11858,6 +11902,11 @@
         "source": "src:desc-nl-wikipedia-org-21afe281",
         "retrieved": "2026-10-01",
         "confidence": "medium"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-11-17",
+        "confidence": "high"
       }
     ]
   },
@@ -12128,6 +12177,11 @@
         "source": "src:desc-nl-wikipedia-org-90debb02",
         "retrieved": "2026-10-01",
         "confidence": "medium"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-11-29",
+        "confidence": "high"
       }
     ]
   },
@@ -16349,6 +16403,11 @@
         "source": "src:commons-c36cc466",
         "retrieved": "2026-09-18",
         "confidence": "medium"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-11-29",
+        "confidence": "high"
       }
     ]
   },

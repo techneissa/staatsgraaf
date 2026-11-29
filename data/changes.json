@@ -29260,8 +29260,8 @@
     "kind": "appointment",
     "summary": "Benoeming: Christine Teunissen wordt Fractievoorzitter Partij voor de Dieren.",
     "source": {
-      "source": "src:tk-odata-fractiezetelpersoon",
-      "retrieved": "2026-09-18",
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     },
     "position": "pos:fractievoorzitter-pvdd",
@@ -30751,7 +30751,53 @@
     "id": "change:2026-11-10-departure-burgemeester-dantumadiel"
   },
   {
-    "date": "2026-11-25",
+    "date": "2026-11-23",
+    "kind": "departure",
+    "summary": "Christine Teunissen vertrekt als Fractievoorzitter Partij voor de Dieren.",
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-11-29",
+      "confidence": "high"
+    },
+    "position": "pos:fractievoorzitter-pvdd",
+    "organization": "org:tweede-kamer",
+    "out": {
+      "tenure": "tenure:fvp-fractievoorzitter-pvdd-christine-teunissen-20260605",
+      "person": "person:christine-teunissen",
+      "label": "Christine Teunissen - Fractievoorzitter Partij voor de Dieren"
+    },
+    "in": {
+      "tenure": "tenure:fvp-fractievoorzitter-pvdd-ines-kostic-20261124",
+      "person": "person:ines-kostic",
+      "label": "Ines Kostić - Fractievoorzitter Partij voor de Dieren"
+    },
+    "id": "change:2026-11-23-departure-fractievoorzitter-pvdd"
+  },
+  {
+    "date": "2026-11-24",
+    "kind": "appointment",
+    "summary": "Benoeming: Ines Kostić wordt Fractievoorzitter Partij voor de Dieren.",
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-11-29",
+      "confidence": "high"
+    },
+    "position": "pos:fractievoorzitter-pvdd",
+    "organization": "org:tweede-kamer",
+    "out": {
+      "tenure": "tenure:fvp-fractievoorzitter-pvdd-christine-teunissen-20260605",
+      "person": "person:christine-teunissen",
+      "label": "Christine Teunissen - Fractievoorzitter Partij voor de Dieren"
+    },
+    "in": {
+      "tenure": "tenure:fvp-fractievoorzitter-pvdd-ines-kostic-20261124",
+      "person": "person:ines-kostic",
+      "label": "Ines Kostić - Fractievoorzitter Partij voor de Dieren"
+    },
+    "id": "change:2026-11-24-appointment-fractievoorzitter-pvdd"
+  },
+  {
+    "date": "2026-11-29",
     "kind": "vacancy",
     "summary": "Vacature: Procureur-generaal (lid van het College van procureurs-generaal) bij Openbaar Ministerie heeft één onvervulde zetel.",
     "source": {
@@ -30771,6 +30817,6 @@
       "person": null,
       "label": "1 vacante zetel"
     },
-    "id": "change:2026-11-25-vacancy-procureur-generaal-lid-college"
+    "id": "change:2026-11-29-vacancy-procureur-generaal-lid-college"
   }
 ]

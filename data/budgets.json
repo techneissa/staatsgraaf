@@ -92,10 +92,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 117087,
+      "spendingBudget": 122000,
       "spendingActual": null,
-      "revenue": 10084,
-      "net": 107003,
+      "revenue": 14423,
+      "net": 107577,
       "nonprofit": null
     },
     "previous": {
@@ -109,12 +109,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -131,17 +126,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 117087,
+      "spendingBudget": 122000,
       "spendingActual": null,
-      "revenue": 10084,
-      "net": 107003,
+      "revenue": 14423,
+      "net": 107577,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -244,10 +239,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 14567828,
+      "spendingBudget": 14431473,
       "spendingActual": null,
-      "revenue": 2903308,
-      "net": 11664520,
+      "revenue": 2926303,
+      "net": 11505170,
       "nonprofit": null
     },
     "previous": {
@@ -261,12 +256,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -283,17 +273,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 14567828,
+      "spendingBudget": 14431473,
       "spendingActual": null,
-      "revenue": 2903308,
-      "net": 11664520,
+      "revenue": 2926303,
+      "net": 11505170,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -396,10 +386,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 20860245,
+      "spendingBudget": 20901369,
       "spendingActual": null,
-      "revenue": 4727008,
-      "net": 16133237,
+      "revenue": 4775404,
+      "net": 16125965,
       "nonprofit": null
     },
     "previous": {
@@ -413,12 +403,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -435,17 +420,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 20860245,
+      "spendingBudget": 20901369,
       "spendingActual": null,
-      "revenue": 4727008,
-      "net": 16133237,
+      "revenue": 4775404,
+      "net": 16125965,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -548,10 +533,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 23335562,
+      "spendingBudget": 23369570,
       "spendingActual": null,
-      "revenue": 436549,
-      "net": 22899013,
+      "revenue": 455348,
+      "net": 22914222,
       "nonprofit": null
     },
     "previous": {
@@ -565,12 +550,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -587,17 +567,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 23335562,
+      "spendingBudget": 23369570,
       "spendingActual": null,
-      "revenue": 436549,
-      "net": 22899013,
+      "revenue": 455348,
+      "net": 22914222,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -700,10 +680,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 16450153,
+      "spendingBudget": 17019219,
       "spendingActual": null,
-      "revenue": 3366677,
-      "net": 13083476,
+      "revenue": 3681720,
+      "net": 13337499,
       "nonprofit": null
     },
     "previous": {
@@ -717,12 +697,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -739,17 +714,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 16450153,
+      "spendingBudget": 17019219,
       "spendingActual": null,
-      "revenue": 3366677,
-      "net": 13083476,
+      "revenue": 3681720,
+      "net": 13337499,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -852,10 +827,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 57094502,
+      "spendingBudget": 57215398,
       "spendingActual": null,
-      "revenue": 333442495,
-      "net": -276347993,
+      "revenue": 332845317,
+      "net": -275629919,
       "nonprofit": null
     },
     "previous": {
@@ -869,12 +844,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -891,17 +861,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 57094502,
+      "spendingBudget": 57215398,
       "spendingActual": null,
-      "revenue": 333442495,
-      "net": -276347993,
+      "revenue": 332845317,
+      "net": -275629919,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -1004,10 +974,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 4100475,
+      "spendingBudget": 3886747,
       "spendingActual": null,
-      "revenue": 611638,
-      "net": 3488837,
+      "revenue": 642348,
+      "net": 3244399,
       "nonprofit": null
     },
     "previous": {
@@ -1021,12 +991,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -1043,17 +1008,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 4100475,
+      "spendingBudget": 3886747,
       "spendingActual": null,
-      "revenue": 611638,
-      "net": 3488837,
+      "revenue": 642348,
+      "net": 3244399,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -1156,10 +1121,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 27695414,
+      "spendingBudget": 27653081,
       "spendingActual": null,
-      "revenue": 1897190,
-      "net": 25798224,
+      "revenue": 1989770,
+      "net": 25663311,
       "nonprofit": null
     },
     "previous": {
@@ -1173,12 +1138,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -1195,17 +1155,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 27695414,
+      "spendingBudget": 27653081,
       "spendingActual": null,
-      "revenue": 1897190,
-      "net": 25798224,
+      "revenue": 1989770,
+      "net": 25663311,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -1278,10 +1238,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 3351893,
+      "spendingBudget": 3081537,
       "spendingActual": null,
-      "revenue": 230620,
-      "net": 3121273,
+      "revenue": 226886,
+      "net": 2854651,
       "nonprofit": null
     },
     "previous": {
@@ -1295,12 +1255,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -1317,17 +1272,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 3351893,
+      "spendingBudget": 3081537,
       "spendingActual": null,
-      "revenue": 230620,
-      "net": 3121273,
+      "revenue": 226886,
+      "net": 2854651,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -1430,10 +1385,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 60169270,
+      "spendingBudget": 60015630,
       "spendingActual": null,
-      "revenue": 2515903,
-      "net": 57653367,
+      "revenue": 2469040,
+      "net": 57546590,
       "nonprofit": null
     },
     "previous": {
@@ -1447,12 +1402,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -1469,17 +1419,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 60169270,
+      "spendingBudget": 60015630,
       "spendingActual": null,
-      "revenue": 2515903,
-      "net": 57653367,
+      "revenue": 2469040,
+      "net": 57546590,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -1582,10 +1532,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 66431755,
+      "spendingBudget": 66593445,
       "spendingActual": null,
-      "revenue": 2688680,
-      "net": 63743075,
+      "revenue": 2652073,
+      "net": 63941372,
       "nonprofit": null
     },
     "previous": {
@@ -1599,12 +1549,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -1621,17 +1566,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 66431755,
+      "spendingBudget": 66593445,
       "spendingActual": null,
-      "revenue": 2688680,
-      "net": 63743075,
+      "revenue": 2652073,
+      "net": 63941372,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
@@ -1734,10 +1679,10 @@
     "fiscalYear": 2026,
     "unit": "EUR x 1,000",
     "current": {
-      "spendingBudget": 38527780,
+      "spendingBudget": 38413679,
       "spendingActual": null,
-      "revenue": 968501,
-      "net": 37559279,
+      "revenue": 1056060,
+      "net": 37357619,
       "nonprofit": null
     },
     "previous": {
@@ -1751,12 +1696,7 @@
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
-        "confidence": "high"
-      },
-      {
-        "source": "src:rijksfinancien-mjn-2027-bijlage-2",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -1773,17 +1713,17 @@
       "nonprofit": null
     },
     "previous": {
-      "spendingBudget": 38527780,
+      "spendingBudget": 38413679,
       "spendingActual": null,
-      "revenue": 968501,
-      "net": 37559279,
+      "revenue": 1056060,
+      "net": 37357619,
       "nonprofit": null
     },
     "history": [],
     "sources": [
       {
         "source": "src:rijksfinancien-begrotingsstaten-2013-2027",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       },
       {
