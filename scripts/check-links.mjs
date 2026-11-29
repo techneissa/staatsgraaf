@@ -16,6 +16,7 @@
 //   node scripts/check-links.mjs --help
 //   node scripts/check-links.mjs --internal-only
 //   node scripts/check-links.mjs --external-only --limit 40
+//   node scripts/check-links.mjs --external-only --ids src:rob-hamer,src:rekenkamer-organisatie
 //   node scripts/check-links.mjs --report research/qa/link-check.md
 //   node scripts/check-links.mjs --json          # full result as JSON on stdout
 
@@ -87,6 +88,7 @@ function parseArgs(argv) {
     json: false,
     report: null,
     limit: null,
+    ids: null,
     concurrency: 8,
     timeout: 9000,
     delay: 300,
@@ -100,6 +102,7 @@ function parseArgs(argv) {
     else if (a === "--json") opts.json = true;
     else if (a === "--report") opts.report = argv[++i];
     else if (a === "--limit") opts.limit = Number(argv[++i]);
+    else if (a === "--ids") opts.ids = new Set(argv[++i].split(",").map((id) => id.trim()).filter(Boolean));
     else if (a === "--concurrency") opts.concurrency = Number(argv[++i]);
     else if (a === "--timeout") opts.timeout = Number(argv[++i]);
     else if (a === "--delay") opts.delay = Number(argv[++i]);
@@ -118,12 +121,16 @@ Options:
       --internal-only   only scan web/out internal href/src
       --external-only   only check data/sources.json source URLs
       --limit <n>       cap the number of external URLs (for dry runs)
+      --ids <a,b,...>   only check the source URLs of these source ids
       --concurrency <n> concurrent hosts for external checks (default 8)
       --timeout <ms>    per-request timeout (default 9000)
       --delay <ms>      delay between requests to the same host (default 300)
       --json            print the full result object as JSON to stdout
       --report <path>   write a markdown report to this path
       --commands <str>  literal commands line(s) to record in the report
+
+A dead URL (404, 410 or DNS failure) is a FAIL, unless its source record has an
+archiveUrl: then it is a WARN ("dead, archived copy") and the fact keeps its source.
 
 Exit code is 0 when there is no FAIL, 1 when any FAIL is present.
 `;
@@ -320,7 +327,7 @@ async function fetchOnce(url, timeoutMs) {
   }
 }
 
-function classify(rec, result, allowHost, allowId) {
+export function classify(rec, result, allowHost = false, allowId = false) {
   const allowlisted = allowHost || allowId;
   const reason = allowHost
     ? ALLOW_HOSTS.get(rec.host)
@@ -341,8 +348,9 @@ function classify(rec, result, allowHost, allowId) {
   if (result.status === 0) {
     const code = result.error || "unknown";
     const dns = /ENOTFOUND|EAI_AGAIN|EAI_FAIL|ENODATA/i.test(code);
-    if (dns && !allowlisted) return { level: "FAIL", reason: `DNS failure (${code})` };
-    if (dns) return { level: "WARN", reason: `DNS failure (${code}); host allowlisted` };
+    if (dns && allowlisted) return { level: "WARN", reason: `DNS failure (${code}); host allowlisted` };
+    if (dns && rec.archiveUrl) return { level: "WARN", reason: `dead, archived copy: DNS failure (${code})` };
+    if (dns) return { level: "FAIL", reason: `DNS failure (${code})` };
     return { level: "WARN", reason: `unreachable (${code})${allowlisted ? "; host allowlisted" : ""}` };
   }
   if ([401, 402, 403].includes(result.status)) {
@@ -353,6 +361,7 @@ function classify(rec, result, allowHost, allowId) {
   }
   if (result.status === 404 || result.status === 410) {
     if (allowlisted) return { level: "WARN", reason: `dead HTTP ${result.status}; host allowlisted` };
+    if (rec.archiveUrl) return { level: "WARN", reason: `dead, archived copy: HTTP ${result.status}` };
     return { level: "FAIL", reason: `dead HTTP ${result.status}` };
   }
   if (result.status === 429) {
@@ -388,7 +397,8 @@ async function checkRecord(rec, timeoutMs) {
 
 async function runExternal(opts) {
   const { totalRecords, list } = loadSources();
-  const targets = opts.limit ? list.slice(0, opts.limit) : list;
+  const selected = opts.ids ? list.filter((rec) => rec.ids.some((id) => opts.ids.has(id))) : list;
+  const targets = opts.limit ? selected.slice(0, opts.limit) : selected;
 
   const byHost = new Map();
   for (const rec of targets) {
@@ -496,7 +506,7 @@ function buildGaps(internal, external) {
   if (external) {
     const blockedHosts = new Map();
     for (const r of external.results) {
-      if (r.level === "WARN" && /blocked|unreachable|DNS|rate-limited|server error|non-200/.test(r.reason || "")) {
+      if (r.level === "WARN" && !r.reason?.startsWith("dead, archived copy") && /blocked|unreachable|DNS|rate-limited|server error|non-200/.test(r.reason || "")) {
         if (!blockedHosts.has(r.host)) blockedHosts.set(r.host, []);
         blockedHosts.get(r.host).push(r);
       }
@@ -618,7 +628,7 @@ function renderReport({ internal, external, opts, startedAt }) {
   lines.push(
     "Method: one HTTPS GET per distinct URL, browser User-Agent, redirects followed, no cookies, no retry, per-request timeout " +
       `${opts.timeout} ms, at most ${opts.concurrency} hosts in flight, ${opts.delay} ms between requests to the same host. ` +
-      "Blocks were respected, never evaded. 403/401/402 is a block (WARN), a 404 or DNS failure is FAIL (unless the host is allowlisted).",
+      "Blocks were respected, never evaded. 403/401/402 is a block (WARN), a 404 or DNS failure is FAIL (unless the host is allowlisted, or the record has an archiveUrl: then WARN, dead, archived copy).",
   );
   lines.push("");
   lines.push("### FAIL");
@@ -728,7 +738,9 @@ async function main() {
   process.exit(fails + internalFail > 0 ? 1 : 0);
 }
 
-main().catch((err) => {
-  console.error(`check-links: ${err.message}`);
-  process.exit(2);
-});
+if (import.meta.main) {
+  main().catch((err) => {
+    console.error(`check-links: ${err.message}`);
+    process.exit(2);
+  });
+}

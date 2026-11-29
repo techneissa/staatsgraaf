@@ -35583,6 +35583,11 @@
         "source": "src:rob-over",
         "retrieved": "2026-09-18",
         "confidence": "high"
+      },
+      {
+        "source": "src:rob-vertrek-hamer",
+        "retrieved": "2026-11-29",
+        "confidence": "high"
       }
     ],
     "aliases": [
@@ -46529,7 +46534,7 @@
     "fillMethod": null,
     "entryModes": [],
     "termLengthMonths": null,
-    "seatsCount": 4,
+    "seatsCount": 5,
     "legalBasis": {
       "label": "Kaderwet zelfstandige bestuursorganen",
       "url": "https://wetten.overheid.nl/BWBR0020495"
@@ -46539,6 +46544,11 @@
       {
         "source": "src:roo-zbo-export-xml",
         "retrieved": "2026-09-18",
+        "confidence": "high"
+      },
+      {
+        "source": "src:kiesraad-leden",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ],

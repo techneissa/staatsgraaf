@@ -19,6 +19,25 @@
     }
   },
   {
+    "id": "tenure:braun-voorzitter-rob-2026",
+    "person": "person:caelesta-braun",
+    "position": "pos:voorzitter-rob",
+    "seat": null,
+    "start": "2026-10-01",
+    "end": null,
+    "acting": true,
+    "entryMode": "waarnemend",
+    "appointedBy": null,
+    "predecessor": "tenure:hamer-voorzitter-rob-2025",
+    "successor": null,
+    "endReason": null,
+    "source": {
+      "source": "src:rob-vertrek-hamer",
+      "retrieved": "2026-11-29",
+      "confidence": "high"
+    }
+  },
+  {
     "id": "tenure:buma-vice-president-raad-van-state-2026",
     "person": "person:sybrand-van-haersma-buma",
     "position": "pos:vice-president-raad-van-state",
@@ -9350,14 +9369,16 @@
     "person": "person:mariette-hamer",
     "position": "pos:voorzitter-rob",
     "start": "2025-11-01",
-    "end": null,
+    "end": "2026-09-30",
     "acting": false,
     "entryMode": "benoemd-bij-kb",
     "source": {
-      "source": "src:rob-hamer",
-      "retrieved": "2026-09-18",
+      "source": "src:rob-vertrek-hamer",
+      "retrieved": "2026-11-29",
       "confidence": "high"
-    }
+    },
+    "endReason": "aftreden",
+    "successor": "tenure:braun-voorzitter-rob-2026"
   },
   {
     "id": "tenure:hasekamp-directeur-cpb-2020",
@@ -32430,16 +32451,16 @@
     "position": "pos:zbo-kiesraad-vicevoorzitter",
     "seat": null,
     "start": "2024-06-28",
-    "end": null,
+    "end": "2026-09-30",
     "acting": false,
     "entryMode": "benoemd",
     "appointedBy": null,
     "predecessor": null,
     "successor": null,
-    "endReason": null,
+    "endReason": "einde-termijn",
     "source": {
-      "source": "src:roo-zbo-export-xml",
-      "retrieved": "2026-09-18",
+      "source": "src:kiesraad-el-boumeshouli",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },
@@ -32478,6 +32499,25 @@
     "source": {
       "source": "src:roo-zbo-export-xml",
       "retrieved": "2026-09-18",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "tenure:zbo-kiesraad-mustapha-el-boumeshouli-lid",
+    "person": "person:mustapha-el-boumeshouli",
+    "position": "pos:zbo-kiesraad-lid",
+    "seat": null,
+    "start": "2026-10-01",
+    "end": null,
+    "acting": false,
+    "entryMode": "benoemd-bij-kb",
+    "appointedBy": null,
+    "predecessor": null,
+    "successor": null,
+    "endReason": null,
+    "source": {
+      "source": "src:stcrt-2026-33837",
+      "retrieved": "2026-11-29",
       "confidence": "high"
     }
   },
@@ -32563,7 +32603,7 @@
     "position": "pos:zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid",
     "seat": null,
     "start": "2020-09-01",
-    "end": null,
+    "end": "2026-08-31",
     "acting": false,
     "entryMode": "benoemd",
     "appointedBy": null,
@@ -32572,8 +32612,8 @@
     "endReason": null,
     "source": {
       "source": "src:roo-zbo-export-xml",
-      "retrieved": "2026-09-18",
-      "confidence": "high"
+      "retrieved": "2026-11-29",
+      "confidence": "medium"
     }
   },
   {

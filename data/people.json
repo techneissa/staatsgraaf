@@ -3640,6 +3640,27 @@
     ]
   },
   {
+    "id": "person:caelesta-braun",
+    "slug": "caelesta-braun",
+    "name": "Caelesta Braun",
+    "aliases": [
+      "Caelesta Braun"
+    ],
+    "portrait": null,
+    "birthDate": null,
+    "party": null,
+    "wikipedia": null,
+    "wikidata": null,
+    "description": "Vicevoorzitter van de Raad voor het Openbaar Bestuur; sinds 01-10-2026 waarnemend voorzitter.",
+    "sources": [
+      {
+        "source": "src:rob-vertrek-hamer",
+        "retrieved": "2026-11-29",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
     "id": "person:calluna-euving",
     "slug": "calluna-euving",
     "name": "Calluna Euving",
@@ -11552,7 +11573,7 @@
     "party": null,
     "wikipedia": null,
     "wikidata": null,
-    "description": "Vicevoorzitter van de Kiesraad, benoemd in 2023.",
+    "description": "Was van 2018 tot 30-09-2026 lid van de Kiesraad, vanaf 2023 als vicevoorzitter; zij maakte twee benoemingstermijnen vol.",
     "sources": [
       {
         "source": "src:roo-zbo-export-xml",
@@ -11562,6 +11583,11 @@
       {
         "source": "src:desc-kiesraad-nl-8f7adfd2",
         "retrieved": "2026-10-01",
+        "confidence": "high"
+      },
+      {
+        "source": "src:kiesraad-el-boumeshouli",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
@@ -17214,7 +17240,7 @@
     "party": null,
     "wikipedia": null,
     "wikidata": null,
-    "description": "Bestuurslid van Bureau Architectenregister sinds 01-2019. Stedenbouwkundige en directeur van bureau SVP in Amersfoort.",
+    "description": "Bestuurslid van Bureau Architectenregister sinds 01-2019. Stedenbouwkundige en sinds 2008 partner bij bureau SVP in Amersfoort.",
     "sources": [
       {
         "source": "src:roo-zbo-export-xml",
@@ -18375,12 +18401,17 @@
         "source": "src:desc-rijksoverheid-nl-e710c4e9",
         "retrieved": "2026-10-01",
         "confidence": "high"
+      },
+      {
+        "source": "src:rob-vertrek-hamer",
+        "retrieved": "2026-11-29",
+        "confidence": "high"
       }
     ],
     "portrait": "media:portret-mariette-hamer",
     "wikidata": "Q1830398",
     "wikipedia": "https://nl.wikipedia.org/wiki/Mari%C3%ABtte_Hamer",
-    "description": "Voorzitter van de Raad voor het Openbaar Bestuur; de ministerraad stemde in met haar benoeming met ingang van 01-11-2025. Was voorzitter van de SER (2014-2022) en regeringscommissaris seksueel grensoverschrijdend gedrag."
+    "description": "Was voorzitter van de Raad voor het Openbaar Bestuur van 01-11-2025 tot zij per 01-10-2026 stopte, na haar verkiezing tot lijsttrekker van PRO voor de Eerste Kamer. Was voorzitter van de SER (2014-2022) en regeringscommissaris seksueel grensoverschrijdend gedrag."
   },
   {
     "id": "person:mariette-pennarts",
@@ -19842,7 +19873,7 @@
     "party": null,
     "wikipedia": null,
     "wikidata": "Q6776992",
-    "description": "Bestuurslid van de KNAW sinds 01-09-2020. Is hoogleraar ethiek aan de Vrije Universiteit en voorzitter van het domein Geesteswetenschappen.",
+    "description": "Was van 01-09-2020 tot 31-08-2026 bestuurslid van de KNAW en voorzitter van het domein Geesteswetenschappen; in 2023 herkozen. Hoogleraar ethiek; bij zijn herverkiezing decaan van Amsterdam University College.",
     "sources": [
       {
         "source": "src:roo-zbo-export-xml",
@@ -21656,6 +21687,34 @@
       {
         "source": "src:wikidata-mr-r-s-croll",
         "retrieved": "2026-09-19",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "person:mustapha-el-boumeshouli",
+    "slug": "mustapha-el-boumeshouli",
+    "name": "Mustapha el Boumeshouli",
+    "aliases": [
+      "M.M. el Boumeshouli",
+      "drs. Mustapha el Boumeshouli",
+      "Mustapha el Boumeshouli"
+    ],
+    "portrait": null,
+    "birthDate": null,
+    "party": null,
+    "wikipedia": null,
+    "wikidata": null,
+    "description": "Lid van de Kiesraad sinds 01-10-2026. Was bij zijn benoeming directeur Maatschappelijke Ontwikkeling bij de gemeente Rotterdam.",
+    "sources": [
+      {
+        "source": "src:stcrt-2026-33837",
+        "retrieved": "2026-11-29",
+        "confidence": "high"
+      },
+      {
+        "source": "src:kiesraad-el-boumeshouli",
+        "retrieved": "2026-11-29",
         "confidence": "high"
       }
     ]
