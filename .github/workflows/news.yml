@@ -173,6 +173,12 @@ jobs:
       - name: Run tests
         run: bun test pipelines web/lib
 
+      # The data commit below skips CI ([skip ci]), so the Markdown the pipelines write gets
+      # the same date check here that ci.yml runs on every pull request. Without it a bad
+      # date lands on main and fails the next, unrelated pull request.
+      - name: Check date format in generated documents
+        run: python3 scripts/format-dates.py --check research/P-live-ambtsdragers.md research/qa/live-review-queue.md
+
       # Did anything change that matters? Timestamp-only differences (generatedAt) do not
       # count. See scripts/data-changed.mjs for the rule.
       - name: Check for changes
