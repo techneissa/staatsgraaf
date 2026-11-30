@@ -6745,6 +6745,21 @@
     ]
   },
   {
+    "id": "person:e-c-m-franssen-du-maine",
+    "slug": "e-c-m-franssen-du-maine",
+    "name": "E.C.M. Franssen-du Maine",
+    "aliases": [
+      "Mw. E.C.M. Franssen-du Maine"
+    ],
+    "sources": [
+      {
+        "source": "src:koop-medewerkers-gemeenten",
+        "retrieved": "2026-11-30",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
     "id": "person:e-w-hartog",
     "slug": "e-w-hartog",
     "name": "E.W. Hartog",
