@@ -88,6 +88,17 @@
     "translated": "2026-11-27"
   },
   {
+    "id": "news:10777f8d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Dozens of flights at Schiphol cancelled due to fog, KNMI does issue code yellow",
+    "lead": "Schiphol is facing dozens of cancellations on Monday morning due to fog. Because visibility is poor, aircraft must keep greater distances apart. As a result, the capacity of the runways falls. Several airlines have preventively cancelled flights.",
+    "sourceHash": "0e3f050cb5a7",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:10854ed2",
     "language": "en",
     "sourceLanguage": "nl",
@@ -207,6 +218,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-16"
+  },
+  {
+    "id": "news:112d19bb",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Life sentence for man who claimed responsibility for Nice attack on behalf of IS",
+    "lead": "French jihadist Adrien Guihal has been sentenced to life imprisonment in Iraq. Guihal claimed responsibility on behalf of the Islamic State for the 2016 attack in Nice. Six other French nationals received the same sentence on Monday for their membership of IS.",
+    "sourceHash": "178aaed935c3",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:113d34d5",
@@ -440,6 +462,17 @@
     "translated": "2026-11-30"
   },
   {
+    "id": "news:1275fbd8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Spanish Prime Minister Sánchez goes into opposition after defeat: 'Sad evening'",
+    "lead": "Pedro Sánchez is ready to go into opposition after eight years as Prime Minister of Spain. He said so on Sunday evening after the victory of the right-conservative Partido Popular in the elections. Sánchez' party PSOE will \"keep fighting\" from opposition.",
+    "sourceHash": "76f6b708f493",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:1276abdf",
     "language": "en",
     "sourceLanguage": "nl",
@@ -449,6 +482,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-23"
+  },
+  {
+    "id": "news:1282676b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Stand.nl: 'We must defend the International Criminal Court tooth and nail'",
+    "lead": "Today the trial of former Philippine president Duterte begins in The Hague before the International Criminal Court. He stands accused of crimes against humanity. At the same time, the 125 member states of the Court are gathering to discuss how they can protect the Court against American sanctions.",
+    "sourceHash": "afcc3d8eed0b",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:12980018",
@@ -647,6 +691,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
+  },
+  {
+    "id": "news:1397e9e6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Trial of former president with thousands of murders on his conscience begins in The Hague",
+    "lead": "The criminal case against former Philippine president Rodrigo Duterte at the International Criminal Court in The Hague begins on Monday. The 81-year-old is suspected of crimes against humanity and faces a life sentence.",
+    "sourceHash": "b42328f8527c",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:13b5b1f5",
@@ -1144,17 +1199,6 @@
     "translated": "2026-11-13"
   },
   {
-    "id": "news:1606a06e",
-    "language": "nl",
-    "sourceLanguage": "en",
-    "title": "Geen treinen door Rotterdam Centraal op 7 en 8 november vanwege grote werkzaamheden",
-    "lead": "Er rijden op zaterdag 7 november en zondag 8 november 2026 geen treinen naar, van of door Rotterdam Centraal, omdat ProRail het spoorseinsysteem rond het station vervangt.",
-    "sourceHash": "df69427d29bc",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
-  },
-  {
     "id": "news:1612bcc1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1221,15 +1265,15 @@
     "translated": "2026-11-25"
   },
   {
-    "id": "news:16a73e3b",
+    "id": "news:1699ad30",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Group photo at G20 cancelled because ministers did not want to be pictured with Lavrov",
-    "lead": "The traditional group photo at the start of the G20 meeting in Atlanta, United States, has been cancelled. Several ministers of <entity id=\"org:ministerie-van-buitenlandse-zaken\">Buitenlandse Zaken</entity> did not want to be photographed with their Russian counterpart Sergey Lavrov.",
-    "sourceHash": "42041c72b664",
+    "title": "Box 3, gift tax, annuity: these financial choices to arrange before 1 January",
+    "lead": "About financial matters you may be best off arranging before the turn of the year. Or perhaps not.",
+    "sourceHash": "f86115d660e6",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
-    "translated": "2026-10-31"
+    "translated": "2026-11-30"
   },
   {
     "id": "news:16bdec75",
@@ -1331,6 +1375,17 @@
     "translated": "2026-11-29"
   },
   {
+    "id": "news:1731992b",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Publiek gevraagd te helpen bij het oplossen van de oude moordzaak op een Groningse sekswerker",
+    "lead": "De Nederlandse politie heeft eerder niet openbaar gemaakt evide",
+    "sourceHash": "c8f4500194f6",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:17506084",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1351,17 +1406,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
-  },
-  {
-    "id": "news:1766e8e9",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Three moderators of subreddit r/Amsterdam on what they encounter: 'Station Lelylaan has really become an inside joke'",
-    "lead": null,
-    "sourceHash": "c84d68fbf437",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-01"
   },
   {
     "id": "news:17736ab1",
@@ -1417,6 +1461,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
+  },
+  {
+    "id": "news:17d70bfa",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Neglected Magna Plaza has been sold and is in Amsterdam hands: 'Hope they have more feeling for the building'",
+    "lead": null,
+    "sourceHash": "5b0d5f0edc35",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:17ec551c",
@@ -1606,6 +1661,17 @@
     "translated": "2026-11-13"
   },
   {
+    "id": "news:18dc37d4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Red Cross opens 'preventive giro number' for global crises",
+    "lead": "The Red Cross has opened 'a preventive giro number'. The aid organisation sees so many major crises worldwide at the same time that singling out one specific disaster hardly does justice to the scale of the need.",
+    "sourceHash": "3a343ed5fe8f",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:18dd54bb",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1716,6 +1782,17 @@
     "translated": "2026-11-02"
   },
   {
+    "id": "news:1950c301",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Fire in shed with heavy fireworks in Middelharnis, ten homes evacuated",
+    "lead": "A fire broke out in a shed in Middelharnis in the South Holland region in the night from Sunday to Monday. Heavy fireworks are stored in the shed. The fire brigade has evacuated at least ten homes in the vicinity.",
+    "sourceHash": "13827f0f1612",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:1958763e",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1758,17 +1835,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-16"
-  },
-  {
-    "id": "news:19aa4645",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Behind closed doors things are getting tricky between cabinet and opposition: 'We find that quite tricky'",
-    "lead": null,
-    "sourceHash": "bf2cb3c862a7",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
   },
   {
     "id": "news:19b5b1f9",
@@ -2772,6 +2838,17 @@
     "translated": "2026-11-01"
   },
   {
+    "id": "news:1fe49283",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ukraine, Gaza, Sudan and El Niño: Red Cross opens one giro account for all disasters this winter",
+    "lead": "Giro 555? That does not need to be opened this winter. For the first time, the Red Cross is starting a preventive fundraising drive via Giro 5125 for the many hotspots around the world.",
+    "sourceHash": "6a0f9cc8940b",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:1fe66a5f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2781,6 +2858,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-12"
+  },
+  {
+    "id": "news:1ff9c9b8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Almost all votes counted in Spain: right-wing parties win majority",
+    "lead": "After counting 99.99 per cent of the votes, it is clear: with 132 seats, the conservative People's Party (PP) has won the most seats in the Spanish parliamentary elections. The radical-right party Vox records the largest seat gain. Together they have enough for a majority in parliament.",
+    "sourceHash": "28632277366b",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:1ffcaa82",
@@ -2871,6 +2959,17 @@
     "translated": "2026-11-24"
   },
   {
+    "id": "news:20559039",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Oops! Clicked on the wrong link: own fault, big bump? 'We must stop saying that'",
+    "lead": "A central reporting point for victims of cybercrime must be set up. This is the call of the Cyber Security Raad, an independent advisory body to <entity id=\"org:kabinet\">het kabinet</entity>. AI is causing incidents to rain down, while victims are often wrongly blamed. \"Victims are ashamed.\"",
+    "sourceHash": "3c93e11525ed",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:2087ff6c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2924,6 +3023,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-16"
+  },
+  {
+    "id": "news:20ee5451",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Nederlandse luchtvaartmaatschappij Transavia schrapt 50 banen in kostenbesparingsplan van 200 miljoen euro",
+    "lead": "De Nederlandse luchtvaartmaatschappij Transavia wil 50 banen schrappen en van werknemers kostenverlagingen vragen als onderdeel van een herstructurering die moet leiden tot een besparing van 200 miljoen euro tegen 2029.",
+    "sourceHash": "5869a57caabf",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:20f1d16a",
@@ -3289,17 +3399,6 @@
     "translated": "2026-11-14"
   },
   {
-    "id": "news:22f71abc",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Oxfam Novib: Gaza Strip seriously polluted by Israeli violence",
-    "lead": "Israeli military violence has seriously polluted the Gaza Strip, according to a new analysis based on satellite images by Oxfam Novib. It concerns the air, the soil and the water, where there are signs of toxic contamination. This is caused, among other things, by the large-scale use of explosives.",
-    "sourceHash": "d6d51f833630",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:231f32a3",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3452,6 +3551,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:23d8b09b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Landmines claim more and more lives as countries withdraw from historic treaty",
+    "lead": null,
+    "sourceHash": "fe77f4f4a577",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:23d96152",
@@ -4235,17 +4345,6 @@
     "translated": "2026-11-29"
   },
   {
-    "id": "news:274ca3bb",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Calling AI grandma every Sunday",
-    "lead": "ESSAY - by Yuè Leentjens (Alumna Radboud Universiteit) Grief is part of life. I know this, because since 2020 I have unfortunately lost four family members. Grief is lonely, painful and sad. That is why it is not strange that people grasp at all kinds of handholds that could help with coping with grief. One of the newest […] Read more posts on Sargasso",
-    "sourceHash": "ceba1dfee4c5",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-22"
-  },
-  {
     "id": "news:2782236f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4466,6 +4565,17 @@
     "translated": "2026-11-01"
   },
   {
+    "id": "news:2874d635",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The thin line between entrepreneurship and mafia practices is crossed for the sake of business models",
+    "lead": null,
+    "sourceHash": "b806c465726d",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:2896dfb6",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4475,6 +4585,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-10"
+  },
+  {
+    "id": "news:289bc4bf",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Former top footballer Quincy Promes will from today try to set things right in court",
+    "lead": "His football career is in ruins, and he has already served a year and a half of the 7.5-year prison sentence he received for a stabbing and drug trafficking. But former top footballer Quincy Promes will from Monday try to set everything right.",
+    "sourceHash": "ae079073f359",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:289f7602",
@@ -4706,6 +4827,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-10"
+  },
+  {
+    "id": "news:29c84a47",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Mega trial against former Philippine president Duterte (81) begins in The Hague, case centres on 76 murders",
+    "lead": "At the International Criminal Court (ICC) in The Hague, the criminal case against the former Philippine president Rodrigo Duterte begins on Monday. The octogenarian is suspected of crimes against humanity. The ICC case specifically concerns 76 murders. The former president faces a life sentence in prison.",
+    "sourceHash": "caa8f676b104",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:29cd6ea7",
@@ -5203,6 +5335,17 @@
     "translated": "2026-11-23"
   },
   {
+    "id": "news:2c9e4b92",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Boss sends strange messages to employee (29) and writes a shoddy dismissal letter with ChatGPT",
+    "lead": "Being accused of theft without any proof and then fired with a dismissal letter that appears to have been written by a toddler. This happened to a 29-year-old employee of a tobacco shop in South Holland. The judge reacts scathingly and orders the employer to pay compensation.",
+    "sourceHash": "0394309a7bab",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:2c9e9cc7",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5322,6 +5465,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:2d55ace0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "NVWA under fire: asbestos in toys wrongly dismissed as 'negligible risk'",
+    "lead": "The risk of asbestos in toys was wrongly dismissed as 'negligible'. The underlying research is flawed. Moreover, supervisor NVWA drew overly harsh conclusions. This emerges from hundreds of government documents and conversations with international experts.",
+    "sourceHash": "3e40fb5c1764",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:2d57e370",
@@ -6028,17 +6182,6 @@
     "translated": "2026-11-26"
   },
   {
-    "id": "news:314e07e0",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "The Hoofdpiet, Niels van der Laan in great form, turns out to be a soot-smeared version of Donald Trump",
-    "lead": null,
-    "sourceHash": "e374ff638022",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:31646d56",
     "language": "en",
     "sourceLanguage": "nl",
@@ -6301,17 +6444,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
-  },
-  {
-    "id": "news:3257bbce",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Regional public transport largely disrupted today due to strike",
-    "lead": "In many villages and towns, travellers should take into account that their bus or metro will not run today. Employees in regional public transport are once again downing tools due to stalled collective labour agreement negotiations. The strike affects companies such as Arriva, Transdev and EBS, so travellers may experience disruption.",
-    "sourceHash": "ff12fa515150",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:32580f7c",
@@ -6963,23 +7095,23 @@
     "translated": "2026-11-24"
   },
   {
-    "id": "news:370ce98",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "ASML may again sell less to China, according to the Americans",
-    "lead": "Today in Dagkoers: The American Match Act is causing ASML problems; after Brexit, a reunion is now on the cards; and recycling the plastic milk bottle will not go without a hitch.",
-    "sourceHash": "c8927481b235",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:37140cac",
     "language": "en",
     "sourceLanguage": "nl",
     "title": "Investors often make the same mistakes, and that can cost returns",
     "lead": "For many investors, doing nothing is actually the best thing for their portfolio. Yet investors often make the same mistaken thinking that can cost them considerable returns.",
     "sourceHash": "3455ec4f32b0",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:37197a0e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'We had not a cent when we arrived in the US. We travelled around on a whim. We earned a bit playing music at universities and in churches'",
+    "lead": null,
+    "sourceHash": "bc40b8206536",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -7084,6 +7216,17 @@
     "translated": "2026-11-13"
   },
   {
+    "id": "news:37d538fe",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "When Ridvan's sister tried to flee the burning house, he kept the door closed",
+    "lead": "When Ridvan is sent away from school for missing two thirds of his lessons, his mother gives him a choice: follow a training course or go to work, or he has to leave the house. The next day he kills her.",
+    "sourceHash": "46f1262aab87",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:37e4e54b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7093,17 +7236,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-19"
-  },
-  {
-    "id": "news:37e8f4bf",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Sarah (37) has enormous regrets about her DNA test",
-    "lead": null,
-    "sourceHash": "e999a26a73ce",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-29"
   },
   {
     "id": "news:382ab576",
@@ -7645,6 +7777,17 @@
     "translated": "2026-11-04"
   },
   {
+    "id": "news:3a92a635",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cat hairs and bag: police share new information on the murder of Antoinette Bont",
+    "lead": "The police have released new information about an unsolved case from 1995, in the hope of still finding the perpetrator or perpetrators. It concerns the murder of Antoinette Bont, whose body parts were found in various places. The <entity id=\"org:openbaar-ministerie\">Openbaar Ministerie</entity> has also raised the reward for the golden tip.",
+    "sourceHash": "1556b4dff6dc",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:3aa01159",
     "language": "nl",
     "sourceLanguage": "en",
@@ -7879,9 +8022,9 @@
     "id": "news:3ba5f8f6",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "How did Amsterdam become the international city it is today? 'In the 17th century all kinds of people already passed through here: seasonal migrants, maids, sailors and traders'",
+    "title": "How did Amsterdam become the international city it is today?",
     "lead": null,
-    "sourceHash": "da9c9a43187c",
+    "sourceHash": "4ae0d562ec45",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -8083,17 +8226,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-13"
-  },
-  {
-    "id": "news:3d26c2d2",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "'How can you already be so cool at thirteen?'",
-    "lead": null,
-    "sourceHash": "25da4137f25d",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-29"
   },
   {
     "id": "news:3d296cbc",
@@ -8470,6 +8602,17 @@
     "translated": "2026-11-25"
   },
   {
+    "id": "news:3ee5dde1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Transavia: staff must give ground in collective agreement negotiations",
+    "lead": "Budget airline Transavia is in difficulty. To save costs, the company wants to cut 50 jobs at its head office. It also wants to secure savings through the collective labour agreement negotiations.",
+    "sourceHash": "c508d2fca92a",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:3eed1a24",
     "language": "en",
     "sourceLanguage": "nl",
@@ -8501,17 +8644,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
-  },
-  {
-    "id": "news:3f357907",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Career after politics: NSC members turn out to be surprisingly often advisers after leaving The Hague",
-    "lead": "NSC, the 'party of Pieter Omtzigt', experienced a stormy rise and fall in Hague politics. The party won twenty seats in <entity id=\"org:tweede-kamer\">de Tweede Kamer</entity> and took part in <entity id=\"org:kabinet\">het kabinet</entity>. But as quickly as they rose, most of the leading figures also disappeared again. What are they doing now?",
-    "sourceHash": "818763fb50ff",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
   },
   {
     "id": "news:3f4465b6",
@@ -9023,12 +9155,12 @@
     "id": "news:413962ee",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Israel demands death penalty for the first time against a Palestinian under controversial law change",
-    "lead": "Israeli military prosecutors have requested the death penalty against a Palestinian who allegedly shot dead an Israeli in September. Should a conviction follow, it would be the first time this penalty is imposed on a Palestinian.",
-    "sourceHash": "265fb32b9309",
+    "title": "Israel seeks death penalty for the first time against Palestinian under controversial law change",
+    "lead": "Israeli military prosecutors have demanded the death penalty against a Palestinian who allegedly shot dead an Israeli in September. If a conviction follows, it will be the first time that this sentence is imposed on a Palestinian.",
+    "sourceHash": "388c25b80c0e",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
-    "translated": "2026-11-29"
+    "translated": "2026-11-30"
   },
   {
     "id": "news:4139ddd4",
@@ -9295,6 +9427,17 @@
     "translated": "2026-11-29"
   },
   {
+    "id": "news:42cb33a7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Open data only become useful in combination",
+    "lead": "Every municipality has plenty of data. <entity id=\"org:zbo-centraal-bureau-voor-de-statistiek\">CBS</entity>, <entity id=\"org:zbo-dienst-voor-het-kadaster-en-de-openbare-registers\">Kadaster</entity>, <entity id=\"org:rijksinstituut-voor-volksgezondheid-en-milieu\">RIVM</entity>, <entity id=\"org:dienst-uitvoering-onderwijs\">DUO</entity> and the Iv3 publish figures per municipality, per neighbourhood and often per property. These figures appear in budgets, memos and monitors. Yet a municipality rarely places these sources side by side to work out its own questions. Each source is read within the domain it comes from: the energy labels under sustainability, income under the social domain, the housing stock under housing. The connection between these sources is left unexplored, and that is where the…",
+    "sourceHash": "91f1b56896dd",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:42ce7e4d",
     "language": "nl",
     "sourceLanguage": "en",
@@ -9425,6 +9568,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-09"
+  },
+  {
+    "id": "news:4396986",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Sweden heads for a right-wing government after all, but the plan could still fail",
+    "lead": "The Centre Party wants to join the government of Ulf Kristersson, but is deeply divided internally. The Swedish parliament votes on Monday on a second term for the prime minister.",
+    "sourceHash": "3643d524770d",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:439dd31d",
@@ -10252,6 +10406,17 @@
     "translated": "2026-11-24"
   },
   {
+    "id": "news:48b20e59",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Teun van de Keuken (55) on his new series Dirty Tony: 'I had almost become exactly what I loathe'",
+    "lead": null,
+    "sourceHash": "fad4f1029773",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:48b7fc34",
     "language": "en",
     "sourceLanguage": "nl",
@@ -10371,6 +10536,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-12"
+  },
+  {
+    "id": "news:4921d28b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Russia destroys Ukrainian apartment building",
+    "lead": null,
+    "sourceHash": "69cb94bffa3b",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:4922cf2d",
@@ -10992,12 +11168,12 @@
     "id": "news:4d12c159",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "LIVE | BBB wants Ilona Lagas as lead candidate for the Senate again",
-    "lead": "Follow the most important developments in The Hague politics here.",
-    "sourceHash": "528b87236735",
+    "title": "LIVE | Cyber Security Council: cabinet must better protect citizens against cybercrime",
+    "lead": "Follow here the most important developments in politics in The Hague.",
+    "sourceHash": "9a24f41940bc",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
-    "translated": "2026-11-25"
+    "translated": "2026-11-30"
   },
   {
     "id": "news:4d30ce49",
@@ -11572,6 +11748,17 @@
     "translated": "2026-11-01"
   },
   {
+    "id": "news:503c71e8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "How do we still get food in a crisis? Government works on 'emergency supermarkets'",
+    "lead": "Suppose the power in the country fails due to a foreign hack: what do we do then? And how do people get their groceries if all the shops are paralysed? After several cyberattacks, these are the key questions that supermarkets are concerning themselves with.",
+    "sourceHash": "8c1a15f48f79",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:503d1d4b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -11581,6 +11768,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:503df1ac",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Drones above Amsterdam are legal since last week, yet expert warns of consequences: 'I do not envy the city'",
+    "lead": null,
+    "sourceHash": "17b8cd4a1635",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:50411148",
@@ -11647,6 +11845,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-03"
+  },
+  {
+    "id": "news:508546",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Why is one mandarin so tasty, and another so disgusting?",
+    "lead": null,
+    "sourceHash": "6b1f33f1c108",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:50a3b696",
@@ -11825,6 +12034,17 @@
     "translated": "2026-11-25"
   },
   {
+    "id": "news:515e8e18",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Will you live longer if you can easily open a jar of jam?",
+    "lead": null,
+    "sourceHash": "46ad23cb90f9",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:51670046",
     "language": "en",
     "sourceLanguage": "nl",
@@ -11968,17 +12188,6 @@
     "translated": "2026-11-24"
   },
   {
-    "id": "news:52af8288",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "74-year-old man with Alzheimer's found alive after eleven days in Brazilian jungle",
-    "lead": "A 74-year-old man with Alzheimer's has been found alive in the Brazilian Amazon rainforest after eleven days missing. Rescue workers found Ferreira dos Santos some 10 kilometres from where he had disappeared.",
-    "sourceHash": "326459768334",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:52fb45ee",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12021,6 +12230,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
+  },
+  {
+    "id": "news:532b854",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "An ordinary morning of an ordinary mother from Houten. She would no longer pick up her children from school",
+    "lead": null,
+    "sourceHash": "a110e19d6af7",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:532c7479",
@@ -12353,17 +12573,6 @@
     "translated": "2026-11-13"
   },
   {
-    "id": "news:55006d85",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Real or fake? Why we already struggle to recognise AI images",
-    "lead": "'Which images are real? And which were made with AI?': these are questions that are becoming harder and harder to answer. Recent research by the University of Amsterdam even shows that we no longer see the difference. \"It happened so fast.\"",
-    "sourceHash": "2b3944dca749",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:5506da19",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12637,6 +12846,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:56ccd9d9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Jeanne (93) lost all three of her children: 'Sometimes I feel very empty'",
+    "lead": "Twice Jeanne van der Weijden (93) taps her cigarette so the ash falls into the ashtray. Then she brings it to her lips and takes a deep drag. \"These little cigarettes keep me healthy.\" Behind the dry joke lies a life full of loss. As a mother she had to say goodbye to all three of her children. How on earth do you do that?",
+    "sourceHash": "478d9326135b",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:56dabcb1",
@@ -13563,6 +13783,17 @@
     "translated": "2026-11-04"
   },
   {
+    "id": "news:5b5d7079",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Now that calm appears to have returned to the coalition, it is time to also see the achievements of this minority cabinet",
+    "lead": null,
+    "sourceHash": "eec835fdbfcc",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:5b6ca936",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13924,28 +14155,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-10"
-  },
-  {
-    "id": "news:5d3ec5b",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Podcast De Dag: tons of subsidy for a film that never reached the big screen",
-    "lead": "A star cast with Oscar winners Dustin Hoffman and Helen Hunt, beautiful footage in palazzos in the Italian town of Lucca, and all of it under the direction of the respected and well-known director Peter Greenaway; the film Lucca Mortis has it all. The <entity id=\"org:zbo-stichting-nederlands-fonds-voor-de-film\">Nederlands Filmfonds</entity> puts in more than five tons in subsidy, to help Dutch makers involved in the film. Listen here: You can listen to this episode of De Dag via <entity id=\"org:zbo-nederlandse-publieke-omroep\">NPO</entity> Luister and all other podcast apps . Do you like it? Then don't forget to subscribe. But a few years after filming, the film has ended in a tragedy. Nieuwsuur reporter Fleur Damen looked into it and made a reconstruction together with NRC. Shooting days did not go ahead because the actors and crew were not paid, post-production is on hold because invoices were not transferred, and director Greenaway is no longer involved in the film. The Filmfonds says it knows nothing about this and maintains confidence that Lucca Mortis will appear on the big screen. What does that say about making these kinds of films with subsidies? Reactions: email to dedag@nos.nl Presentation & editing: Marco Geijtenbeek Editorial: Marco Geijtenbeek & Judith van de Hulsbeek",
-    "sourceHash": "3d462f32605a",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
-  },
-  {
-    "id": "news:5d3ec5d",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Wake-up call 31/10: Anti-government protests in several countries • Five Eredivisie matches, including Ajax-AZ",
-    "lead": "Good morning! In several countries people are demonstrating again today against the policy of the national <entity id=\"org:regering\">regering</entity>. People have also been called to protest in the Netherlands on social media. Football is also being played today: five matches are on the programme in the Eredivisie. Leaders Feyenoord play Fortuna Sittard, and number 2 Ajax host number 5 AZ. First the weather: cloudy and somewhat misty. In the south there will be sun now and then this afternoon. It will be around 12 degrees. Are you going out today? Here you can find the overview of traffic jams and roadworks, and here you can see the situation on the railways. What can you expect today? What did you miss: An evacuation convoy from the Ukrainian city of Olejsky has safely reached the Crimea, which is occupied by Russia. Residents of the besieged front-line city were brought to safety by buses and ambulances. Most residents there had already fled earlier, but an estimated 2000 were still left behind. The residents were living in dire conditions, with almost no supplies and a constant threat from drones, mines and snipers. Russia and Ukraine had agreed a ceasefire to make the evacuation possible, after mediation by Pope Leo and the American first lady Melania Trump. According to Ukraine, several hundred people made use of it. Other news from the night: And finally this: In the Zeeland capital Middelburg as many as 42,000 little lights are hanging on a house for Halloween. The light spectacle by Bob Rijnaard is a great success. It started out as a bit of fun, but it has now grown into a real happening with lights, lasers and sound effects. The whole neighbourhood helps, and children in particular are wildly enthusiastic. Have a great day!",
-    "sourceHash": "183980009518",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
   },
   {
     "id": "news:5d3ec7e",
@@ -15244,17 +15453,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-05"
-  },
-  {
-    "id": "news:5d4698f2",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Naomi (26) died completely neglected in care facility: 'She weighed just 38 kilos'",
-    "lead": "On paper she was entitled to 24-hour care and intensive support, funded from a personal budget of almost 85.000 euros. Yet 26-year-old Naomi Buurlage died in August 2025, completely neglected, in a filthy room in Groningen.",
-    "sourceHash": "601d93f85c1f",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:5d46c1f",
@@ -19760,8 +19958,8 @@
     "language": "en",
     "sourceLanguage": "nl",
     "title": "Belgian flying club hit by illegal night-time 'car meeting'",
-    "lead": "In the Belgian village of Oostmalle there has been shock at the events at the airfield located there. Shortly before midnight yesterday, some 800 cars and 2,000 car enthusiasts gathered there for an illegal car meeting . \"The fireworks that were set off here could fill several New Year's Eves,\" says mayor Sanne Van Looy of the municipality of Malle to the VRT . \"Litter is everywhere, the runway is damaged, and for nature too this is a disaster.\" Chairman Pascal Kempenaers of the local flying club sees that the damage is great. \"There is a lot of chemical pollution from leaked oil and fuel. The fire brigade is clearing it up, but the damage is great. We are in a highly protected nature area and that is just really sad.\" Mayor Van Looy speaks of \"an ecological disaster\": The visitors also forced their way into a hangar of his club. An aircraft standing there was damaged. Dutch nationals too. Eyewitnesses with whom the VRT spoke saw cars with Belgian, German, French and Dutch number plates. Some visitors wore balaclavas. Kempenaers was alerted and tried with other members of the flying club to get the cars away, but was fired upon with fireworks. \"They simply could not be stopped. Hundreds of cars drove criss-cross over the site. They went in all directions.\" The <entity id=\"org:politie\">politie</entity> deployed in force, but the officers too could not get the cars away, Kempenaers says. \"It was not until 02.00 that they finally left.\" He has been told that the meeting was organised by a so-called drift community, a group of car enthusiasts who from time to time call on members to gather at a certain place and there let their cars spin. That leads to life-threatening situations, because the crowd stands right on top of it. This gathering reportedly was organised by Build_4_drift, a French-speaking group that holds gatherings in Belgium, France and Germany.",
-    "sourceHash": "7d5a8f03e144",
+    "lead": "In the Belgian village of Oostmalle, people have reacted with dismay to the events at the airfield located there. Yesterday, shortly before midnight, around 800 cars and 2000 car enthusiasts gathered there for an illegal car meeting. \"With the fireworks that were set off here, you could fill several New Year's Eves,\" says mayor Sanne Van Looy of the municipality of Malle to the VRT. \"Litter is strewn everywhere, the runway is damaged, and for nature too this is a disaster.\" Chairman Pascal Kempenaers of the local flying club sees that the damage is great. \"There is a lot of chemical pollution from leaked oil and fuel. The fire brigade is clearing that up, but the damage is great. We are sitting in a highly protected nature area, and that is just really sad.\" Mayor Van Looy speaks of \"an ecological disaster\": The visitors also forced their way into a hangar of his club. An aircraft standing there was damaged. Dutch nationals too. Eyewitnesses the VRT spoke to saw cars with Belgian, German, French and Dutch number plates. Some visitors had balaclavas on. Kempenaers was alerted and, with other members of the flying club, tried to get the cars away, but was fired on with fireworks. \"They simply could not be stopped. Hundreds of cars were driving all over the site. They went in all directions.\" The <entity id=\"org:politie\">politie</entity> turned out in force, but the officers also could not get the cars away, Kempenaers says. \"It was not until 02.00 hours that they left again.\" He has been told that the meeting was organised by a so-called drift community; a group of car enthusiasts that now and then calls on its members to gather at a certain place and spin their cars around there. That leads to life-threatening situations, because the crowd stands right on top of it. This gathering reportedly was organised by Build_4_drift, a French-speaking group that holds meetings in Belgium, France and Germany.",
+    "sourceHash": "e921e85e52e6",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -19782,8 +19980,129 @@
     "language": "en",
     "sourceLanguage": "nl",
     "title": "Israel gives green light for trial with international force in Gaza",
-    "lead": "The arrival of an international force in the Gaza Strip appears to be a step closer. The Israeli government has given permission for a \"first trial\". Nikolay Mladenov, a peace envoy for Gaza appointed by Trump, says that this clears an important hurdle for the arrival of the first troops from other countries. Mladenov represents the Board of Peace, which was established by US president Trump. Recently the pressure on the Israeli government is said to have increased. The news was announced in a short statement from the Israeli Ministry of Foreign Affairs. According to Israel, the force has one mission: to disarm Hamas. However, much remains unclear about the details and feasibility of the plan. The statement says nothing about a withdrawal of Israeli troops from Gaza. Israel still occupies around 70 percent of the Gaza Strip, meaning Palestinians are crowded onto an even smaller area and, for example, have no access to farmland. Hamas said last summer that it was prepared to disarm, but it has remained vague about what exactly has now been agreed. The militant movement has not yet responded to the news. Hamas has consistently said that it is only prepared to disarm once Israel has withdrawn and ends the occupation. 'Uganda and Burundi' It is also not yet known which countries are willing to supply troops to the International Stabilisation Force (ISF), as it is called. The expectation is that the African countries Burundi and Uganda will send troops, reports Haaretz. The Israeli newspaper stresses that negotiations with the two countries are still ongoing. The statement from the Israeli Ministry of Foreign Affairs says nothing about the training of 4000 Palestinians as police officers in Egypt. According to Israeli media, an agreement on this was also expected during the meeting of the Israeli security cabinet. In the end, that does not appear to have happened.",
-    "sourceHash": "30d338e7e260",
+    "lead": "The arrival of an international force in the Gaza Strip appears to be a step closer. The Israeli government has given permission for a \"first trial\". Nikolay Mladenov, a peace envoy for Gaza appointed by Trump, says that an important hurdle has been cleared for the arrival of the first soldiers from other countries. Mladenov is a former foreign minister of Bulgaria. He represents the Board of Peace, which was established by US President Trump. Pressure on the Israeli government is reported to have increased recently. The news was announced in a brief statement from the Israeli Ministry of Foreign Affairs. According to Israel, the force has one mission: to disarm Hamas. However, much remains unclear about the details and feasibility of the plan. Withdrawal not reported Nothing is reported in the statement about a withdrawal of Israeli troops from Gaza. Israel still occupies around 70 percent of the Gaza Strip, so Palestinians are crowded onto an even smaller area and have no access to farmland, for example. Hamas declared last summer that it was willing to disarm, but what exactly has been agreed remains vague. The militant movement has not yet responded to the news. Hamas has consistently said it is only prepared to disarm once Israel has withdrawn and ended the occupation. 'Uganda and Burundi' It is also not yet known which countries are willing to supply soldiers for the International Stabilisation Force (ISF), as it is called. The expectation is that the African countries Burundi and Uganda will send soldiers, reports Haaretz. The Israeli newspaper stresses that negotiations with the two countries are still ongoing. The statement from the Israeli Ministry of Foreign Affairs says nothing about training 4,000 Palestinians as police officers in Egypt. According to Israeli media, an agreement on this was also expected during the meeting of the Israeli security consultation. That does not appear to have happened in the end.",
+    "sourceHash": "9f43431549a5",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c319",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Pusher boat sails into bridge pier in fog, shipping halted",
+    "lead": "Shipping traffic on the Oude Maas was halted on Sunday evening after a pusher boat sailed into the central pier of the Spijkenisserbrug in Spijkenisse. This is according to the regional broadcaster Rijnmond. At the time of the incident, around 19:00, visibility on the water was limited by dense fog. Due to safety concerns, the waterway has been obstructed and shipping has been informed, reports <entity id=\"org:rijkswaterstaat\">Rijkswaterstaat</entity>. Two more barges on the water A pusher boat is a vessel with powerful engines and an almost flat front. It does not carry cargo itself, but pushes one or more barges ahead. As a result of the collision, the six barges from this vessel broke loose. Four of them were safely taken to the Hartelkanaal during the evening, while two are still at anchor on the Oude Maas to be picked up later by the pusher boat. The waterway remains obstructed for the time being. How much damage the bridge has sustained is now being investigated. There is in any case no disruption to road traffic due to this incident: the provincial road N492 remains open. Also collision in <entity id=\"org:gemeente-kampen\">Kampen</entity> On Sunday evening there was also an accident involving a boat in Kampen: a vessel heading for <entity id=\"org:gemeente-dordrecht\">Dordrecht</entity> sailed into the Stadsbrug, reports the regional broadcaster Oost. The vessel hit the underside of the bridge, which was damaged as a result. No one was injured, and in this case the waterway remained open. Road traffic was also able to continue crossing the bridge. How this accident could happen is not yet known.",
+    "sourceHash": "0453de6baad2",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c31a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Hundreds of empty beer kegs stolen from Amersfoort brewery",
+    "lead": "At a brewery in Amersfoort, hundreds of empty beer kegs were stolen during the night from Saturday to Sunday. That is what the owner of the company, Rock City Brewing, told RTV Utrecht . According to him, it concerns three to four hundred kegs, which together are worth tens of thousands of euros. The exact number should become clear on Monday, when staff take stock of the damage. According to owner Koen Overeem, the thieves are probably after the deposit on the kegs, around 30 euros each. \"I have quite a lot of contact with breweries. It turns out they steal them and try to return them.\" The brewery now has the problem that its tanks are full of brewed beer, which has to be poured into kegs so it can be supplied to pubs. \"That could bring some challenge and stress,\" said Overeem. He expects to be able to sort it out in the coming days. The brewery will in any case continue to operate as normal. Remote location. The brewery was already robbed earlier this year as well: during King's Night, thieves rammed the front door with terrace furniture and stole the cash drawer. According to Overeem, the location of the brewery on the De Isselt business park may play a role. \"At the weekend it is quite dark and quiet, so yes... they were able to go about their business nicely.\" The owner has reported the theft and put footage from a security camera online, in which someone is recognisable. Overeem hopes that this will produce tips.",
+    "sourceHash": "482fb6a79030",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c31b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "With interactive dossier, justice wants to track down Antoinette Bont's murderer",
+    "lead": "More than 31 years after the brutal murder of Antoinette Bont, will the perpetrator finally be tracked down? Justice hopes for a breakthrough and is releasing a police sketch, new details and an interactive dossier on the Groningen cold case. \"For the first time, an online interactive dossier has been compiled especially for this case by Opsporing Verzocht , allowing everyone to view the clues\", the Public Prosecution Service and the <entity id=\"org:politie\">politie</entity> said. An advertisement about it will appear in newspapers, posters will be placed along roads, and the case will be discussed on the television programme this evening. Body parts found in two places. The 24-year-old Bont disappeared in July 1995. Rowers found the torso of her body wrapped in plastic in the Winschoterdiep near Zuidbroek. Other remains were found in a sports bag in the Peizerdiep close to Roderwolde. The woman's head has never been found. It has now been made public that cat and dog hairs were found on the body parts and the packaging material. The perpetrator may have had pets, or committed the murder at a place where those animals were. Coloured drawing pins were also found with the body parts. All the new information has been compiled into a sketch and an interactive dossier. The reward for the golden tip that leads to the murderer has been increased by 10,000 euros, from 15,000 to 25,000 euros. Sports bag came from Christmas hamper. Earlier it had already become clear that the sports bag in which the body parts were found was probably part of a Christmas hamper for employees of energy company Edon, which later merged into Essent. According to RTV Noord, further links with Edon had been found. A van from this company was seen near the place where the sports bag was found, and the bag had been weighted down with stones from a low wall next to the Edon building. One of the people who found the sports bag speaks in the television broadcast. Bont was addicted to heroin and worked as a sex worker. She was last seen in the then street-walking zone on Praediniussingel in the city of Groningen.",
+    "sourceHash": "aca483356469",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c31c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Several accidents due to mist, dozens of Schiphol flights cancelled",
+    "lead": "Due to dense mist, several accidents occurred during the night. Around 03.00 a lorry with a trailer left the road on the A7 motorway near Tolbert, in the <entity id=\"org:provincie-groningen\">provincie Groningen</entity>. The lorry and trailer were carrying sugar beets, which partly ended up in a meadow as a result of the accident. The lorry driver got out of the cab himself and was unhurt. Because of the dense mist, visibility at that moment was estimated at 100 metres. The beets are being removed from the road and the meadow with a sweeper, and after the morning rush hour the lorry and trailer will be pulled out of the ditch. Near the village of Ens, in <entity id=\"org:provincie-flevoland\">Flevoland</entity>, a car accident occurred just before midnight. The driver saw a sharp bend too late in a dark spot and in dense mist, causing her car to end up in a ditch. She herself remained unhurt, but her car was badly damaged. The car has since been removed by a recovery company. Flights cancelled Dozens of flights at Schiphol have been cancelled due to the mist. Aircraft must keep greater distances because of the weather conditions, which reduces the capacity of the runways, a spokesperson told NOS. Airlines are therefore preemptively cancelling flights. According to the spokesperson, this mainly concerns flights within Europe that can more easily be rescheduled. Schiphol expects the disruption to continue until at least 09.00. Travellers are advised to check their flight information. The <entity id=\"org:koninklijk-nederlands-meteorologisch-instituut\">KNMI</entity> announced last night that a yellow weather warning would apply until 10.00 because of dense mist, but withdrew that warning around 04.00. There is now no longer any danger from poor visibility due to mist, according to the weather institute.",
+    "sourceHash": "513b2c0f02b8",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c31e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Wake-up call 30/11: Family members of Bolle Jos before the judge • Criminal court begins Duterte trial",
+    "lead": "Good morning! In <entity id=\"org:gemeente-rotterdam\">Rotterdam</entity> the mother and sister of criminal 'Bolle Jos' appear before the court on suspicion of money laundering, and in <entity id=\"org:gemeente-amsterdam\">Amsterdam</entity> the case of footballer Quincy Promes begins on appeal. First, the weather: Today it stays grey for a long time in many places due to mist and low cloud. Regionally, the sun breaks through in the afternoon, especially in the south of the country. It will reach 5 to 8 degrees. Are you going out today? Here you can find an overview of traffic jams and roadworks, and here you can see the situation on the railways. What can you expect today? What did you miss? The right-wing conservative Partido Popular (PP) has won the parliamentary elections in Spain, despite a loss of five seats. With nearly all votes counted, the party ends up with 132 seats in the parliament, which has 350 seats. The socialists of Prime Minister Pedro Sánchez (PSOE) follow with about 116 seats, also a loss of five seats. The figures roughly match the exit poll published immediately after the polling stations closed. The radical right-wing party Vox is winning enormously: the party wins 52 seats, 19 more than it currently has. A governing coalition of the PP and Vox is therefore feasible, something both parties are open to. Other news from the night: And then just this: At Oostmalle airfield near the Belgian village of the same name, around 800 cars with 2,000 car enthusiasts gathered for an illegal meeting shortly before midnight on Saturday. The damage turned out to be enormous and the mayor speaks of \"an ecological disaster\". Have a great day!",
+    "sourceHash": "df553dc66cda",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c338",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "International Criminal Court tries Duterte, former Philippine president who promised a bloodbath",
+    "lead": "After years of preparation, the criminal case against Rodrigo Duterte begins at 10.00 in <entity id=\"org:gemeente-s-gravenhage\">Den Haag</entity>. The 81-year-old former president of the Philippines is being prosecuted by the International Criminal Court (ICC) for crimes against humanity in his war on drugs. Five questions and answers about the case. Livestream on NOS The hearing will be broadcast with a 30-minute delay on the ICC website and can also be followed on NOS. The livestream can be watched here from 10.25. Who is Rodrigo Duterte? Rodrigo Duterte is a seasoned figure in Philippine politics. His first public office was mayor of his home city of Davao. He held that role for no less than 22 years: from 1986 to 1998, from 2001 to 2010 and from 2013 to 2016. As mayor he is said to have set up the Davao Death Squad, a death squad that hunted drug addicts. Human rights organisations say the armed group was ordered to execute street children and other people who committed minor offences on the streets. When he was elected president of the archipelago, Duterte steadily continued his \"war on drugs\". During the election campaign he promised \"a bloodbath\" in which 100,000 drug criminals and drug addicts would die. \"Forget those human rights laws\", he said. \"All those dealers, robbers and layabouts must get to work, because I will kill you.\" As a relative outsider, this brought him a political victory. Soon after taking office, bodies were found on the Philippine streets every day. In his six years as president, many thousands of suspects were killed, often without any form of trial. Duterte earned the nickname \"The Punisher\" for this. What is in the indictment? The prosecutors hold the former president responsible for 85 murders between 2011 and 2019. According to the prosecutors, Duterte's anti-drug policy has led to crimes against humanity: \"Duterte's so-called war on drugs led to the deaths of thousands of civilians, including many children\". Duterte says he is innocent. He claims he only instructed police officers to shoot people if they themselves were threatened. Duterte leaves open how this would fit with his earlier statements. What do his supporters and opponents say? Duterte was popular before, during and after his leadership. His promise to tackle the country's biggest problems struck a chord. Many Filipinos wanted a strong and stern leader. He lived up to the expectation of a merciless crime fighter. His arrest of the former president in March last year has only increased his popularity among some people. While Duterte was held in The Hague, he was re-elected as mayor of Davao City. He received almost eight times as many votes as his opponent. However, his legacy is harshly criticised because of the violent approach. Alongside the alleged executions, Duterte was also accused of sexual abuse and made sexist remarks on a regular basis. What can we expect from the case? The elderly Duterte is present in person today. Because of his fragile health, today's hearing has been divided into four sessions of one hour. He is expected to say again that he is innocent. The further course of the case may take months, or perhaps a year. The court has already summoned one hundred witnesses, and the defence may also do so. Duterte's health may also cause delays. Although it is unclear whether he has a specific condition, the case was postponed for that reason earlier. For these reasons, the verdict is not expected before 2028. The ICC is under fire, will this affect the case? The International Criminal Court has recently come under heavy fire. The United States (which does not itself recognise the court) is campaigning hard against it. From April, sanctions will take effect under which American persons and companies may not do business with the court in any way. At the same time as Duterte's case begins, the annual meeting of all countries that recognise the International Criminal Court also starts. There are fears that at that meeting, under pressure from the Americans, a proposal will be submitted that would restrict the court's powers even further. The case against Duterte will be a litmus test for the ICC and can show that it does what it was established to do: bring the highest leaders who abuse their power to justice. Now that the court's strength is under close scrutiny, it can prove that it functions, despite all opposition.",
+    "sourceHash": "e4ac20c4b116",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c339",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Fire in warehouse in Middelharnis where heavy fireworks are stored",
+    "lead": "A fire broke out overnight in a warehouse in Middelharnis in South Holland where heavy fireworks are stored. About a dozen homes have been evacuated as a precaution. The fire brigade is trying to prevent the flames spreading to nearby barns and homes. There are no injured people and no one has been arrested. When the fire was reported around 03.00, information quickly came in that illegal fireworks were stored in the loft of the warehouse. Several explosions could be heard at the start of the fire. Precautionary measures There is still a risk that the fireworks on site could explode, although there have been no explosions in the past hour and a half. A fire brigade spokesperson thinks most of the fireworks have already burned in the fire. Even so, precautionary measures are being taken because of the risk of new explosions. The fire is expected to take some time to be extinguished, partly because of the solar panels on the roof. The cause of the fire is still unknown. Crime scene The fire brigade advises residents to close windows and doors because of the smoke being released. According to a spokesperson, most people will probably already have done so because of the cold. The <entity id=\"org:politie\">politie</entity> has cordoned off the area and is treating the site as a crime scene. This is because it involves illegal fireworks.",
+    "sourceHash": "4f74611e98e2",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c33e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'Mission accomplished, Prime Minister Sánchez is gone': right celebrates victory in Spain",
+    "lead": "\"Spain has spoken and the message is clear: the Partido Popular has won.\" With a square full of ecstatic supporters, PP party leader Alberto Núnez Feijóo celebrated his party's victory last night. \"There was a record turnout and Spain wants change, clearly.\" His party gets 132 seats in the parliament, which has 350 seats. That is five fewer than now, but more than the PSOE of Prime Minister Sánchez, which also lost five seats and ends up with 116 seats. With the support of the radical-right Vox, Feijóo could become prime minister. In his victory speech Feijóo already presented himself as a unifier. \"You are happy, but there are others who go to bed with doubts\", he told his supporters. \"I want to say to them: sleep peacefully, I will not disappoint you either.\" This is how the election result was celebrated (and lamented). His intended coalition partner struck a less conciliatory tone. \"Mission accomplished: he is gone, he is gone, he is gone\", Vox leader Abascal began his victory speech, referring to Prime Minister Sánchez. \"He is gone because we kicked him out.\" Earlier Feijóo had briefly mentioned Vox's gain in his speech: he personally congratulated Abascal on the huge growth of Vox, which goes from 33 to 52 seats. The party is therefore the third party in parliament. Sánchez himself called the snap elections because of persistent unrest in the country over the housing market. Besides that, the migration policy of the Sánchez government was also an election theme, as were several fatal accidents on the railways. Sánchez was regarded as one of Europe's most important left-wing leaders. He also regularly made his voice heard internationally on Israel and the policy of the Trump administration. Last night he chose not to address the crowd that had gathered outside his party office; he kept to a smaller gathering indoors. He said it was his democratic duty to acknowledge his defeat. \"The high turnout shows what kind of country we are: a democratic country.\" He asked his supporters to keep hope alive. \"Because hope does not mean that it never becomes night; but when it becomes night, there are people who keep the light on until dawn. That is what we will do: fight against the dark.\" If the PP and Vox manage to form a coalition, it will be the first time since Franco's death in 1975 that a radical-right party enters the government. The right-wing parties were warmly congratulated by like-minded people elsewhere in Europe. \"This election confirms that a patriotic wave is sweeping over Europe\", argued French politician Marine Le Pen, who herself has high expectations for the elections in her country next year. She said she wanted to work together \"on a Europe of free and sovereign nations that protects its borders, workers and identity.\" Italian Prime Minister Meloni also congratulated \"my friends Núnez Feijóo and Santiago Abascal\". President Trump was also pleased that his critic Sánchez has lost: \"Excellent, he did the terrible thing. He deserved to lose.\" EU leader Von der Leyen writes that she wants to work together \"juntos (together)\" on \"the European competitiveness and independence and a stronger European defence\". French President Macron also said he wanted to work on a strong Europe, \"faithful to its values\". He thanked Pedro Sánchez for the past years.",
+    "sourceHash": "2681372366ea",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c358",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "French runners arrested for entering an ancient archaeological site in Chile",
+    "lead": "In Chile, fourteen French runners have been arrested for entering an archaeological site. CNN Chile reports this based on local authorities. The athletes took part in a running race in the Chilean Atacama desert in the north of the country. In the desert lies the so-called Atacama Giant, a 600-year-old human figure 119 metres long. The artwork is a protected archaeological site. The runners took part on behalf of the Shinzo Run Club, which is affiliated with the sportswear brand Shinzo Paris. Footage shows the runners standing with a flag of the brand on top of the hill near where the Atacama Giant is depicted. That happened on 23 November. The athletes took part in a race called The Speed Project. In it, athletes run independently, so unorganised, an ultra relay with a total distance of around 500 kilometres. The route runs right through the Atacama. CNN writes that the brand expresses regret. \"We acknowledge our mistake and deeply regret that we misinterpreted the access restrictions to the site\", Shinzo Paris wrote on Saturday in a temporary Instagram post. The company adds that it may not have fully understood \"the cultural significance of the symbol\". The clothing brand further writes that the athletes did not stand on the artwork. \"We did not touch or alter it and we did not leave any waste behind\", the post said. The Shinzo Paris account had 234,000 Instagram followers, but has since been removed. 'Crime' CNN writes that the athletes \"reportedly caused damage\" to the artwork. How exactly is not reported. The Chilean minister of Culture, Arts and Heritage calls the event \"unacceptable\" on X. \"It is a national monument and damaging it is a crime\", he says. \"Our heritage must not be harmed. It must be protected.\" The fourteen athletes were brought before a judge yesterday and will certainly remain in pre-trial detention until Wednesday.",
+    "sourceHash": "2af595cf506e",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c35a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Push notifications with strange texts due to a glitch in the Telegraaf app",
+    "lead": "Users of the Telegraaf app received several push notifications with incomprehensible texts overnight. For example, messages appeared with notifications such as 'p138-aid' and 'CUE-test' and more texts of this kind. They appear to be test and error messages. In any case, they are messages that should not have been sent, the newspaper says. Editor-in-chief Kamran Ullah confirms there was a glitch. \"Due to a glitch, push messages were sent unintentionally overnight.\" According to Ullah, more than twenty such messages were sent. Glitch resolved. What caused the glitch is still unknown. Technical teams were still \"working with all hands to identify and solve the problem\" this morning, according to the editor-in-chief. There is no reason to think users are at risk from the strange messages, Ullah stresses. \"At this moment we have no signal that anything other than a problem in our system is going on here\". Around 07.45 De Telegraaf reported that the glitch has been resolved. \"Our apologies for the inconvenience.\"",
+    "sourceHash": "95c9e51aa05a",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:5e2c35f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "China prepares for rare state visit by Kim Jong-un",
+    "lead": "North Korean state media report that Kim Jong-un will \"soon\" visit China at the invitation of Xi Jinping. It is the second time the two leaders have met this year: in July, Xi made a state visit to North Korea. China's Ministry of Foreign Affairs has announced that Xi will host a welcome dinner for Kim and that the two will hold talks on \"bilateral relations and issues of mutual interest\". According to intelligence sources in South Korea, Kim departs today. Chinese authorities have closed the Yalu River, the natural border between China and North Korea, around the Chinese city of Dandong to vessels. The ban on shipping applies from 12.00, local time. Dandong is home to the main bridge connecting North Korea and China. This is also the bridge that Kim's train must cross to reach China. The Japanese News Network also reports that several hotels in Dandong cancelled their bookings last weekend. Unusual Kim made a brief visit to China in October to attend a ceremony marking the 76th anniversary this year of China's official entry into the Korean War. China's intervention marked a turning point in the war. During that visit, which lasted less than a day, he was received by Wang Huning, one of the ideological forces within the Chinese Communist Party. It is very unusual for Kim to leave the country. As far as is known, China is the only country the North Korean leader has visited in the past three years. Kim's upcoming visit comes about two weeks after the APEC summit in China, where Xi Jinping sat down with US President Trump and Russian President Putin. North Korea is not an APEC member, but for weeks there were rumours that Kim would also make an appearance there to meet Trump. Chinese mediation? That trip did not ultimately take place. China did announce that it was willing to mediate for a new meeting between Kim and Trump. In 2018, Trump was the first American leader in years to speak with the North Korean head of state. In two weeks, Xi travels to the United States to attend the G20 summit. He is expected to speak with Trump there about North and South Korea. It is not yet clear when Kim will arrive in China. It is also not known who will accompany him. What is clear is that this is an official state visit. According to Chinese protocol, it is customary for Xi Jinping to receive him.",
+    "sourceHash": "9d2bae84be46",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -19899,6 +20218,17 @@
     "translated": "2026-11-11"
   },
   {
+    "id": "news:5f0f231d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The bizarre wish list of the minority coalition",
+    "lead": "Cartoon: more, better, everything",
+    "sourceHash": "1edbad9a6cef",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:5f215e34",
     "language": "en",
     "sourceLanguage": "nl",
@@ -19998,6 +20328,17 @@
     "translated": "2026-11-29"
   },
   {
+    "id": "news:5f81904d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'We live near each other, but got to know each other through a dating app'",
+    "lead": null,
+    "sourceHash": "39d0ecd427fe",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:5fa2284d",
     "language": "en",
     "sourceLanguage": "nl",
@@ -20047,7 +20388,7 @@
     "sourceLanguage": "nl",
     "title": "Israel agrees to trial of international force to disarm Hamas",
     "lead": "Israel gave the green light on Sunday for a first trial with an international stabilisation force in Gaza. It will be responsible for disarming Hamas. The government agreed after weeks of pressure from the United States.",
-    "sourceHash": "b6195e79e25d",
+    "sourceHash": "6977d77a1c70",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -20216,6 +20557,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:60942e48",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Not integration course participants, but white Dutch people should sign against antisemitism, anti-Muslim hatred and genocide",
+    "lead": "While newcomers, Muslims and pro-Palestinian demonstrators are constantly under a magnifying glass, far-right sympathies, anti-Muslim racism and the whitewashing of war crimes against Palestinians are remarkably treated mildly, with excuses or even facilitated",
+    "sourceHash": "60a8c6f774f3",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:609af5a",
@@ -20592,6 +20944,17 @@
     "translated": "2026-11-25"
   },
   {
+    "id": "news:62b27adc",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Israel allows trial with international stabilisation force in Gaza",
+    "lead": null,
+    "sourceHash": "674c4b2f02e9",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:62b68509",
     "language": "nl",
     "sourceLanguage": "en",
@@ -20867,6 +21230,17 @@
     "translated": "2026-11-06"
   },
   {
+    "id": "news:64781ddd",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Are you already fed up with it?",
+    "lead": "Cartoon Marc-Jan Janssen",
+    "sourceHash": "305b99a3c4e9",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:6482bb6d",
     "language": "nl",
     "sourceLanguage": "en",
@@ -20931,17 +21305,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
-  },
-  {
-    "id": "news:65155b42",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "How can you go winter sports as sustainably as possible?",
-    "lead": null,
-    "sourceHash": "82c9a898cb09",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
   },
   {
     "id": "news:652b9a46",
@@ -21527,6 +21890,17 @@
     "translated": "2026-11-25"
   },
   {
+    "id": "news:6848e94f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Indonesian president Prabowo claims dismissed police chief wanted to kill him",
+    "lead": "Indonesian President Prabowo Subianto has accused a former police chief of involvement in a plot to destabilise the government and kill him. It is the first time he has spoken in detail about the arrest this month of six suspects on charges of high treason.",
+    "sourceHash": "535d4abef96c",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:685661c8",
     "language": "en",
     "sourceLanguage": "nl",
@@ -21879,6 +22253,17 @@
     "translated": "2026-11-24"
   },
   {
+    "id": "news:6a7ce9f8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Memphis lashes out at Corinthians board: 'I am ashamed of our performance'",
+    "lead": "Memphis Depay lashed out hard on Sunday at the board of his club Corinthians. According to Oranje's all-time top scorer, the departing directors must offer their apologies.",
+    "sourceHash": "63df41cbddb2",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:6a837e11",
     "language": "en",
     "sourceLanguage": "nl",
@@ -21899,17 +22284,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-12"
-  },
-  {
-    "id": "news:6adb244c",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "In these 13 places in the Netherlands, the ground contains dangerously high levels of PFAS",
-    "lead": "In at least thirteen places in our country, the ground or water contains so much PFAS that it poses a danger to people. This is according to an inventory by the government. To avoid further endangering the health of residents, remediation is required. This is proceeding with difficulty, for example because there is squabbling over who should pay the bill. And the problem is probably much bigger still.",
-    "sourceHash": "a6d5c076fdfd",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:6b033121",
@@ -22174,17 +22548,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-28"
-  },
-  {
-    "id": "news:6c877325",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Double accident on A28, police car hit",
-    "lead": "Two accidents shortly after each other on the A28 near De Punt, on the border between Drenthe and Groningen. First, two cars collided, then a police car that was on the scene to assist was hit.",
-    "sourceHash": "7856ad4a8866",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:6c885163",
@@ -22561,6 +22924,17 @@
     "translated": "2026-11-15"
   },
   {
+    "id": "news:6eb849a0",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Dichte mist veroorzaakt meerdere ongevallen en stopt scheepvaartverkeer in Nederland",
+    "lead": "In de nacht naar maandag vonden in heel Nederland een aantal ongevallen plaats doordat dichte mist het zicht verminderde, waaronder twee botsingen waarbij voertuigen in sloten terechtkwamen.",
+    "sourceHash": "d3ca5c9ebdf4",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:6ee22bd4",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22762,9 +23136,9 @@
     "id": "news:707bdfd2",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Road users warned of dense fog",
-    "lead": "Anyone who has to go out this evening or tomorrow morning may encounter dense fog in the west and centre of the country. The <entity id=\"org:koninklijk-nederlands-meteorologisch-instituut\">KNMI</entity> warns that visibility is locally less than 200 metres. This may lead to dangerous situations and delays on the road.",
-    "sourceHash": "217aaa751119",
+    "title": "KNMI: localised chance of dense fog",
+    "lead": "Anyone who has to go out on the road tonight or tomorrow morning may encounter fog in many places. The KNMI warns that dense fog may occur locally. This could lead to dangerous situations and delays on the road.",
+    "sourceHash": "ccc7f5ae8614",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -23001,6 +23375,17 @@
     "translated": "2026-11-17"
   },
   {
+    "id": "news:71e14a95",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Van Bronckhorst on negative milestone for Feyenoord: 'I have experienced worse'",
+    "lead": "For the second time in his coaching career, Giovanni van Bronckhorst is experiencing a long run of matches without a win with Feyenoord. Nevertheless, the coach remains positive and combative.",
+    "sourceHash": "694538eb6c10",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:71f1ecfe",
     "language": "en",
     "sourceLanguage": "nl",
@@ -23076,6 +23461,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-11"
+  },
+  {
+    "id": "news:724dbf8f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "A radical right wind is set to blow in Spain",
+    "lead": null,
+    "sourceHash": "cb0301022824",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:72582901",
@@ -23505,17 +23901,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-16"
-  },
-  {
-    "id": "news:74aa6086",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "'Her language is clear, her sentences lively, her words precise and her intention warm'",
-    "lead": null,
-    "sourceHash": "6edaf5591e0f",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:74b9487",
@@ -24200,17 +24585,6 @@
     "translated": "2026-11-30"
   },
   {
-    "id": "news:780b20e5",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Zelensky confirms: Ukraine behind attack on Russian navy ship off Libya",
-    "lead": "Ukrainian President Volodymyr Zelensky confirms that his country carried out an attack on a Russian navy ship off Libya. He says on X that the vessel has been sunk and speaks of an exemplary operation.",
-    "sourceHash": "e0826b80f6da",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:78179605",
     "language": "en",
     "sourceLanguage": "nl",
@@ -24387,6 +24761,17 @@
     "translated": "2026-11-09"
   },
   {
+    "id": "news:79073954",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "A year after stopping iconic podcast, Bas, Chris and Domien return with new project: 'We are going in search of happiness'",
+    "lead": "Bas, Chris and Domien are going in search of happiness. For years the trio made the well-known Man man man, the podcast . But after they stopped a year ago, the itch returned. And so they return next week with a new, weekly podcast.",
+    "sourceHash": "a40ad2c6baee",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:790a8043",
     "language": "en",
     "sourceLanguage": "nl",
@@ -24396,6 +24781,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
+  },
+  {
+    "id": "news:791c8497",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Renting out through Airbnb is professionalising, strict municipal rules are reinforcing this",
+    "lead": "<entity id=\"org:gemeente-amsterdam\">Amsterdam</entity> has a strict policy on holiday rentals of homes compared with other Dutch municipalities. For example, there is a licensing requirement, and private homes may not be rented out for more than thirty nights a year. The municipality wants to prevent nuisance caused by over-tourism, and to prevent homes being bought up in the tight housing market to rent out as holiday homes or illegal hotels.",
+    "sourceHash": "e722de6c0ef9",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:792a01cb",
@@ -24737,17 +25133,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-14"
-  },
-  {
-    "id": "news:7b34aa65",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Concertgoers cough and splutter in Manchester due to unknown substance",
-    "lead": "In Manchester, 12.000 people were evacuated during a concert by American rapper Don Toliver. Towards the end of his show, an unknown substance was released, causing people to cough, get eye irritation and have trouble breathing.",
-    "sourceHash": "349e11f42b77",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:7b421327",
@@ -25146,6 +25531,17 @@
     "translated": "2026-11-24"
   },
   {
+    "id": "news:7ddadaf",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The month of November in pictures",
+    "lead": "Every day thousands of photos from all over the world flow into our picture archives. From shocking current events to serene landscapes, from breaking news to seemingly small moments. What do you choose when everything happens at once? Where do you put the emphasis, and which images stay with you? Every month the photo desk of NRC selects the photos that made the most impression.",
+    "sourceHash": "4570de81da03",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:7de57de1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -25210,6 +25606,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-05"
+  },
+  {
+    "id": "news:7e0ebd00",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "14 French runners arrested in Chile for entering archaeological site",
+    "lead": "Chilean police have arrested fourteen French runners on suspicion of violating an archaeological site. They took part in a running race in northern Chile.",
+    "sourceHash": "1ee8a6636e6f",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:7e1a6a93",
@@ -25366,17 +25773,6 @@
     "translated": "2026-11-27"
   },
   {
-    "id": "news:7ea4871e",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Passports for sale: Romania opened the door to Russians linked to the Kremlin",
-    "lead": "In Romania, forged citizenship certificates were converted into official EU identity documents for years. Sanctioned Russians reportedly benefited from this route. The Romanian authorities were warned, but are having great difficulty stopping the forgeries.",
-    "sourceHash": "1151f3df8914",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:7eafd5e1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -25408,6 +25804,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:7edb827d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Jerry Afriyie fought against Zwarte Piet for future generations, but neglected his own children: 'I was never there'",
+    "lead": null,
+    "sourceHash": "2eca3e5fbc4b",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:7edfec3d",
@@ -25641,6 +26048,17 @@
     "translated": "2026-11-05"
   },
   {
+    "id": "news:807f9003",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Roads closed due to fire in shed with fireworks in Middelharnis",
+    "lead": "Due to a fire breaking out at Oost Voorgors in Middelharnis, several roads in the area have been closed. This is reported by the Rotterdam-Rijnmond safety region.",
+    "sourceHash": "cca2e59c7709",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:80b9f464",
     "language": "en",
     "sourceLanguage": "nl",
@@ -25751,17 +26169,6 @@
     "translated": "2026-11-03"
   },
   {
-    "id": "news:814b76e0",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "With new actor as Bond, the battle between luxury brands could also break out",
-    "lead": "With the announcement of the new James Bond, the battle between luxury brands for a prominent place in the new film can begin. From watches to cars, and from suits to champagne: for well over half a century, the films have been a way for all kinds of brands to stand in the spotlight. This time the battle looks set to be extra exciting.",
-    "sourceHash": "eeca7dcd5625",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:814eaee1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -25776,9 +26183,9 @@
     "id": "news:815c36d0",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Right wins in Spain, Prime Minister Sánchez concedes election defeat",
-    "lead": "Spain, which until now has had the most left-wing government in Europe, is making a turn to the right. With 92 percent of the votes counted, a conservative coalition of the largest opposition party, the conservative PP, together with the radical-right Vox would have enough seats to form a government. Spanish Prime Minister Pedro Sánchez has conceded his defeat.",
-    "sourceHash": "af82db8bc429",
+    "title": "Right wins in Spain, Prime Minister Sánchez admits election defeat",
+    "lead": "Spain, until now with the most left-wing government in Europe, is turning to the right. With nearly all votes counted, a conservative coalition of the largest opposition party, the conservative PP, together with the radical-right Vox has enough votes to form a government. Spanish Prime Minister Pedro Sánchez has conceded his defeat.",
+    "sourceHash": "189db7b30c04",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -25815,17 +26222,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-27"
-  },
-  {
-    "id": "news:81c60aae",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "'Something in his energy, style and movement means I always pick him out first'",
-    "lead": null,
-    "sourceHash": "31ae8565528f",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-29"
   },
   {
     "id": "news:81c795de",
@@ -25947,17 +26343,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
-  },
-  {
-    "id": "news:826c1d96",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Charlotte (30) and Darius (29): 'I thought: who is that funny flierefluiter who has the whole group laughing?'",
-    "lead": null,
-    "sourceHash": "ce2667b0e229",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-29"
   },
   {
     "id": "news:828930d9",
@@ -26147,6 +26532,17 @@
     "translated": "2026-11-28"
   },
   {
+    "id": "news:8357e8e2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Man steals Meta glasses in Canada, but gives himself away by switching on the video function in the shop",
+    "lead": "A thief gave himself away in a really clumsy way in Cookstown, Canada. The man stole a pair of Meta glasses from an optician, but then switched on the video function while looking straight into the mirror. A description is therefore not difficult for the police to produce.",
+    "sourceHash": "76dac65b8f6e",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:836140eb",
     "language": "en",
     "sourceLanguage": "nl",
@@ -26222,6 +26618,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:83dcaa9c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Flames blaze through barn containing fireworks in Middelharnis",
+    "lead": "In Middelharnis in South Holland, flames are spreading through a warehouse. The detached warehouse stores, among other things, fireworks and gas cylinders.",
+    "sourceHash": "d73e1fbd91b0",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:840bab88",
@@ -26530,6 +26937,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-20"
+  },
+  {
+    "id": "news:856a6e93",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Wistfully I walked down the Reguliersbreestraat: where are the squatters of old and who still drinks milk?",
+    "lead": null,
+    "sourceHash": "f98e8711f4e0",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:856d55c5",
@@ -26851,6 +27269,17 @@
     "translated": "2026-11-08"
   },
   {
+    "id": "news:873f35cd",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "How You can see everything became one of the most talked-about documentaries of all time",
+    "lead": "Never before has an American documentary caused such a stir as You can see everything. This three-hour film about master fraudster Elizabeth Holmes makes viewers think about our insatiable hunger for true stories. Will the whole of the Netherlands soon be talking about this potential Oscar candidate, which is already being shown at countless preview screenings?",
+    "sourceHash": "4f9c58d29af5",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:875da4df",
     "language": "en",
     "sourceLanguage": "nl",
@@ -27003,6 +27432,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-29"
+  },
+  {
+    "id": "news:8868e400",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Getting home equity paid out during retirement, AFM is worried",
+    "lead": "Today in the Dagkoers: older homeowners are cashing in their home equity, but the AFM is worried, a Flemish biscuit brand is growing into a stock market wonder and Transavia is cutting jobs to save €200 mln.",
+    "sourceHash": "11fae9e8b99c",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:8879ac07",
@@ -27179,6 +27619,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:8974d67d",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Groningse autoriteiten dringen er bij de Nederlandse regering op aan Eemshaven van de shortlist voor een kerncentrale te halen",
+    "lead": "De regering moet Eemshaven van haar shortlist van mogelijke locaties voor een nieuwe kerncentrale halen.",
+    "sourceHash": "3562bf256056",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:897ed3f3",
@@ -27368,6 +27819,17 @@
     "translated": "2026-11-29"
   },
   {
+    "id": "news:8a808904",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Muse serves up a glittering rock spectacle planned down to the last detail",
+    "lead": null,
+    "sourceHash": "b30c98687e55",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:8a9498b1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -27536,9 +27998,9 @@
     "id": "news:8b569924",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Dense fog causes problems on the road and on the water, pusher boat collides with bridge",
+    "title": "Dense fog causes problems on the road and on the water – pusher boat collides with bridge",
     "lead": null,
-    "sourceHash": "1695429fc4b0",
+    "sourceHash": "358bb4e425dc",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -28226,17 +28688,6 @@
     "translated": "2026-11-14"
   },
   {
-    "id": "news:8ef7fa77",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "NYT: Alice Huang had contact with China during affair with Nvidia boss",
-    "lead": "Alice Huang, the woman at the centre of the Nvidia scandal, reportedly had contact with China during her affair with top executive Jensen Huang. That is what the New York Times reports, based on American intelligence sources.",
-    "sourceHash": "0b44c8216397",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
-  },
-  {
     "id": "news:8ef81d9",
     "language": "en",
     "sourceLanguage": "nl",
@@ -28323,17 +28774,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
-  },
-  {
-    "id": "news:8f3ed95d",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Two deaths in 5 days, but inspectorate does nothing: care providers investigate themselves after deaths",
-    "lead": "Within 5 days, two vulnerable clients of care company Zorg4Noord died in a polluted building in Groningen. The government did not carry out its own investigation. Organisations investigate themselves and the inspectorate relies on that paper reality.",
-    "sourceHash": "48123d880b28",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:8f651a43",
@@ -28886,6 +29326,17 @@
     "translated": "2026-11-02"
   },
   {
+    "id": "news:920967d9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Made in France for the price of Made in China. This French company is making clothing itself again",
+    "lead": null,
+    "sourceHash": "cc769606b0ab",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:9209cfd8",
     "language": "en",
     "sourceLanguage": "nl",
@@ -29299,6 +29750,17 @@
     "title": "Prada vs Dior: as a counterweight to AI, fashion houses opt for Christmas campaigns with visible craftsmanship",
     "lead": "This year's Christmas campaigns by Prada and Dior are 'handmade' animated videos. With them, the fashion houses are responding to the revaluation of craftsmanship in the AI era: exclusivity in a new guise. Reactions to the films vary widely.",
     "sourceHash": "7a22e1e7d2eb",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:949e8334",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Yesilgöz stays, and so do her problems",
+    "lead": "It was a tense weekend at the VVD members' congress. Would party leader Dilan Yesilgöz resign or not? She stayed, but not without grumbling.",
+    "sourceHash": "b77386d58d49",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -30151,6 +30613,17 @@
     "translated": "2026-11-12"
   },
   {
+    "id": "news:98c470e2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Darts player who brings Christmas to Ally Pally risks sitting at home himself: 'It hurts terribly'",
+    "lead": "Is the Christmas feeling complete without Ricky Evans at the darts World Championship? For many darts fans the answer is clear: absolutely not. Yet a World Championship without the colourful Englishman at Ally Pally is a real possibility. Today he gets his very last chance to qualify.",
+    "sourceHash": "3e9a55fa290b",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:98c7e085",
     "language": "en",
     "sourceLanguage": "nl",
@@ -30226,6 +30699,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
+  },
+  {
+    "id": "news:996f4d93",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "EW Top 500 companies: these are the largest companies in the car trade, with large dealer groups dominating",
+    "lead": "Pon Holdings again leads the sector ranking this year with a turnover of almost 9.7 billion euros. Mossel Automotive Group follows with 5.9 billion euros, and Koninklijke Louwman Group completes the top three with almost 2.7 billion euros. With Broekhuis Groep and AutoBinck Group added, the sector has five companies in total with a turnover […]",
+    "sourceHash": "fb4eb887fd29",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:9992d9ec",
@@ -30325,17 +30809,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
-  },
-  {
-    "id": "news:9a0d7728",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Intratuin staff shaken after fatal fall at Christmas show: 'We were there within seconds'",
-    "lead": "The woman who fell on an escalator at the Santafia Christmas attraction in the Intratuin in Duiven on Thursday afternoon has died. The <entity id=\"org:politie\">politie</entity> reports this. She is a 78-year-old from Apeldoorn. The owner of the Intratuin is shaken: \"Terrible to hear, we would like to get in touch with the family.\"",
-    "sourceHash": "3709ccc05c58",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
   },
   {
     "id": "news:9a2e6c3",
@@ -30721,17 +31194,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
-  },
-  {
-    "id": "news:9c931be",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Frost and plenty of sun: the Netherlands faces a few dry, cold days",
-    "lead": "Last night, for the first time this season, Twente recorded moderate frost: -7.1. Today it is cloudy at first in Limburg, elsewhere in the country the sun is shining, but with some cloud banks in the north. The coming nights will be freezing again.",
-    "sourceHash": "1ebb54444c3f",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:9c9dc306",
@@ -31260,6 +31722,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:9fb40176",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "ICC staff cannot travel to New York, so the case against Duterte starts here",
+    "lead": null,
+    "sourceHash": "d87c41b2b853",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:9fb4fc02",
@@ -32098,6 +32571,17 @@
     "translated": "2026-11-12"
   },
   {
+    "id": "news:a45cd9a3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "First the laughs, then the thumbscrews. Europe journalist Tijn Sadée was always cheerful but also asked the tough questions",
+    "lead": "Good-humoured, energetic, headstrong, the eternal ringleader, a rascal. During his work as correspondent, among others for NRC, in Eastern Europe and in Brussels, Tijn Sadée always got people talking. \"He never became cynical. He had a boyish curiosity.\"",
+    "sourceHash": "a1d9e60fc333",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:a462a60b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -32250,17 +32734,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-27"
-  },
-  {
-    "id": "news:a5076113",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Waroeng Padang Lapek's food is just as spicy as in Sumatra: 'I sometimes warn people'",
-    "lead": null,
-    "sourceHash": "779aa30e3279",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-24"
   },
   {
     "id": "news:a50b650d",
@@ -32714,6 +33187,17 @@
     "translated": "2026-11-17"
   },
   {
+    "id": "news:a7a06454",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "While Jetten urged us to shower for less time, gas use at the Catshuis went through the roof",
+    "lead": "For years the Catshuis, the official residence of the prime minister, has used an enormous amount of gas and electricity. Documents requested by FTM show that there is all sorts wrong. For example, the air conditioning is also on in winter, and even when no one is present, and the thermostat has 'various communication faults'. The problems have been known since at least 2022.",
+    "sourceHash": "94607a7d78f0",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:a7a71f22",
     "language": "en",
     "sourceLanguage": "nl",
@@ -33055,6 +33539,28 @@
     "translated": "2026-11-30"
   },
   {
+    "id": "news:a99f07d9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Israel agrees to trial of international stabilisation force in Gaza",
+    "lead": "The Israeli cabinet has agreed to admit a first pilot project with an international stabilisation force in Gaza. Such a force would first be tasked with disarming the Palestinian movement Hamas, the Israeli Ministry of Foreign Affairs reports.",
+    "sourceHash": "eb083d875a7d",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:a9e5d5db",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Photographer Marjolein Busstra spent a year with the Amsterdam vice squad. 'There are a lot of nasty things going on that are not punishable'",
+    "lead": null,
+    "sourceHash": "044cea9b54e8",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:a9e6c594",
     "language": "en",
     "sourceLanguage": "nl",
@@ -33143,6 +33649,17 @@
     "translated": "2026-11-12"
   },
   {
+    "id": "news:aa213e61",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Maarten Paes received a message from Ter Stegen after an unexpected starting place in the Klassieker: 'I am very privileged'",
+    "lead": "On Saturday evening he was suddenly told he would be keeping goal against Feyenoord. After a hesitant start, Maarten Paes once again proved himself a penalty killer and the saviour of Ajax. \"It takes some getting used to not keeping goal for six years, but at Ajax and behind Marc it feels like a privilege.\"",
+    "sourceHash": "05dc24fdaeb8",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:aa2d1695",
     "language": "en",
     "sourceLanguage": "nl",
@@ -33204,17 +33721,6 @@
     "title": "Grootste kerstboom van Nederland in IJsselstein voor de 28e keer verlicht",
     "lead": "Voor de 28e keer zijn de lichten aangedaan in IJsselstein, langs de spanbanden van de Gerbrandytoren, ook bekend als de zendmast van Lopik.",
     "sourceHash": "bc1ebe5b0328",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-29"
-  },
-  {
-    "id": "news:aa85d197",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Lunet (69) met Piet (76) on the Rembrandtplein: 'I looked beyond his clothes and his farmer's accent, and I am very glad I did'",
-    "lead": null,
-    "sourceHash": "05de086a19b6",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-29"
@@ -33429,6 +33935,17 @@
     "translated": "2026-11-30"
   },
   {
+    "id": "news:ac507ffd",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "After eight years in opposition, the right is back in power in Spain: 'Finally change, I was so fed up with all that corruption'",
+    "lead": null,
+    "sourceHash": "deb37914e4c4",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:ac613547",
     "language": "en",
     "sourceLanguage": "nl",
@@ -33495,6 +34012,17 @@
     "translated": "2026-11-01"
   },
   {
+    "id": "news:acbcea6b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "More than seventy injured at anti-government protests in Albania",
+    "lead": "Thousands of Albanians took to the streets again on Sunday in the capital Tirana to demand the resignation of Prime Minister Edi Rama. At least 72 people were injured this weekend at the student-led anti-government protests, mainly by rubber bullets.",
+    "sourceHash": "1094b5f03b8a",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:acc7dabb",
     "language": "en",
     "sourceLanguage": "nl",
@@ -33515,17 +34043,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
-  },
-  {
-    "id": "news:acd1123c",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Small saver rescued, but cabinet sees both right and left bloc leave grumpily anyway",
-    "lead": "In an ultimate attempt to gain support for the tax plans, the cabinet received three groups from opposition parties for negotiations on Friday. Behind the scenes it was delicate, and no deal is forthcoming. But there is hope for small savers and investors, insiders say.",
-    "sourceHash": "a3ae9a88e4ae",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
   },
   {
     "id": "news:acd3934",
@@ -33559,17 +34076,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-16"
-  },
-  {
-    "id": "news:ace6e3bb",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Is that even allowed? Applying for another job during working hours as a civil servant",
-    "lead": "The central government wants to cut 25,000 civil service jobs in the coming years. Municipalities are also cutting their staff. For example, <entity id=\"org:gemeente-amsterdam\">Amsterdam</entity> wants to eliminate as many as 2,500 fte by 2030, roughly one in nine jobs. The municipality has meanwhile introduced a tightened vacancy freeze, after dozens of civil servants were nonetheless hired despite an earlier freeze. For employees who fear for their jobs, that may be reason to start looking for other work in advance. But are you actually allowed to do so during working hours…",
-    "sourceHash": "c01c744293a8",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
   },
   {
     "id": "news:ad022e89",
@@ -33836,6 +34342,17 @@
     "translated": "2026-11-05"
   },
   {
+    "id": "news:ae44efb5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ukraine, Gaza, Sudan and El Niño: Red Cross opens giro number 5125 for all disasters this winter",
+    "lead": null,
+    "sourceHash": "64adedc05ac4",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:ae4851a2",
     "language": "en",
     "sourceLanguage": "nl",
@@ -33955,17 +34472,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-27"
-  },
-  {
-    "id": "news:aedfdf8d",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Wooden houses gain ground, but do not solve the housing shortage",
-    "lead": "From roof structures to complete homes, building with wood is quickly gaining ground. The share of new wooden homes in the Netherlands has more than tripled in five years. Even so, this sustainable building method turns out not to be enough to tackle the housing shortage.",
-    "sourceHash": "13f31032ec4b",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
   },
   {
     "id": "news:aee6ad1a",
@@ -34562,6 +35068,17 @@
     "translated": "2026-11-23"
   },
   {
+    "id": "news:b279495a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Yesilgöz's optimism is meaningless without a constructive VVD",
+    "lead": "It is outrageous that the minority cabinet now wants to continue with 'constructive opposition parties', while it does not govern particularly constructively itself.",
+    "sourceHash": "bf6dff1dab77",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:b28105b0",
     "language": "en",
     "sourceLanguage": "nl",
@@ -34934,6 +35451,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-11"
+  },
+  {
+    "id": "news:b4b25c50",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Oldest goalscorer of the century in the Eredivisie, Feyenoord keeps missing penalties in Klassieker",
+    "lead": "The fourteenth matchday in the VriendenLoterij Eredivisie was again interesting in terms of numbers. Based on data from Opta, we have listed the most striking statistics for you.",
+    "sourceHash": "5f9581957525",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:b4b94b98",
@@ -35310,6 +35838,17 @@
     "translated": "2026-11-12"
   },
   {
+    "id": "news:b64aea4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Today misty at first, later sun in more and more places",
+    "lead": "In part of the country the day begins with (dense) mist. During the day the mist clears and the sun appears in more and more places. It remains dry for the time being.",
+    "sourceHash": "691aa0bd5763",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:b6661552",
     "language": "en",
     "sourceLanguage": "nl",
@@ -35555,9 +36094,9 @@
     "id": "news:b76f0627",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Transavia in rough weather: job cuts and wage restraint due to expensive kerosene",
-    "lead": "Now that the business model of European price fighters is under pressure, Transavia Netherlands must also intervene. 'We are in rough weather', says CEO Paul Terstegge.",
-    "sourceHash": "45988b86f686",
+    "title": "Transavia in serious trouble: job cuts and wage restraint due to expensive kerosene",
+    "lead": "Now that the business model of European low-cost carriers is under pressure, Transavia Netherlands must also take action. CEO Paul Terstegge wants to prevent forced dismissals, 'but I cannot foresee that'.",
+    "sourceHash": "2e0dc65ff02e",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -35588,9 +36127,9 @@
     "id": "news:b79d7e93",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Boat sails into Spijkenisserbrug in dense fog, shipping halted",
-    "lead": "On Sunday evening a pusher boat sailed into the Spijkenisserbrug. For safety reasons ships cannot use the waterway for the time being, <entity id=\"org:rijkswaterstaat\">Rijkswaterstaat</entity> reports. There is no disruption to road traffic: the Groene Kruisweg remains open as usual.",
-    "sourceHash": "2920343132e2",
+    "title": "Boat sails into bridge in dense fog, shipping obstructed",
+    "lead": "Shipping traffic on part of the Oude Maas remains obstructed on Monday morning after a pusher boat sailed into the Spijkenisserbrug on Sunday evening. Vessels cannot pass under the bridge for the time being, reports <entity id=\"org:rijkswaterstaat\">Rijkswaterstaat</entity>. There is no disruption to road traffic.",
+    "sourceHash": "5187afeed522",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -35671,6 +36210,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-29"
+  },
+  {
+    "id": "news:b83ded29",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Frenk is (briefly) back as city chronicler: Ay ay, captain, will you dance along?",
+    "lead": null,
+    "sourceHash": "f8d760fcc7c2",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:b8416ce",
@@ -35882,17 +36432,6 @@
     "translated": "2026-11-25"
   },
   {
-    "id": "news:b9bcad95",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Sietze (24) has three coffee carts and pays himself 2500 euros a month: 'That is partly based on how much my friends earn'",
-    "lead": null,
-    "sourceHash": "1381db684ee6",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
-  },
-  {
     "id": "news:b9e5f80c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -35935,6 +36474,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
+  },
+  {
+    "id": "news:ba548a1d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Right wins decisively in Spain",
+    "lead": "Prime Minister Sánchez has lost his gamble of calling early elections. The centre-right Partido Popular (PP) and the radical-right Vox together form a majority in parliament.",
+    "sourceHash": "98b041226ea3",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:ba663c08",
@@ -36023,6 +36573,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-26"
+  },
+  {
+    "id": "news:bae2d94",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Brother rapes sister in her own home and utterly destroys family: 'You have committed a terrible crime'",
+    "lead": "What should have been a pleasant evening turned into a family tragedy through the actions of S. (38). In March of this year he raped his sister in her bed at her home in Borne. In court it emerged that the family has been completely torn apart by the act.",
+    "sourceHash": "795d9a3ddd52",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:bae7d2bf",
@@ -36254,6 +36815,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-11"
+  },
+  {
+    "id": "news:bc206180",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Witnesses of Philippine war on drugs take the stand in criminal case against still popular former president",
+    "lead": null,
+    "sourceHash": "3ec33c498b45",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:bc48d26",
@@ -36619,6 +37191,17 @@
     "translated": "2026-10-31"
   },
   {
+    "id": "news:bedcdcac",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Hundreds of empty beer kegs stolen in break-in at Amersfoort brewery",
+    "lead": "Thieves stole hundreds of beer kegs from the Rock City Brewing brewery in Amersfoort during the night from Saturday to Sunday. The company estimates the damage at around 10,000 euros.",
+    "sourceHash": "d9e0532a3010",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:bef989ab",
     "language": "en",
     "sourceLanguage": "nl",
@@ -36694,6 +37277,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
+  },
+  {
+    "id": "news:bfd86a91",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Drie doden en één zwaargewonde na frontale botsing in Drenthe",
+    "lead": "Zondagmiddag kwamen drie mensen om het leven en raakte een ander zwaargewond bij een frontale botsing tussen een taxi en een personenauto op de N381 in de noordoostelijke provincie Drenthe.",
+    "sourceHash": "5b22248c3324",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:bfe64295",
@@ -36839,6 +37433,17 @@
     "translated": "2026-11-24"
   },
   {
+    "id": "news:c0e89fc1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The International Criminal Court must prove itself in the Duterte case",
+    "lead": "On Monday, the case against former Philippine president Rodrigo Duterte begins at the International Criminal Court in The Hague. A great deal is at stake: critics who argued that the court seemed to have targeted mainly African leaders so far may be silenced.",
+    "sourceHash": "150e896d361c",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:c0ed36eb",
     "language": "en",
     "sourceLanguage": "nl",
@@ -36848,17 +37453,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-26"
-  },
-  {
-    "id": "news:c0ed3e47",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Can we skate and build snowmen this winter? These are the forecasts",
-    "lead": null,
-    "sourceHash": "3154ba2ae051",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-23"
   },
   {
     "id": "news:c0eda467",
@@ -37235,17 +37829,6 @@
     "translated": "2026-11-25"
   },
   {
-    "id": "news:c26219c",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Stien (32) and Geert (26) met at bar San Francisco on the Zeedijk: 'We both lied about our age'",
-    "lead": null,
-    "sourceHash": "e9b3444f9374",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-29"
-  },
-  {
     "id": "news:c26ee950",
     "language": "en",
     "sourceLanguage": "nl",
@@ -37477,6 +38060,17 @@
     "translated": "2026-11-25"
   },
   {
+    "id": "news:c4022680",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "It was simply a huge blunder by Lindhout and the KNVB could say that today too",
+    "lead": "In his weekly column, Willem van Hanegem naturally looks back on the Klassieker on Sunday at De Kuip, where Feyenoord and Ajax drew 1-1. \"Sem Steijn could have taken that penalty, but he always sits on the bench.\"",
+    "sourceHash": "7db6c60bf6eb",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:c40af4a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -37593,17 +38187,6 @@
     "title": "What remains after fourteen months as economic correspondent in the US? These encounters made an impression",
     "lead": "This is my last newsletter as economic correspondent in the United States. After fourteen months dominated by import tariffs, inequality and inflation (and much more), I am returning to Europe. In this letter I once more reflect on the encounters with Americans that taught me the most about the country.",
     "sourceHash": "284602ff459d",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-24"
-  },
-  {
-    "id": "news:c4ac955d",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Stephan kept believing in hydrogen, now its fuel suddenly becomes competitive with diesel. 'Delivery vans too will switch en masse'",
-    "lead": null,
-    "sourceHash": "67a78d24b68c",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
@@ -38269,6 +38852,17 @@
     "translated": "2026-11-29"
   },
   {
+    "id": "news:c8cf4740",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Major fire in warehouse with large quantities of seriously illegal fireworks in Middelharnis, around fifty residents evacuated",
+    "lead": "A fire broke out in a warehouse in Middelharnis during the night from Sunday to Monday. According to the <entity id=\"org:politie\">politie</entity>, heavily illegal fireworks are stored in the premises. Because of the risk of explosion, ten surrounding homes were evacuated and a 50-metre safety zone was set up. No injuries have been reported.",
+    "sourceHash": "52006b3f0dcd",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:c8d6eab1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -38643,6 +39237,17 @@
     "translated": "2026-11-06"
   },
   {
+    "id": "news:caac6c40",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Justice uses interactive dossier for the first time to solve cold case",
+    "lead": "More than thirty years after the brutal murder of Antoinette Bont from Groningen, the <entity id=\"org:politie\">politie</entity> and the <entity id=\"org:openbaar-ministerie\">Openbaar Ministerie</entity> hope for a breakthrough. For the first time, justice is using a police drawing and an extensive online interactive dossier to find answers.",
+    "sourceHash": "76176f569f93",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:cad7736a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -38679,9 +39284,9 @@
     "id": "news:cb0f4bf9",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Body of German teenager (14) found in swimming pool water slide",
-    "lead": "A 14-year-old boy died on Saturday while riding a water slide at the 'Badkap' swimming pool in the town of Albstadt, in south-western Germany. Two visitors found the boy lifeless in the water slide on Saturday, police said.",
-    "sourceHash": "3c2c03c97fa4",
+    "title": "Body of German teenager (14) found in pool's whitewater slide",
+    "lead": "A 14-year-old boy died on Saturday while riding a whitewater slide at a swimming pool in Albstadt, in south-western Germany. Two visitors found the boy lifeless in the whitewater slide on Saturday, according to the police.",
+    "sourceHash": "1e60df479a8a",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -38707,6 +39312,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-29"
+  },
+  {
+    "id": "news:cb411bc1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live: Stock trading got off to a cheerful start to the new week.",
+    "lead": "Both the AEX and the Midkap index got off to a winning start. It is the technology shares that are pulling the cart.",
+    "sourceHash": "a7b52c6dc4a4",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:cb69b0e9",
@@ -39831,6 +40447,17 @@
     "translated": "2026-11-25"
   },
   {
+    "id": "news:d175f18c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Why do men so often sit with their legs wide apart?",
+    "lead": null,
+    "sourceHash": "fa25e0b7aa2a",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:d17b23a6",
     "language": "en",
     "sourceLanguage": "nl",
@@ -40106,6 +40733,17 @@
     "translated": "2026-11-29"
   },
   {
+    "id": "news:d2b54ff5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Winter War",
+    "lead": "COLUMN: The first winter fun was brief but intense. People even went out onto ice we had never heard of. The thaw set in yesterday and now it is all over again. Here, at least. On Europe's eastern borders, not so. A hellish winter lies ahead. Today is 30 November […] Read more posts on Sargasso",
+    "sourceHash": "5a91ca4b2de2",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:d2cc69c8",
     "language": "en",
     "sourceLanguage": "nl",
@@ -40120,9 +40758,9 @@
     "id": "news:d2d7fb0e",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Right-wing bloc largest in Spanish elections, Prime Minister Sánchez concedes loss",
-    "lead": "The right-conservative PP and the far-right party Vox have won a parliamentary majority in the Spanish elections. The socialist PSOE party of Prime Minister Pedro Sánchez takes a beating after a build-up of crises.",
-    "sourceHash": "baaf6facdcb0",
+    "title": "Right-wing bloc largest in Spanish election, Prime Minister Sánchez concedes defeat",
+    "lead": "The right-wing conservative PP and the radical right-wing party Vox have won a parliamentary majority in the Spanish election. The socialist PSOE party of Prime Minister Pedro Sánchez is taking a beating after a build-up of crises.",
+    "sourceHash": "1f41ae40c82f",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
@@ -40610,6 +41248,28 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-28"
+  },
+  {
+    "id": "news:d55b0a02",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'Groundbreaking': housing association may end rental contracts of sitting tenants",
+    "lead": null,
+    "sourceHash": "55b2cdf0ba7a",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
+    "id": "news:d56493fa",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Feijóo claims victory in Spanish elections: 'Spain has asked for change'",
+    "lead": "The leader of the conservative People's Party (PP) in Spain, Alberto Núñez Feijóo, claimed victory in the Spanish parliamentary elections in a speech. \"Thank you from the bottom of my heart,\" he told his supporters. \"Spain has asked for change, for radical change.\"",
+    "sourceHash": "42c7cbdf9f07",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:d56ba3d1",
@@ -41303,6 +41963,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:d91734b5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "How do trees know which way to grow?",
+    "lead": null,
+    "sourceHash": "57c82a281e9d",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:d9282f85",
@@ -42977,6 +43648,17 @@
     "translated": "2026-11-07"
   },
   {
+    "id": "news:e35a7716",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Perhaps a worldwide web was not such a good idea after all",
+    "lead": null,
+    "sourceHash": "4c22ee1e2cde",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:e36fd88b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -43362,6 +44044,17 @@
     "translated": "2026-11-27"
   },
   {
+    "id": "news:e57a4c48",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Almost 1,100 reports in one year: this is how visible the drug problem is in Utrecht",
+    "lead": "Open dealing, drug use on the streets and residents who feel unsafe. Almost 1,100 reports of nuisance caused by homeless people sleeping outdoors in one year. Unprecedented nuisance in the station area. The drug problem in Utrecht has become much more visible again in recent years. How did it come to this?",
+    "sourceHash": "01d20cf6e914",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:e59a6049",
     "language": "en",
     "sourceLanguage": "nl",
@@ -43442,12 +44135,12 @@
     "id": "news:e6198c0b",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Who protects victims when their data lies in the street?",
-    "lead": "Member of Parliament Henk Vermeer follows technological developments with above-average interest. Chantal Stekelenburg, as a cybersecurity specialist, is daily concerned with the disadvantages of digitalisation, but she is also strongly aware of all the good that technology brings.",
-    "sourceHash": "f3bac81dfc40",
+    "title": "Who protects victims when their data is out on the street?",
+    "lead": "She campaigns for women and minorities who are hit especially hard by a data breach. He is a familiar face in the standing House committee <entity id=\"org:tweede-kamer-commissie-diza\">Digitale Zaken</entity>. Cybersecurity expert Chantal Stekelenburg and Henk Vermeer, parliamentary leader of the BoerBurgerBeweging (BBB), both consider themselves critical techno-optimists. And they have more in common than that.",
+    "sourceHash": "183c4ec25280",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
-    "translated": "2026-11-27"
+    "translated": "2026-11-30"
   },
   {
     "id": "news:e63b7fcc",
@@ -43602,6 +44295,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-16"
+  },
+  {
+    "id": "news:e70dba8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Seedorf and Depay all but safe with Corinthians, which still has to play for a place in the Copa Sudamericana",
+    "lead": "In the penultimate round of the Brazilian league, Corinthians secured an important win. The team of coach Clarence Seedorf beat Grêmio 3-1 in front of their own fans.",
+    "sourceHash": "aa08ae24c7b9",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:e70ebec8",
@@ -43824,15 +44528,15 @@
     "translated": "2026-11-24"
   },
   {
-    "id": "news:e7fd4858",
+    "id": "news:e7ffbe8b",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "'They used to make jokes about my nose, but I think it's quite cute'",
-    "lead": null,
-    "sourceHash": "ae677e44a4f2",
+    "title": "Warning of fog across almost the whole country: visibility locally less than 200 metres",
+    "lead": "Anyone who had to head out on the road on Sunday evening or Monday morning could encounter dense fog across almost the entire country. The <entity id=\"org:koninklijk-nederlands-meteorologisch-instituut\">KNMI</entity> warned that visibility could locally be less than 200 metres.",
+    "sourceHash": "e4cb80a0a181",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
-    "translated": "2026-11-29"
+    "translated": "2026-11-30"
   },
   {
     "id": "news:e817921a",
@@ -44121,6 +44825,17 @@
     "translated": "2026-11-13"
   },
   {
+    "id": "news:e9a18895",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'I am speechless when she says her child has never seen anyone with a different skin colour'",
+    "lead": null,
+    "sourceHash": "289e2f9478ec",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:e9b6e527",
     "language": "en",
     "sourceLanguage": "nl",
@@ -44198,6 +44913,17 @@
     "translated": "2026-11-29"
   },
   {
+    "id": "news:ea46b2e1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "To save the Court from Trump, leading group pushes for postponement. But does that make sense? 'You should not question the foundations of the ICC'",
+    "lead": null,
+    "sourceHash": "824214884ace",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:ea5113a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -44218,6 +44944,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-28"
+  },
+  {
+    "id": "news:ea92826b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Almost no car can go faster than 250 kilometres per hour and this is the reason",
+    "lead": "Almost all fast saloons, SUVs and sports cars have a top speed of no more than 250 kilometres per hour. This is no coincidence. But why was this speed chosen, and which car manufacturers do not stick to it?",
+    "sourceHash": "14c6222d7b94",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:eaa506de",
@@ -44273,6 +45010,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-27"
+  },
+  {
+    "id": "news:eac68e80",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Advisory council: cabinet must do more to protect citizens against cybercrime",
+    "lead": "The cabinet must do more to protect the Dutch against cybercrime. That is the view of the Cyber Security Council (CSR) in an advisory report that is being handed to Minister of Justice <entity id=\"person:david-van-weel\">David van Weel</entity> today.",
+    "sourceHash": "fc72888e31f4",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:eaef853f",
@@ -44528,6 +45276,17 @@
     "translated": "2026-11-27"
   },
   {
+    "id": "news:ec861470",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "French runners arrested in Chile after climbing archaeological excavation",
+    "lead": "In Chile, fourteen French runners have got into serious trouble. They have been arrested for allegedly violating a protected archaeological excavation.",
+    "sourceHash": "d085bdd854b4",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:ec87377f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -44603,17 +45362,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-13"
-  },
-  {
-    "id": "news:ecf554bc",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Minister Hermans can already draft the apologies to post-COVID patients for 2040",
-    "lead": null,
-    "sourceHash": "e524a317e4a1",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
   },
   {
     "id": "news:ecf5e151",
@@ -44702,6 +45450,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-17"
+  },
+  {
+    "id": "news:ed681707",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Bijna de helft van de Nederlandse lokale politici meldt te maken te hebben gehad met bedreigingen en agressie, blijkt uit onderzoek",
+    "lead": "Het aantal lokale politici en bestuurders dat te maken heeft gehad met agressie, intimidatie of bedreigingen is ongeveer gelijk gebleven. Bijna de helft - 46 procent - meldt hier slachtoffer van te zijn geweest.",
+    "sourceHash": "4ea21ed36fe0",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:ed856460",
@@ -45639,6 +46398,17 @@
     "translated": "2026-11-25"
   },
   {
+    "id": "news:f2312353",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "What does the right's win in Spain mean? 'The question is how far they will go with demolition'",
+    "lead": null,
+    "sourceHash": "3ea3c673085e",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:f246f56e",
     "language": "nl",
     "sourceLanguage": "en",
@@ -46057,17 +46827,6 @@
     "translated": "2026-11-21"
   },
   {
-    "id": "news:f4e4a704",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Cabinet continues talks with opposition at Catshuis on Saturday",
-    "lead": null,
-    "sourceHash": "cab9de6b2f87",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-10-31"
-  },
-  {
     "id": "news:f4f29a36",
     "language": "en",
     "sourceLanguage": "nl",
@@ -46154,17 +46913,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-09"
-  },
-  {
-    "id": "news:f537d808",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Nore (22) gets 2119 euro per month, does not go out and drinks no alcohol: 'I always look at the price'",
-    "lead": null,
-    "sourceHash": "cd53630e8662",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-10"
   },
   {
     "id": "news:f53f934d",
@@ -46574,6 +47322,17 @@
     "translated": "2026-11-28"
   },
   {
+    "id": "news:f8810128",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "As drunk as a skunk: can animals become addicted too?",
+    "lead": null,
+    "sourceHash": "79bb47fc6973",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:f88f6016",
     "language": "en",
     "sourceLanguage": "nl",
@@ -46748,6 +47507,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:f91c5366",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Kremlin wants prison sentences of up to five years for sharing footage of Ukrainian attacks",
+    "lead": "Russia wants to make sharing footage of the aftermath of Ukrainian attacks a criminal offence with a new bill. Russians could face up to five years in prison for it. It is highly likely that the law will be passed.",
+    "sourceHash": "10c84aab57f6",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:f936c100",
@@ -46935,6 +47705,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-24"
+  },
+  {
+    "id": "news:fa086e5f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'Our heaven has been taken from us': rare tropical glacier in West Papua is nearly melted",
+    "lead": "The Nemangkawi glacier in a mountainous area in the heart of tropical West Papua is on the verge of disappearing for good. For the local Amungme community, it is a painful end to a long drawn-out loss. \"With the melting of the ice, our identity, our language and our civilisation will also disappear.\"",
+    "sourceHash": "4256d795afa7",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:fa1017bf",
@@ -47311,6 +48092,17 @@
     "translated": "2026-11-03"
   },
   {
+    "id": "news:fc697805",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Amateur footballer missing after a night out, teammate searches for him all night and calls police",
+    "lead": "The Eindhoven student football club Pusphaira lost two players after a party night got out of hand. One of them had gone missing during a night out in The Hague and was only found in the morning. The police found him in front of his own front door.",
+    "sourceHash": "ad16e84f2c82",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
+  },
+  {
     "id": "news:fc6e8d09",
     "language": "en",
     "sourceLanguage": "nl",
@@ -47562,6 +48354,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-25"
+  },
+  {
+    "id": "news:fe1dc1e4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Also read these three columns by Frenk der Nederlanden from the archive",
+    "lead": null,
+    "sourceHash": "22c90f82701f",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:fe1e8b14",
@@ -47826,6 +48629,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-07"
+  },
+  {
+    "id": "news:ffa33e16",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "KNMI lifts yellow warning for fog, but still foggy in many places",
+    "lead": "The KNMI lifted its yellow warning during the night from Sunday to Monday. The weather service had issued a warning for fog across virtually the whole country, with dense fog in places.",
+    "sourceHash": "7b62a9c9bd18",
+    "engine": "claude-haiku-5-5",
+    "method": "opencode-zen",
+    "translated": "2026-11-30"
   },
   {
     "id": "news:ffaab12f",
