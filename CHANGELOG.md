@@ -4,6 +4,15 @@ All notable changes to Staatsgraaf are recorded here. The format follows Keep a 
 
 ## [Unreleased]
 
+### Fixed (26-12-2026, outdated names)
+
+- Ministry names in ten descriptions follow the departments of 23-02-2026 and earlier renames. Dienst Terugkeer en Vertrek: Asiel en Migratie, now Justitie en Veiligheid. Staatstoezicht op de Mijnen and COVA: Klimaat en Groene Groei, now Economische Zaken en Klimaat. DICTU, RVO, RDI and NFIA: Economische Zaken, now Economische Zaken en Klimaat. Stichting Halt: Veiligheid en Justitie, now Justitie en Veiligheid. Rendac and NAK: Landbouw, Natuur en Voedselkwaliteit, now Landbouw, Visserij, Voedselzekerheid en Natuur. Source: Register van Overheidsorganisaties, 25-12-2026.
+- The website of Hoogheemraadschap van Rijnland was that of De Stichtse Rijnlanden (hdsr.nl); it is now rijnland.nl.
+- Six cabinet titles have an English name, and Klimaat en Groene Groei is "Climate and Green Growth", as government.nl writes it.
+- The party page of PRO links to progressiefnederland.nl.
+- The privacy page names two things it left out: logos on organisation pages load from the organisation's own website, and the browser remembers the large news view.
+- `ATTRIBUTION.md` says that news items show the outlet's lead and sometimes its picture, and the news sources page gives the current reason why Het Parool is not included.
+
 ### Fixed (26-12-2026, stuck refresh)
 
 - The 3-hourly refresh runs again. It had stopped on 01-12-2026, so news and office holders stayed at 30-11-2026.

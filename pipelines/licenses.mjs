@@ -662,7 +662,7 @@ export function buildAttribution(sources, media = null) {
   lines.push("## News");
   lines.push("");
   lines.push(
-    `${number(summary.news)} sources are news articles or news-outlet pages. Their publishers keep all rights, so Staatsgraaf links to them and shows only the headline and the link, never the article text or its images. No credit is owed beyond naming the outlet, which every link does.`,
+    `${number(summary.news)} sources are news articles or news-outlet pages. Their publishers keep all rights. Staatsgraaf shows the headline and the short lead from the outlet's own feed and, for some items, the picture, which loads from the outlet's server and is not copied. It never shows the article text. Every item names its outlet and links to the article.`,
   );
   lines.push("");
   lines.push("## Sources with no established licence");

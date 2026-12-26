@@ -316,7 +316,7 @@ export const PARTIES: PartyRecord[] = [
     abbrev: "PRO",
     name: { nl: "Progressief Nederland", en: "Progressive Netherlands" },
     color: "#00AA00",
-    website: null,
+    website: "https://progressiefnederland.nl",
     wiki: "https://nl.wikipedia.org/wiki/Progressief_Nederland",
     confidence: "medium",
     source: "https://commons.wikimedia.org/wiki/File:Progressief_Nederland_logo_liggend.svg",

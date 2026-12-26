@@ -19,7 +19,7 @@
  * "Ministry of Justice and Security", "Ministry of Social Affairs and
  * Employment", "Ministry of Defence". The three ministries created in 2024
  * use the English names on government.nl: "Ministry of Asylum and
- * Migration", "Ministry of Climate Policy and Green Growth", "Ministry of
+ * Migration", "Ministry of Climate and Green Growth", "Ministry of
  * Housing and Spatial Planning" (https://www.government.nl/latest/news/2024/07/02/schoof-government-sworn-in,
  * retrieved 19-09-2026).
  * - Independent body names follow each body's own official English name (for
@@ -157,7 +157,8 @@ const PORTFOLIO_EN: Record<string, string> = {
   "Sociale Zaken en Werkgelegenheid": "Social Affairs and Employment",
   "Volksgezondheid, Welzijn en Sport": "Health, Welfare and Sport",
   "Asiel en Migratie": "Asylum and Migration",
-  "Klimaat en Groene Groei": "Climate Policy and Green Growth",
+  "Klimaat en Groene Groei": "Climate and Green Growth",
+  "Werk en Participatie": "Work and Participation",
   "Wonen en Rijksdienst": "Housing and Spatial Planning",
   "Volkshuisvesting en Ruimtelijke Ordening": "Housing and Spatial Planning",
   "Buitenlandse Handel en Ontwikkelingssamenwerking":
@@ -222,6 +223,15 @@ function committeeRoleEn(role: string): string {
 
 /** English glosses for a handful of titles whose official form is fixed. */
 const POSITION_EXACT: Record<string, string> = {
+  // Cabinet titles as government.nl gives the portfolios (26-12-2026).
+  "Vice-Minister-President": "Deputy Prime Minister",
+  "Staatssecretaris Koninkrijksrelaties en Slagvaardige Overheid":
+    "State Secretary for Kingdom Relations and Effective Government",
+  "Staatssecretaris Onderwijs en Emancipatie":
+    "State Secretary for Primary and Secondary Education and Equality",
+  "Staatssecretaris Herstel Toeslagen": "State Secretary for Benefits Redress",
+  "Staatssecretaris Digitale Economie en Soevereiniteit":
+    "State Secretary for the Digital Economy and Sovereignty",
   "Directeur van het Kabinet van de Koning": "Director of the Royal Household",
   "Korpschef van de politie": "Chief constable of the police",
   "Nationale ombudsman": "National Ombudsman",
