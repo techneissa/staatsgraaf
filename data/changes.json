@@ -1684,8 +1684,8 @@
     "summary": "Benoeming: Mark Boumans wordt Burgemeester van Doetinchem.",
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     },
     "position": "pos:burgemeester-doetinchem",
     "organization": "org:gemeente-doetinchem",
@@ -4651,8 +4651,8 @@
     "summary": "Benoeming: Dirk-Siert Schoonman wordt Dijkgraaf van Waterschap Drents Overijsselse Delta.",
     "source": {
       "source": "src:koop-medewerkers-waterschappen",
-      "retrieved": "2026-10-06",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     },
     "position": "pos:dijkgraaf-drents-overijsselse-delta",
     "organization": "org:waterschap-drents-overijsselse-delta",
@@ -6192,8 +6192,8 @@
     "summary": "Benoeming: Michiel Schrier wordt Burgemeester van Vlieland.",
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     },
     "position": "pos:burgemeester-vlieland",
     "organization": "org:gemeente-vlieland",
@@ -8491,9 +8491,9 @@
     "kind": "appointment",
     "summary": "Benoeming: Marieke Teunissen wordt Burgemeester van Scherpenzeel.",
     "source": {
-      "source": "src:wiki-burgemeesters",
-      "retrieved": "2026-09-18",
-      "confidence": "medium"
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
     },
     "position": "pos:burgemeester-scherpenzeel",
     "organization": "org:gemeente-scherpenzeel",
@@ -9205,8 +9205,8 @@
     "summary": "Benoeming: Jan Willem Boersma wordt Burgemeester van Alblasserdam.",
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     },
     "position": "pos:burgemeester-alblasserdam",
     "organization": "org:gemeente-alblasserdam",
@@ -14035,8 +14035,8 @@
     "summary": "Waarnemend benoemd: Marnix Bakermans als Burgemeester van Zaltbommel.",
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     },
     "position": "pos:burgemeester-zaltbommel",
     "organization": "org:gemeente-zaltbommel",
@@ -16565,8 +16565,8 @@
     "summary": "Waarnemend benoemd: Stieneke van der Graaf als Burgemeester van Weststellingwerf.",
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     },
     "position": "pos:burgemeester-weststellingwerf",
     "organization": "org:gemeente-weststellingwerf",
@@ -17646,8 +17646,8 @@
     "summary": "Benoeming: prof. mr. P. Nicolaï wordt Fractievoorzitter PvdD.",
     "source": {
       "source": "src:ek-fractie-partij-voor-de-dieren",
-      "retrieved": "2026-09-25",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     },
     "position": "pos:ek-fractievoorzitter-pvdd",
     "organization": "org:eerste-kamer",
@@ -26590,7 +26590,7 @@
   {
     "date": "2026-02-24",
     "kind": "appointment",
-    "summary": "Benoeming: Maria Cornelia Gezina Keijzer wordt Fractievoorzitter Lid Keijzer.",
+    "summary": "Benoeming: Maria Cornelia Gezina Keijzer wordt Fractievoorzitter Groep Keijzer.",
     "source": {
       "source": "src:tk-odata-fractiezetelpersoon",
       "retrieved": "2026-09-18",
@@ -26606,7 +26606,7 @@
     "in": {
       "tenure": "tenure:fvp-fractievoorzitter-lid-keijzer-maria-cornelia-gezina-keijzer-20260224",
       "person": "person:maria-cornelia-gezina-keijzer",
-      "label": "Maria Cornelia Gezina Keijzer - Fractievoorzitter Lid Keijzer"
+      "label": "Maria Cornelia Gezina Keijzer - Fractievoorzitter Groep Keijzer"
     },
     "id": "change:2026-02-24-appointment-fractievoorzitter-lid-keijzer"
   },
@@ -29628,8 +29628,8 @@
     "kind": "appointment",
     "summary": "Benoeming: Roelof Jan Dekker wordt Fractievoorzitter Forum voor Democratie.",
     "source": {
-      "source": "src:tk-odata-fractiezetelpersoon",
-      "retrieved": "2026-09-18",
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     },
     "position": "pos:fractievoorzitter-fvd",
@@ -30936,6 +30936,282 @@
   },
   {
     "date": "2026-11-30",
+    "kind": "departure",
+    "summary": "prof. mr. P. Nicolaï vertrekt als Fractievoorzitter PvdD.",
+    "source": {
+      "source": "src:ek-fractie-partij-voor-de-dieren",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:ek-fractievoorzitter-pvdd",
+    "organization": "org:eerste-kamer",
+    "out": {
+      "tenure": "tenure:fvp-ek-fractievoorzitter-pvdd-prof-mr-p-nicolai-20251110",
+      "person": "person:prof-mr-p-nicolai",
+      "label": "prof. mr. P. Nicolaï - Fractievoorzitter PvdD"
+    },
+    "in": {
+      "tenure": "tenure:fvp-ek-fractievoorzitter-pvdd-drs-n-k-koffeman-20261201",
+      "person": "person:drs-n-k-koffeman",
+      "label": "drs. N.K. Koffeman - Fractievoorzitter PvdD"
+    },
+    "id": "change:2026-11-30-departure-ek-fractievoorzitter-pvdd"
+  },
+  {
+    "date": "2026-11-30",
+    "kind": "departure",
+    "summary": "Roelof Jan Dekker vertrekt als Fractievoorzitter Forum voor Democratie.",
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
+    },
+    "position": "pos:fractievoorzitter-fvd",
+    "organization": "org:tweede-kamer",
+    "out": {
+      "tenure": "tenure:fvp-fractievoorzitter-fvd-roelof-jan-dekker-20260806",
+      "person": "person:roelof-jan-dekker",
+      "label": "Roelof Jan Dekker - Fractievoorzitter Forum voor Democratie"
+    },
+    "in": {
+      "tenure": "tenure:fvp-fractievoorzitter-fvd-lidewij-guinevere-de-vos-20261201",
+      "person": "person:lidewij-guinevere-de-vos",
+      "label": "Lidewij Guinevere de Vos - Fractievoorzitter Forum voor Democratie"
+    },
+    "id": "change:2026-11-30-departure-fractievoorzitter-fvd"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "appointment",
+    "summary": "Benoeming: drs. N.K. Koffeman wordt Fractievoorzitter PvdD.",
+    "source": {
+      "source": "src:ek-fractie-partij-voor-de-dieren",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
+    },
+    "position": "pos:ek-fractievoorzitter-pvdd",
+    "organization": "org:eerste-kamer",
+    "out": {
+      "tenure": "tenure:fvp-ek-fractievoorzitter-pvdd-prof-mr-p-nicolai-20251110",
+      "person": "person:prof-mr-p-nicolai",
+      "label": "prof. mr. P. Nicolaï - Fractievoorzitter PvdD"
+    },
+    "in": {
+      "tenure": "tenure:fvp-ek-fractievoorzitter-pvdd-drs-n-k-koffeman-20261201",
+      "person": "person:drs-n-k-koffeman",
+      "label": "drs. N.K. Koffeman - Fractievoorzitter PvdD"
+    },
+    "id": "change:2026-12-01-appointment-ek-fractievoorzitter-pvdd"
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "appointment",
+    "summary": "Benoeming: Lidewij Guinevere de Vos wordt Fractievoorzitter Forum voor Democratie.",
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
+    },
+    "position": "pos:fractievoorzitter-fvd",
+    "organization": "org:tweede-kamer",
+    "out": {
+      "tenure": "tenure:fvp-fractievoorzitter-fvd-roelof-jan-dekker-20260806",
+      "person": "person:roelof-jan-dekker",
+      "label": "Roelof Jan Dekker - Fractievoorzitter Forum voor Democratie"
+    },
+    "in": {
+      "tenure": "tenure:fvp-fractievoorzitter-fvd-lidewij-guinevere-de-vos-20261201",
+      "person": "person:lidewij-guinevere-de-vos",
+      "label": "Lidewij Guinevere de Vos - Fractievoorzitter Forum voor Democratie"
+    },
+    "id": "change:2026-12-01-appointment-fractievoorzitter-fvd"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "departure",
+    "summary": "Jan Willem Boersma vertrekt als Burgemeester van Alblasserdam.",
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:burgemeester-alblasserdam",
+    "organization": "org:gemeente-alblasserdam",
+    "out": {
+      "tenure": "tenure:burgemeester-alblasserdam",
+      "person": "person:jan-willem-boersma",
+      "label": "Jan Willem Boersma - Burgemeester van Alblasserdam"
+    },
+    "in": {
+      "tenure": "tenure:burgemeester-alblasserdam-van-rhee-oud-ammerveld",
+      "person": "person:van-rhee-oud-ammerveld-alblasserdam",
+      "label": "van Rhee-Oud Ammerveld - Burgemeester van Alblasserdam"
+    },
+    "id": "change:2026-12-26-departure-burgemeester-alblasserdam"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "departure",
+    "summary": "W.J.G. Delissen-van Tongerlo vertrekt als Burgemeester van Bergeijk.",
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:burgemeester-bergeijk",
+    "organization": "org:gemeente-bergeijk",
+    "out": {
+      "tenure": "tenure:burgemeester-bergeijk-w-j-g-delissen-van-tongerlo",
+      "person": "person:w-j-g-delissen-van-tongerlo",
+      "label": "W.J.G. Delissen-van Tongerlo - Burgemeester van Bergeijk"
+    },
+    "in": {
+      "tenure": "tenure:burgemeester-bergeijk-franssen",
+      "person": "person:franssen-bergeijk",
+      "label": "Franssen - Burgemeester van Bergeijk"
+    },
+    "id": "change:2026-12-26-departure-burgemeester-bergeijk"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "departure",
+    "summary": "Mark Boumans vertrekt als Burgemeester van Doetinchem.",
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:burgemeester-doetinchem",
+    "organization": "org:gemeente-doetinchem",
+    "out": {
+      "tenure": "tenure:burgemeester-doetinchem",
+      "person": "person:mark-boumans",
+      "label": "Mark Boumans - Burgemeester van Doetinchem"
+    },
+    "in": {
+      "tenure": "tenure:burgemeester-doetinchem-h-a-g-ronnes",
+      "person": "person:h-a-g-ronnes",
+      "label": "H.A.G. Ronnes - Burgemeester van Doetinchem"
+    },
+    "id": "change:2026-12-26-departure-burgemeester-doetinchem"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "departure",
+    "summary": "H.J.A. van Merrienboer vertrekt als Burgemeester van Roosendaal.",
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:burgemeester-roosendaal",
+    "organization": "org:gemeente-roosendaal",
+    "out": {
+      "tenure": "tenure:burgemeester-roosendaal-h-j-a-van-merrienboer",
+      "person": "person:h-j-a-van-merrienboer",
+      "label": "H.J.A. van Merrienboer - Burgemeester van Roosendaal"
+    },
+    "in": {
+      "tenure": "tenure:burgemeester-roosendaal-m-buijs",
+      "person": "person:mark-buijs",
+      "label": "Mark Buijs - Burgemeester van Roosendaal"
+    },
+    "id": "change:2026-12-26-departure-burgemeester-roosendaal"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "departure",
+    "summary": "Michiel Schrier vertrekt als Burgemeester van Vlieland.",
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:burgemeester-vlieland",
+    "organization": "org:gemeente-vlieland",
+    "out": {
+      "tenure": "tenure:burgemeester-vlieland",
+      "person": "person:michiel-schrier",
+      "label": "Michiel Schrier - Burgemeester van Vlieland"
+    },
+    "in": {
+      "tenure": "tenure:burgemeester-vlieland-s-sytsma",
+      "person": "person:s-sytsma",
+      "label": "S. Sytsma - Burgemeester van Vlieland"
+    },
+    "id": "change:2026-12-26-departure-burgemeester-vlieland"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "departure",
+    "summary": "Stieneke van der Graaf vertrekt als Burgemeester van Weststellingwerf.",
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:burgemeester-weststellingwerf",
+    "organization": "org:gemeente-weststellingwerf",
+    "out": {
+      "tenure": "tenure:burgemeester-weststellingwerf",
+      "person": "person:stieneke-van-der-graaf",
+      "label": "Stieneke van der Graaf - Burgemeester van Weststellingwerf"
+    },
+    "in": {
+      "tenure": "tenure:burgemeester-weststellingwerf-m-schrier",
+      "person": "person:michiel-schrier",
+      "label": "Michiel Schrier - Burgemeester van Weststellingwerf"
+    },
+    "id": "change:2026-12-26-departure-burgemeester-weststellingwerf"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "departure",
+    "summary": "Marnix Bakermans vertrekt als Burgemeester van Zaltbommel.",
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:burgemeester-zaltbommel",
+    "organization": "org:gemeente-zaltbommel",
+    "out": {
+      "tenure": "tenure:burgemeester-zaltbommel",
+      "person": "person:marnix-bakermans",
+      "label": "Marnix Bakermans - Burgemeester van Zaltbommel"
+    },
+    "in": {
+      "tenure": "tenure:burgemeester-zaltbommel-s-j-f-van-der-graaf",
+      "person": "person:stieneke-van-der-graaf",
+      "label": "Stieneke van der Graaf - Burgemeester van Zaltbommel"
+    },
+    "id": "change:2026-12-26-departure-burgemeester-zaltbommel"
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "departure",
+    "summary": "Dirk-Siert Schoonman vertrekt als Dijkgraaf van Waterschap Drents Overijsselse Delta.",
+    "source": {
+      "source": "src:koop-medewerkers-waterschappen",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    },
+    "position": "pos:dijkgraaf-drents-overijsselse-delta",
+    "organization": "org:waterschap-drents-overijsselse-delta",
+    "out": {
+      "tenure": "tenure:dijkgraaf-drents-overijsselse-delta",
+      "person": "person:dirk-siert-schoonman",
+      "label": "Dirk-Siert Schoonman - Dijkgraaf van Waterschap Drents Overijsselse Delta"
+    },
+    "in": {
+      "tenure": "tenure:dijkgraaf-drents-overijsselse-delta-martijn-dadema",
+      "person": "person:martijn-dadema-drents-overijsselse-delta",
+      "label": "Martijn Dadema - Dijkgraaf van Waterschap Drents Overijsselse Delta"
+    },
+    "id": "change:2026-12-26-departure-dijkgraaf-drents-overijsselse-delta"
+  },
+  {
+    "date": "2026-12-26",
     "kind": "vacancy",
     "summary": "Vacature: Procureur-generaal (lid van het College van procureurs-generaal) bij Openbaar Ministerie heeft één onvervulde zetel.",
     "source": {
@@ -30955,10 +31231,10 @@
       "person": null,
       "label": "1 vacante zetel"
     },
-    "id": "change:2026-11-30-vacancy-procureur-generaal-lid-college"
+    "id": "change:2026-12-26-vacancy-procureur-generaal-lid-college"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-26",
     "kind": "vacancy",
     "summary": "Vacature: Vicevoorzitter Kiesraad bij Kiesraad heeft één onvervulde zetel.",
     "source": {
@@ -30978,10 +31254,10 @@
       "person": null,
       "label": "1 vacante zetel"
     },
-    "id": "change:2026-11-30-vacancy-zbo-kiesraad-vicevoorzitter"
+    "id": "change:2026-12-26-vacancy-zbo-kiesraad-vicevoorzitter"
   },
   {
-    "date": "2026-11-30",
+    "date": "2026-12-26",
     "kind": "vacancy",
     "summary": "Vacature: Bestuurslid Koninklijke Nederlandse Akademie van Wetenschappen bij Koninklijke Nederlandse Akademie van Wetenschappen heeft één onvervulde zetel.",
     "source": {
@@ -31001,6 +31277,6 @@
       "person": null,
       "label": "1 vacante zetel"
     },
-    "id": "change:2026-11-30-vacancy-zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid"
+    "id": "change:2026-12-26-vacancy-zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid"
   }
 ]
