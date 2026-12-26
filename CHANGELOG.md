@@ -4,6 +4,11 @@ All notable changes to Staatsgraaf are recorded here. The format follows Keep a 
 
 ## [Unreleased]
 
+### Changed (26-12-2026, translation)
+
+- News and description translation runs on Gemini Helium at its lowest thinking level when `GEMINI_API_KEY` is set. Claude Haiku 5.5 on OpenCode is the backup: it takes the items Helium drops, and the rest of the run when a request to Google fails (key refused, credit gone, overloaded, no answer in 90 seconds). Without a Gemini key nothing changes. `TRANSLATE_PROVIDER=opencode` goes back to Haiku.
+- Records made by Helium carry `method: gemini-api` and `engine: gemini-helium`.
+
 ### Added (12-11-2026, cabinet status)
 
 - The 3-hourly refresh reads the official cabinet page on rijksoverheid.nl (`pipelines/cabinet-state.mjs`). When it states that a party's bewindspersonen offered their resignation, `data/coalitions.json` closes the cabinet and adds a romp cabinet of the remaining parties (demissionair when the page says so). A statement that the whole cabinet resigned sets `demissionairSince`.

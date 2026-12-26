@@ -22,9 +22,12 @@
  *   api [--max N] [--provider P] [--model M] [--batch B] [--cache FILE]
  *                              [--replace ENGINE]
  *                              translate missing or stale items through
- *                              OpenCode (OPENCODE_API_KEY): opencode, the
- *                              pay-as-you-go endpoint with claude-haiku-5-5 at
- *                              effort low (default); opencode-go, the same key on
+ *                              gemini, gemini-helium at minimal thinking on
+ *                              Google's API (default when GEMINI_API_KEY is
+ *                              set), or OpenCode (OPENCODE_API_KEY): opencode,
+ *                              the pay-as-you-go endpoint with claude-haiku-5-5
+ *                              at effort low (default without a Gemini key, and
+ *                              the backup of gemini); opencode-go, the same key on
  *                              the Go subscription, only by name; deepseek,
  *                              deepseek-v4.1-flash on the pay-as-you-go endpoint,
  *                              only by name. Items Haiku drops get one more try on
@@ -76,10 +79,13 @@ export const SESSION_ENGINE = "claude-opus-5-5";
 export const SESSION_METHOD = "claude-code-session";
 
 /**
- * Translation providers, all on OpenCode with the one key. opencode is the
- * default; the others run only when TRANSLATE_PROVIDER or --provider names them.
+ * Translation providers. gemini is the default when GEMINI_API_KEY is set, else
+ * opencode; the others run only when TRANSLATE_PROVIDER or --provider names them.
  * `backup` names the provider that gets one more try at the items this one
- * drops. Model ids, endpoints and prices checked on 12-11-2026 against
+ * drops. gemini-helium costs $1.50 / $7.50 per million tokens in / out, thinking
+ * included (https://aistudio.google.com/docs/pricing), and cannot switch thinking
+ * off; minimal is its lowest level (https://aistudio.google.com/docs/openai).
+ * OpenCode: Model ids, endpoints and prices checked on 12-11-2026 against
  * https://opencode.ai/v2/docs/console/models (Haiku 5.5 $0.10 / $0.50 and
  * DeepSeek V4.1 Flash $0.30 / $1.20 per million tokens in / out) and on
  * 13-10-2026 against https://opencode.ai/v2/docs/console/go. The Go endpoint
@@ -87,6 +93,18 @@ export const SESSION_METHOD = "claude-code-session";
  * public descriptions are sent.
  */
 export const PROVIDERS = Object.freeze({
+  gemini: Object.freeze({
+    name: "gemini",
+    keyEnv: "GEMINI_API_KEY",
+    method: "gemini-api",
+    defaultModel: "gemini-helium",
+    url: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
+    kind: "openai",
+    effort: "minimal",
+    // An overloaded Helium leaves requests hanging instead of refusing them.
+    timeoutMs: 90_000,
+    backup: "opencode",
+  }),
   opencode: Object.freeze({
     name: "opencode",
     keyEnv: "OPENCODE_API_KEY",
@@ -120,23 +138,43 @@ export const PROVIDERS = Object.freeze({
 });
 export const DEFAULT_PROVIDER = "opencode";
 
+const providerKey = (env, spec) => (typeof env[spec.keyEnv] === "string" ? env[spec.keyEnv].trim() : "");
+
 /**
- * Pick the provider: TRANSLATE_PROVIDER (or the explicit argument), else
- * opencode. Null when OPENCODE_API_KEY is not set.
+ * Pick the provider: TRANSLATE_PROVIDER (or the explicit argument), else gemini
+ * when GEMINI_API_KEY is set, else opencode. Null when its key is not set.
  */
 export function resolveProvider(env = process.env, { provider = null, model = null } = {}) {
-  const name = provider || env.TRANSLATE_PROVIDER || DEFAULT_PROVIDER;
+  const name = provider || env.TRANSLATE_PROVIDER || (providerKey(env, PROVIDERS.gemini) ? "gemini" : DEFAULT_PROVIDER);
   if (!PROVIDERS[name]) throw new Error(`unknown TRANSLATE_PROVIDER ${name}; use one of ${Object.keys(PROVIDERS).join(", ")}`);
   const spec = PROVIDERS[name];
-  const key = typeof env[spec.keyEnv] === "string" ? env[spec.keyEnv].trim() : "";
+  const key = providerKey(env, spec);
   if (!key) return null;
   return { ...spec, key, model: model || env.TRANSLATE_MODEL || spec.defaultModel };
 }
 
-/** The backup of a resolved provider, on the same key with its own model; null when it has none. */
-export function resolveBackup(provider) {
+/** The backup of a resolved provider, with its own key and model; null when it has none or its key is not set. */
+export function resolveBackup(provider, env = process.env) {
   const spec = provider?.backup ? PROVIDERS[provider.backup] : null;
-  return spec ? { ...spec, key: provider.key, model: spec.defaultModel } : null;
+  if (!spec) return null;
+  const key = spec.keyEnv === provider.keyEnv ? provider.key : providerKey(env, spec);
+  return key ? { ...spec, key, model: spec.defaultModel } : null;
+}
+
+/** A backup on another key still works when the main provider is refused, out of credit or overloaded. */
+const ownKeyBackup = (provider, backup) => Boolean(backup) && backup.key !== provider.key;
+
+/** Errors that end the main provider's run: refused credentials, or any failed request when the backup can take over. */
+const endsRun = (error, provider, backup) => error?.status === 401 || error?.status === 403 || ownKeyBackup(provider, backup);
+
+/**
+ * What the backup gets after the main provider's run ended early: every task
+ * without a translation when the backup has another key, else nothing.
+ */
+function unfinishedTasks({ provider, backup, tasks, entries, error }) {
+  if (!ownKeyBackup(provider, backup)) return null;
+  const done = new Set(entries.map((entry) => entry.id));
+  return tasks.filter((task) => !done.has(task.id)).map((task) => ({ id: task.id, problems: [error.message] }));
 }
 
 /**
@@ -545,11 +583,11 @@ export function maxTokensFor(tasks) {
 async function requestOpenAiCompatible(fetchImpl, provider, tasks, { jsonMode = true, format = NEWS_FORMAT } = {}) {
   const body = {
     model: provider.model,
-    temperature: 0,
-    max_tokens: format.maxTokens(tasks),
+    // Thinking counts towards max_tokens, so a model that always thinks gets room for it.
+    max_tokens: format.maxTokens(tasks) + (provider.effort ? 4096 : 0),
     // DeepSeek V4 models reason by default and can spend the whole budget on
     // reasoning_tokens; tested 24-09-2026 on OpenCode Zen: disabled gives a clean answer.
-    thinking: { type: "disabled" },
+    ...(provider.effort ? { reasoning_effort: provider.effort } : { temperature: 0, thinking: { type: "disabled" } }),
     messages: [
       { role: "system", content: format.system },
       { role: "user", content: format.prompt(tasks) },
@@ -562,6 +600,7 @@ async function requestOpenAiCompatible(fetchImpl, provider, tasks, { jsonMode = 
       method: "POST",
       headers: { Authorization: `Bearer ${provider.key}`, "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(body),
+      ...(provider.timeoutMs ? { signal: AbortSignal.timeout(provider.timeoutMs) } : {}),
     });
   } catch (error) {
     throw Object.assign(new Error(`network error: ${error?.message ?? error}`), { status: null });
@@ -713,14 +752,15 @@ async function runNewsApi({
   const provider = client
     ? { ...PROVIDERS.opencode, key: "injected", model: model || env.TRANSLATE_MODEL || PROVIDERS.opencode.defaultModel }
     : resolveProvider(env, { provider: providerName, model });
-  const backup = client ? null : resolveBackup(provider);
+  const backup = client ? null : resolveBackup(provider, env);
   if (!provider) {
-    log(`No translation key set (OPENCODE_API_KEY); ${pending.length} news item(s) remain untranslated or stale and show in their original language. Nothing translated.`);
+    log(`No translation key set (GEMINI_API_KEY or OPENCODE_API_KEY); ${pending.length} news item(s) remain untranslated or stale and show in their original language. Nothing translated.`);
     printSummary(summarize(news, records), log);
     await saveCache(records);
     return { translated: 0, dropped: 0, remaining: pending.length, requests: 0, provider: null };
   }
-  if (provider.kind === "anthropic" && !client) client = await anthropicClient(provider, fetchImpl);
+  const viaSdk = [provider, backup].find((spec) => spec?.kind === "anthropic");
+  if (viaSdk && !client) client = await anthropicClient(viaSdk, fetchImpl);
   log(`Translating with ${provider.name} (${provider.model}), ${pending.length} item(s) pending, cap ${max}.`);
   const tasks = pending.slice(0, max);
   const chunks = chunkTasks(tasks, Math.max(1, batchSize));
@@ -752,7 +792,7 @@ async function runNewsApi({
       try {
         failed = await translateChunk(chunk);
       } catch (error) {
-        if (error?.status === 401 || error?.status === 403) {
+        if (endsRun(error, provider, backup)) {
           halted = error;
           for (const task of chunk) dropped.push({ id: task.id, problems: [error?.message ?? String(error)] });
           continue;
@@ -768,7 +808,7 @@ async function runNewsApi({
             const again = await translateChunk([task]);
             for (const miss of again) dropped.push({ id: miss.task.id, problems: miss.problems });
           } catch (error) {
-            if (error?.status === 401 || error?.status === 403) halted = error;
+            if (endsRun(error, provider, backup)) halted = error;
             dropped.push({ id: task.id, problems: [error?.message ?? String(error)] });
           }
         }
@@ -778,8 +818,10 @@ async function runNewsApi({
     }
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, chunks.length) }, worker));
-  if (halted) log(`Stopped early: the API refused the credentials (${halted.status}).`);
-  else dropped = await retryOnBackup({ backup, dropped, tasks, size: batchSize, attempt: translateChunk, log });
+  const unfinished = halted ? unfinishedTasks({ provider, backup, tasks, entries, error: halted }) : null;
+  if (halted) log(`Stopped ${provider.name} early: ${halted.message}`);
+  if (unfinished) dropped = unfinished;
+  if (!halted || unfinished) dropped = await retryOnBackup({ backup, dropped, tasks, size: batchSize, attempt: translateChunk, log });
   let result = mergeTranslations({ news, records, entries, engine: provider.model, method: provider.method, date });
   if (backupEntries.length > 0) {
     const second = mergeTranslations({ news, records: result.records, entries: backupEntries, engine: backup.model, method: backup.method, date });
@@ -1117,13 +1159,14 @@ export async function runDescriptionApi({
   const provider = client
     ? { ...PROVIDERS.opencode, key: "injected", model: model || env.TRANSLATE_MODEL || PROVIDERS.opencode.defaultModel }
     : resolveProvider(env, { provider: providerName, model });
-  const backup = client ? null : resolveBackup(provider);
+  const backup = client ? null : resolveBackup(provider, env);
   if (!provider) {
     log(`No translation key set; ${pending.length} description(s) have no current English translation and show in Dutch.`);
     await saveCache(records);
     return { translated: 0, dropped: 0, remaining: pending.length, requests: 0, provider: null };
   }
-  if (provider.kind === "anthropic" && !client) client = await anthropicClient(provider, fetchImpl);
+  const viaSdk = [provider, backup].find((spec) => spec?.kind === "anthropic");
+  if (viaSdk && !client) client = await anthropicClient(viaSdk, fetchImpl);
   const chunks = [];
   const tasks = pending.slice(0, descriptionMax);
   for (let start = 0; start < tasks.length; start += Math.max(1, descriptionBatchSize)) {
@@ -1156,7 +1199,7 @@ export async function runDescriptionApi({
       try {
         failed = await attempt(chunk);
       } catch (error) {
-        if (error?.status === 401 || error?.status === 403) halted = error;
+        if (endsRun(error, provider, backup)) halted = error;
         failed = chunk.map((task) => ({ task, problems: [error?.message ?? String(error)] }));
         if (halted) {
           dropped.push(...failed.map((miss) => ({ id: miss.task.id, problems: miss.problems })));
@@ -1172,14 +1215,16 @@ export async function runDescriptionApi({
           const again = await attempt([task]);
           for (const miss of again) dropped.push({ id: miss.task.id, problems: miss.problems });
         } catch (error) {
-          if (error?.status === 401 || error?.status === 403) halted = error;
+          if (endsRun(error, provider, backup)) halted = error;
           dropped.push({ id: task.id, problems: [error?.message ?? String(error)] });
         }
       }
     }
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, chunks.length) }, worker));
-  if (!halted) dropped = await retryOnBackup({ backup, dropped, tasks, size: descriptionBatchSize, attempt, log });
+  const unfinished = halted ? unfinishedTasks({ provider, backup, tasks, entries, error: halted }) : null;
+  if (unfinished) dropped = unfinished;
+  if (!halted || unfinished) dropped = await retryOnBackup({ backup, dropped, tasks, size: descriptionBatchSize, attempt, log });
   let result = mergeDescriptionTranslations({ entities, records, entries, engine: provider.model, method: provider.method, date });
   if (backupEntries.length > 0) {
     const second = mergeDescriptionTranslations({ entities, records: result.records, entries: backupEntries, engine: backup.model, method: backup.method, date });

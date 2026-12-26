@@ -97,7 +97,8 @@ jobs:
 
       # Machine translation of new or changed news items (ADR 0016). The result lands
       # in data/ and is committed below; the Actions cache only seeds the next run
-      # with items that were translated but not yet committed. Provider: OpenCode
+      # with items that were translated but not yet committed. Provider: Gemini Helium
+      # at minimal thinking when GEMINI_API_KEY is set, with OpenCode as its backup; else OpenCode
       # (OPENCODE_API_KEY): Claude Haiku 5.5 at effort low on the pay-as-you-go endpoint;
       # items it drops get one more try on DeepSeek V4.1 Flash with the same key.
       # vars.TRANSLATE_PROVIDER and vars.TRANSLATE_MODEL override. Without the key the
@@ -117,6 +118,7 @@ jobs:
         continue-on-error: true
         run: bun run translate --cache pipelines/.cache/translations/news-translations.json --max 400
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
           TRANSLATE_PROVIDER: ${{ vars.TRANSLATE_PROVIDER }}
           TRANSLATE_MODEL: ${{ vars.TRANSLATE_MODEL }}

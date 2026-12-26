@@ -454,6 +454,30 @@ test("an item Haiku drops is translated by the DeepSeek backup and saved under i
   assert.deepEqual(saved.map((r) => [r.engine, r.method]), [["deepseek-v4.1-flash", "opencode-zen"]]);
 });
 
+test("gemini provider: Helium at minimal thinking when its key is set, all items to Haiku when Google refuses the key or the credit is gone", async () => {
+  const env = { GEMINI_API_KEY: "g", OPENCODE_API_KEY: "o" };
+  const run = async (gemini) => {
+    const dir = await tempData([ITEM_NL, ITEM_EN]);
+    const haiku = fakeMessages(TRANSLATE_PAIR);
+    const fetchImpl = (url, init) => (String(url) === PROVIDERS.gemini.url ? gemini(url, init) : haiku(url, init));
+    const result = await runApi({ dataDir: dir, env, fetchImpl, concurrency: 1, sleep: async () => {}, log: () => {} });
+    const saved = JSON.parse(await readFile(join(dir, "news-translations.json"), "utf8"));
+    return { result, haiku, made: saved.map((r) => `${r.method}|${r.engine}`) };
+  };
+  const works = fakeFetch(TRANSLATE_PAIR);
+  assert.deepEqual((await run(works)).made, ["gemini-api|gemini-helium", "gemini-api|gemini-helium"]);
+  assert.equal(works.calls[0].body.reasoning_effort, "minimal");
+  assert.equal(works.calls[0].body.thinking, undefined);
+  assert.equal(works.calls[0].init.headers.Authorization, "Bearer g");
+
+  for (const status of [403, 429]) {
+    const refused = await run(fakeFetch(TRANSLATE_PAIR, { statuses: Array(20).fill(status) }));
+    assert.equal(refused.result.dropped, 0);
+    assert.deepEqual(refused.made, ["opencode-zen|claude-haiku-5-5", "opencode-zen|claude-haiku-5-5"]);
+    assert.equal(new Headers(refused.haiku.calls[0].init.headers).get("x-api-key"), "o");
+  }
+});
+
 test("deepseek provider retries 429 and 503 with backoff", async () => {
   const dir = await tempData([ITEM_NL]);
   const fetchImpl = fakeFetch((items) => JSON.stringify({ items: items.map((item) => ({ id: item.id, title: "Cabinet falls", lead: GOOD_NL_LEAD })) }), { statuses: [429, 503] });

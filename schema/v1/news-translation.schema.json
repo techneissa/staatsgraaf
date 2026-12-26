@@ -56,7 +56,7 @@
         },
         "method": {
           "type": "string",
-          "enum": ["claude-code-session", "opencode-zen", "opencode-go", "deepseek-api", "anthropic-api"],
+          "enum": ["claude-code-session", "opencode-zen", "opencode-go", "gemini-api", "deepseek-api", "anthropic-api"],
           "description": "How the translation was produced: in a reviewed Claude Code session, or by the pipeline through OpenCode (pay-as-you-go or Go subscription), the DeepSeek API or the Anthropic Messages API."
         },
         "translated": {
