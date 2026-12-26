@@ -1,17 +1,17 @@
 import { follow, OMEGA, place, prefersReducedMotion, track } from "@/lib/motion";
 import { WHEEL_RADIUS, WHEEL_RINGS } from "@/lib/wheel";
-import type { WheelFocus } from "@/lib/wheel-focus";
+import type { FocusTie, WheelFocus } from "@/lib/wheel-focus";
 import { turnTo, type SceneCell, type WheelScene } from "@/lib/wheel-scene";
 import { WheelCamera } from "./wheel-camera";
 import { WheelNames } from "./wheel-names";
 import { paintWheel, type CoreText } from "./wheel-paint";
 import { readPalette, type WheelPalette } from "./wheel-palette";
-import { WheelState, type Body, type Seat, type Tie } from "./wheel-state";
+import { WheelState, type Band, type Body, type Seat } from "./wheel-state";
 
 /** Half the drawing in wheel units: the wheel and a little air. */
 export const WHEEL_VIEW = WHEEL_RADIUS + 6;
 
-export type Hit = { kind: "body"; mark: Body } | { kind: "seat"; mark: Seat } | { kind: "tie"; tie: Tie } | { kind: "cell"; cell: SceneCell } | null;
+export type Hit = { kind: "body"; mark: Body } | { kind: "seat"; mark: Seat } | { kind: "tie"; band: Band; /** The one tie that is meant, when it is known. */ tie: FocusTie | null } | { kind: "cell"; cell: SceneCell } | null;
 
 export type StageEvents = {
   /** The thing under the pointer changed. */
@@ -79,7 +79,7 @@ export class WheelStage {
   destroy(): void {
     cancelAnimationFrame(this.frame);
     this.frame = 0;
-    this.state.hovered = this.state.hoveredCell = this.state.followed = this.state.only = this.state.lens = null;
+    this.state.hovered = this.state.hoveredCell = this.state.pointed = this.state.followed = this.state.only = this.state.lens = null;
     if (this.state.scene) left = { state: this.state, view: { k: this.camera.k.target, x: this.camera.x.target, y: this.camera.y.target } };
   }
 
@@ -104,7 +104,7 @@ export class WheelStage {
   setFocus(focus: WheelFocus): void {
     this.held = null;
     this.state.only = null;
-    this.state.followed = null;
+    this.state.followed = this.state.pointed = null;
     this.state.setFocus(focus, performance.now());
     this.names.dirty = true;
     this.look();
@@ -122,6 +122,8 @@ export class WheelStage {
   /** Hold on to one tie of the pick, or let it go. */
   hold(key: string | null): void {
     this.held = key;
+    // The keyboard spoke last: a mouse at rest waits until it moves.
+    if (key !== null) this.pointer = null;
     this.look();
     this.wake();
   }
@@ -221,8 +223,8 @@ export class WheelStage {
     for (const seat of this.state.seats.values()) if (seat.scene.person !== null) consider(seat);
     const mark = best as Body | Seat | null;
     if (mark) return mark.kind === "body" ? { kind: "body", mark } : { kind: "seat", mark };
-    const tie = this.tieAt(x, y, Math.min(12, reach * 0.8));
-    if (tie) return { kind: "tie", tie };
+    const band = this.bandAt(x, y, Math.min(12, reach * 0.8));
+    if (band) return { kind: "tie", band, tie: band.ribbon.ties.length === 1 ? band.ribbon.ties[0] : null };
 
     const { left, top, scale } = this.camera;
     const r = Math.hypot(x - left, y - top) / scale;
@@ -236,23 +238,24 @@ export class WheelStage {
     return null;
   }
 
-  private tieAt(x: number, y: number, reach: number): Tie | null {
-    let best: Tie | null = null;
+  private bandAt(x: number, y: number, reach: number): Band | null {
+    let best: Band | null = null;
     let least = reach;
-    for (const tie of this.state.ties.values()) {
-      if (tie.gone || tie.grow.value < 0.9 || (this.state.only !== null && !this.state.only.has(tie.key))) continue;
-      const lead = tie.key === this.state.followed ? 1.5 : 0;
-      for (let index = 1; index < tie.line.length; index += 1) {
-        const a = tie.line[index - 1];
-        const b = tie.line[index];
-        const dx = b.x - a.x;
-        const dy = b.y - a.y;
-        const along = Math.min(1, Math.max(0, ((x - a.x) * dx + (y - a.y) * dy) / (dx * dx + dy * dy || 1)));
-        const distance = Math.hypot(a.x + dx * along - x, a.y + dy * along - y) - lead;
-        if (distance >= least) continue;
+    for (const band of this.state.bands.values()) {
+      if (band.gone || band.grow.value < 0.9 || band.light.target === 0) continue;
+      // Ribbons share a lane; there the one that ends nearest is meant.
+      const lead = band.key === this.state.pointed ? 1.5 : 0;
+      band.line.forEach((point, index) => {
+        if (index === 0) return;
+        const before = band.line[index - 1];
+        const dx = point.x - before.x;
+        const dy = point.y - before.y;
+        const along = Math.min(1, Math.max(0, ((x - before.x) * dx + (y - before.y) * dy) / (dx * dx + dy * dy || 1)));
+        const distance = Math.hypot(before.x + dx * along - x, before.y + dy * along - y) - lead + (1 - index / band.line.length) * 0.01;
+        if (distance >= least) return;
         least = distance;
-        best = tie;
-      }
+        best = band;
+      });
     }
     return best;
   }
@@ -270,16 +273,25 @@ export class WheelStage {
     this.wake();
   }
 
+  private markHit(id: string): Hit {
+    const mark = this.state.mark(id);
+    return !mark ? null : mark.kind === "body" ? { kind: "body", mark } : { kind: "seat", mark };
+  }
+
   /** What the pointer is on, also when the wheel moves under a still pointer. */
   private look(): void {
     const pointed = this.pointer ? this.hit(this.pointer.x, this.pointer.y, this.pointer.reach) : null;
-    const held = this.held === null ? undefined : this.state.ties.get(this.held);
-    const hit: Hit = pointed && (pointed.kind !== "cell" || !held) ? pointed : held && !held.gone ? { kind: "tie", tie: held } : pointed;
+    const tie = this.held === null ? undefined : this.state.focus.ties.find((entry) => entry.key === this.held);
+    const band = tie && [...this.state.bands.values()].find((entry) => !entry.gone && entry.ribbon.ties.includes(tie));
+    const held: Hit = tie ? (band ? { kind: "tie", band, tie } : this.markHit(tie.far)) : null;
+    const hit: Hit = pointed && (pointed.kind !== "cell" || !held) ? pointed : (held ?? pointed);
     const id = hit && "mark" in hit ? hit.mark.id : null;
     const cell = !hit ? null : hit.kind === "cell" ? hit.cell.id : hit.kind === "body" ? hit.mark.scene.cell : hit.kind === "seat" ? hit.mark.scene.hall : null;
     // On a tie, or on a body the pick is tied to: that one tie comes forward and the others make way.
-    const followed = hit?.kind === "tie" ? hit.tie.key : id !== null ? ([...this.state.ties.values()].find((tie) => !tie.gone && tie.tie.far === id)?.key ?? null) : null;
-    if (id === this.state.hovered && cell === this.state.hoveredCell && hit?.kind === this.hover?.kind && followed === this.state.followed) return;
+    const followed = hit?.kind === "tie" ? (hit.tie?.key ?? null) : id !== null ? (this.state.focus.ties.find((entry) => entry.far === id)?.key ?? null) : null;
+    const ribbon = hit?.kind === "tie" ? hit.band.key : null;
+    if (id === this.state.hovered && cell === this.state.hoveredCell && hit?.kind === this.hover?.kind && followed === this.state.followed && ribbon === this.state.pointed) return;
+    this.state.pointed = ribbon;
     this.hover = hit;
     if (followed !== this.state.followed) {
       this.state.followed = followed;
@@ -335,7 +347,9 @@ export class WheelStage {
     this.names.paint(ctx, ratio, palette);
     if (this.hover && "mark" in this.hover) this.events.onAnchor(this.hover.mark.px, this.hover.mark.py, this.hover.mark.ps);
     else if (this.hover?.kind === "tie" && !this.pointer) {
-      const middle = this.hover.tie.line[Math.round(this.hover.tie.line.length / 2)];
+      const mark = this.hover.tie && this.state.mark(this.hover.tie.far);
+      const line = this.hover.band.line;
+      const middle = mark ? { x: mark.px, y: mark.py } : line[Math.round(line.length / 2)];
       if (middle) this.events.onAnchor(middle.x, middle.y, 6);
     } else if (this.hover && this.pointer) this.events.onAnchor(this.pointer.x, this.pointer.y, 6);
   }

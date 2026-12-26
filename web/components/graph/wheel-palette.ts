@@ -45,3 +45,22 @@ export function readPalette(host: Element): WheelPalette {
     font: style.fontFamily || "system-ui, sans-serif",
   };
 }
+
+/** The same colour a little further round the colour circle, lighter or deeper: the two ends of a gradient of one hue. */
+export function graded([r, g, b]: Rgb, turn: number, light: number): Rgb {
+  const max = Math.max(r, g, b) / 255;
+  const min = Math.min(r, g, b) / 255;
+  const l = (max + min) / 2;
+  const d = max - min;
+  const s = d === 0 ? 0 : d / (1 - Math.abs(2 * l - 1));
+  const [x, y, z] = [r / 255, g / 255, b / 255];
+  const h = d === 0 ? 0 : max === x ? ((y - z) / d + 6) % 6 : max === y ? (z - x) / d + 2 : (x - y) / d + 4;
+  const hue = (h * 60 + turn + 360) % 360;
+  const level = Math.min(0.96, Math.max(0.04, l * (1 + light)));
+  const c = (1 - Math.abs(2 * level - 1)) * s;
+  const part = (n: number) => {
+    const k = (n + hue / 30) % 12;
+    return Math.round(255 * (level - (c / 2) * Math.max(-1, Math.min(k - 3, 9 - k, 1))));
+  };
+  return [part(0), part(8), part(4)];
+}

@@ -43,7 +43,7 @@ export const WHEEL_RINGS = {
 };
 
 /** The lanes the names sit in: between the first and second national ring, outside a group, and the lane of the branch names. */
-export const WHEEL_LANES = { inner: { r: 138.5, lane: 17 }, outer: { r: 396, lane: 18 }, wedge: { r: 304.5, lane: 27 } };
+export const WHEEL_LANES = { inner: { r: 138.5, lane: 17 }, outer: { r: 397, lane: 18 }, wedge: { r: 302, lane: 27 } };
 
 /** What a cell picks when it is clicked, in the selection store's own terms. */
 export type WheelPick = { kind: "org"; id: string } | { kind: "sector"; id: string } | { kind: "cluster"; id: string };

@@ -51,15 +51,16 @@ export class WheelNames {
     const self = focus.self ? state.mark(focus.self) : undefined;
     // The head of a family is already named along its cell, which lights up with it.
     for (const end of [self, focus.goal ? state.mark(focus.goal) : undefined]) if (end && !(end.kind === "body" && end.scene.rank === 2)) wanted.push({ mark: end, role: "self" });
+    // While one tie is pointed at, the tip names its far end.
     const far = focus.ties
-      .filter((tie) => (state.followed === null || state.followed === tie.key) && (state.only === null || state.only.has(tie.key)))
+      .filter((tie) => state.followed === null && (state.only === null || state.only.has(tie.key)))
       .sort((a, b) => Number(a.gathered) - Number(b.gathered));
     let room = width < 480 ? 7 : 16;
     for (const tie of far) {
       const mark = state.mark(tie.far);
       if (!mark || room <= 0 || wanted.some((entry) => entry.mark === mark)) continue;
       // A stream of many bodies is named by its cell; close by, its bodies carry their own names like any other.
-      if (tie.gathered && tie.key !== state.followed) continue;
+      if (tie.gathered) continue;
       wanted.push({ mark, role: "tied" });
       room -= 1;
     }
@@ -91,7 +92,7 @@ export class WheelNames {
       }
     };
     for (const { scene, a0, a1, r } of state.titles.values()) title(scene.id, scene.text, a0.target, a1.target, r.target);
-    for (const cell of state.cells.values()) if (cell.scene.named) title(cell.id, `${cell.scene.title} ${cell.scene.count ?? ""}`, cell.a0.target, cell.a1.target, cell.r1.target - TITLE_BAND / 2);
+    for (const cell of state.cells.values()) if (cell.scene.named) title(cell.id, `${cell.scene.title} ${cell.scene.count ?? ""}`, cell.a0.target + cell.name.target * 2, cell.a1.target, cell.r1.target - TITLE_BAND / 2);
 
     // The Grondwet stays readable.
     const core = WHEEL_RINGS.core * zoom;

@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { presentOnly } from "@/lib/as-of";
 import type { GraphBundle } from "@/lib/graph";
 import { formatDateIn } from "@/lib/format";
-import { ORG_SUBTYPE_LABELS_I18N, WHEEL_TIE_VERBS_I18N, WHEEL_TIE_VERBS_MANY_I18N } from "@/lib/i18n/dict-graph";
+import { ORG_SUBTYPE_LABELS_I18N, WHEEL_KIND_LABELS_I18N, WHEEL_TIE_VERBS_I18N, WHEEL_TIE_VERBS_MANY_I18N } from "@/lib/i18n/dict-graph";
 import { seatIndex } from "@/lib/seats";
 import { buildWheel, WHEEL_LANES, WHEEL_VOTERS } from "@/lib/wheel";
 import { tieFact } from "@/lib/wheel-fact";
@@ -91,7 +91,7 @@ export function GraphWheel({
   useEffect(() => setRoute(null), [picked.self]);
   const goal = route?.goal && scene.drawn.has(route.goal) ? route.goal : null;
   const steps = useMemo(() => (picked.self && goal ? routeBetween(bundle, picked.self, goal, scene.drawn) : []), [bundle, picked.self, goal, scene]);
-  const focus = useMemo(() => (goal ? routeFocus(picked, steps, goal) : picked), [picked, steps, goal]);
+  const focus = useMemo(() => (goal ? routeFocus(scene, picked, steps, goal) : picked), [scene, picked, steps, goal]);
   const canRoute = picked.self !== null && scene.drawn.has(picked.self);
 
   const nameOf = useCallback(
@@ -156,7 +156,12 @@ export function GraphWheel({
       const label = where === "bench" ? t("wheelBench") : [chair ? t("wheelChair") : null, block ? bundle.chambers[hall]?.entries[block.fractieIndex]?.label : null].filter(Boolean).join(", ");
       return [nameOf(person), label || null];
     }
-    if (hit.kind === "tie") return [sentence(hit.tie.tie), null];
+    if (hit.kind === "tie") {
+      if (hit.tie) return [sentence(hit.tie), null];
+      // Several ties in one ribbon: what they are, and where they go.
+      const { ties, far } = hit.band.ribbon;
+      return [`${WHEEL_KIND_LABELS_I18N[kindOf(ties[0])]?.[locale]} ${ties.length}`, scene.cell.get(far)?.title ?? null];
+    }
     if (hit.kind === "cell") {
       // A name that can be read on the wheel needs no second one.
       const readable = stageRef.current?.state.readable;
@@ -201,7 +206,9 @@ export function GraphWheel({
     if (!hit && route) return setRoute(null);
     if (hit?.kind === "tie") {
       // A finger has no hover: the first tap says what the tie is, the second follows it.
-      const { tie } = hit.tie;
+      const { tie } = hit;
+      // Several at once: go closer to them, so one can be chosen.
+      if (!tie) return stageRef.current?.visit(hit.band.ribbon.far);
       if (touch && held?.key !== tie.key) return hold(tie);
       return goAlong(tie);
     }

@@ -81,20 +81,22 @@ function branchLabel(locale: "nl" | "en", branch: string): string {
 /** One sample row of the wheel's key: the tie's line as the wheel draws it, dash and arrowhead included. */
 function WheelLinkSample({ type }: { type: WheelLinkType }) {
   const style = WHEEL_LINK_STYLE[type];
-  const end = style.arrow ? 26 : 33;
   const head = (tip: number) => `M ${tip - 6} 1.8 L ${tip} 5 L ${tip - 6} 8.2 Z`;
+  const round = style.end === "dot" || style.end === "ring";
   return (
     <svg aria-hidden="true" viewBox="0 0 34 10" width={34} height={10} className="shrink-0 text-ink-muted">
-      <line x1={1} y1={5} x2={end} y2={5} stroke="currentColor" strokeWidth={1.4} strokeDasharray={style.dash} strokeLinecap="round" />
-      {style.arrow ? (
+      <path d="M1 3.2 L27 4.3 L27 5.7 L1 6.8 Z" fill="currentColor" opacity={0.75} />
+      {round ? (
+        <circle cx={29.5} cy={5} r={2.6} fill={style.end === "ring" ? "var(--t-color-surface)" : "currentColor"} stroke="currentColor" strokeWidth={1.2} />
+      ) : (
         <path
-          d={style.arrow === "double" ? `${head(33)} ${head(28.5)}` : head(33)}
-          fill={style.arrow === "open" ? "var(--t-color-surface)" : "currentColor"}
+          d={style.end === "double" ? `${head(33)} ${head(28.5)}` : head(33)}
+          fill={style.end === "open" ? "var(--t-color-surface)" : "currentColor"}
           stroke="currentColor"
           strokeWidth={1}
           strokeLinejoin="round"
         />
-      ) : null}
+      )}
     </svg>
   );
 }

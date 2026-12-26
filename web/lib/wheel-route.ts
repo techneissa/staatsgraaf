@@ -4,7 +4,8 @@
  * over anyone along it.
  */
 import type { GraphBundle } from "./graph";
-import { tieKey, type FocusTie, type WheelFocus } from "./wheel-focus";
+import { ribbonsOf, tieKey, type FocusTie, type WheelFocus } from "./wheel-focus";
+import type { WheelScene } from "./wheel-scene";
 import { WHEEL_VOTERS, wheelResolver, type WheelLink, type WheelLinkType } from "./wheel";
 
 export type RouteStep = { from: string; to: string; type: WheelLinkType; /** The tie points from `from` to `to`. */ outgoing: boolean; unknown?: boolean };
@@ -81,7 +82,7 @@ export function routeBetween(bundle: Pick<GraphBundle, "nodes" | "edges" | "asOf
 }
 
 /** The route as a focus: its bodies light up one after the other, from the pick on. */
-export function routeFocus(focus: WheelFocus, steps: readonly RouteStep[], goal: string): WheelFocus {
+export function routeFocus(scene: WheelScene, focus: WheelFocus, steps: readonly RouteStep[], goal: string): WheelFocus {
   const ties: FocusTie[] = steps.map(({ from, to, type, outgoing, unknown }, index) => ({
     key: tieKey(from, to, type),
     type,
@@ -96,5 +97,5 @@ export function routeFocus(focus: WheelFocus, steps: readonly RouteStep[], goal:
     gathered: false,
     after: index > 0 ? tieKey(steps[index - 1].from, steps[index - 1].to, steps[index - 1].type) : null,
   }));
-  return { ...focus, ties, goal, bright: new Map(), dim: true };
+  return { ...focus, ties, ribbons: ribbonsOf(scene, ties), goal, bright: new Map(), dim: true };
 }
