@@ -57,7 +57,8 @@ export function InfoTip({
   useEffect(() => {
     if (!open || !box || !focusLink.current) return;
     focusLink.current = false;
-    panelRef.current?.querySelector<HTMLElement>("a[href], button")?.focus();
+    const panel = panelRef.current;
+    (panel?.querySelector<HTMLElement>("a[href], button") ?? panel)?.focus();
   }, [open, box]);
 
   useEffect(() => {
@@ -103,6 +104,7 @@ export function InfoTip({
         ref={panelRef}
         data-info-tip-panel=""
         role="note"
+        tabIndex={-1}
         style={{
           top: box?.top ?? 0,
           left: box?.left ?? 0,

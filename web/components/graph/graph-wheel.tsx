@@ -2,7 +2,8 @@
 
 import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import { useRouter } from "next/navigation";
-import { edgeAlive, type GraphBundle } from "@/lib/graph";
+import { presentOnly } from "@/lib/as-of";
+import type { GraphBundle } from "@/lib/graph";
 import { formatDateIn } from "@/lib/format";
 import { ORG_SUBTYPE_LABELS_I18N, WHEEL_TIE_VERBS_I18N, WHEEL_TIE_VERBS_MANY_I18N } from "@/lib/i18n/dict-graph";
 import { seatIndex } from "@/lib/seats";
@@ -39,27 +40,22 @@ const PLURAL_BODIES: ReadonlySet<string> = new Set(["provinciale-staten", "state
  *
  * This component turns the data and the reader's pick into a scene and a
  * focus; the stage (wheel-stage.ts) draws them on a canvas and moves from one
- * to the next. Screen readers get the keyboard walk, the live region and the
+ * to the next. For a past date the bundle flags what was not there and what is
+ * not dated (lib/as-of-state.ts), and that change moves too. Screen readers get the keyboard walk, the live region and the
  * list of bodies.
  */
 export function GraphWheel({
-  bundle: fullBundle,
+  bundle,
   hiddenBranches = NO_BRANCHES,
-  asOf = null,
 }: {
   bundle: GraphBundle;
   hiddenBranches?: ReadonlySet<string>;
-  asOf?: string | null;
 }) {
   const t = useT("graph");
   const router = useRouter();
   const locale = useDeferredValue(useLocale());
   const { current, select, clear } = useSelection();
-  // The ties as they stood on the legend's date; the bodies stay, as on the rings.
-  const bundle = useMemo(
-    () => (asOf === null ? fullBundle : { ...fullBundle, edges: fullBundle.edges.filter((edge) => edgeAlive(edge, asOf)) }),
-    [fullBundle, asOf],
-  );
+  const present = useMemo(() => (bundle.asOf ? presentOnly(bundle) : bundle), [bundle]);
   const selectedId = current && "id" in current ? current.id : null;
   const selectedPerson = current?.kind === "person" ? current.id : null;
 
@@ -134,11 +130,12 @@ export function GraphWheel({
     const name = (id: string) => byId.get(id)?.name ?? nameOf(id);
     const voters = (tie.outgoing ? tie.own : tie.other) === WHEEL_VOTERS;
     const many = voters || PLURAL_BODIES.has(byId.get(fact.from)?.subtype ?? "");
-    return { from: voters ? t("wheelVoters") : name(fact.from), verb: (many ? WHEEL_TIE_VERBS_MANY_I18N : WHEEL_TIE_VERBS_I18N)[tie.type][locale], to: name(fact.to), since: fact.since };
+    return { from: voters ? t("wheelVoters") : name(fact.from), verb: (many ? WHEEL_TIE_VERBS_MANY_I18N : WHEEL_TIE_VERBS_I18N)[tie.type][locale], to: name(fact.to), since: fact.since, unknown: tie.unknown };
   };
   const sentence = (tie: FocusTie): string => {
     const fact = stated(tie);
     const words = `${fact.from} ${fact.verb} ${fact.to}`;
+    if (fact.unknown) return `${words}, ${t("wheelUndated")}`;
     return fact.since ? `${words}, ${t("wheelSince", { date: formatDateIn(fact.since, locale, "short") })}` : words;
   };
 
@@ -397,7 +394,7 @@ export function GraphWheel({
         )}
       </WheelRow>
       <WheelZoom zoomed={zoomed} above={rowOpen ? rowHeight : 0} onZoom={(factor) => stageRef.current?.zoomBy(factor)} onFit={() => stageRef.current?.fit()} />
-      <GraphList bundle={bundle} selectedId={selectedId} onSelect={(id) => (id ? choose(id) : clear())} hiddenBranches={hiddenBranches} />
+      <GraphList bundle={present} selectedId={selectedId} onSelect={(id) => (id ? choose(id) : clear())} hiddenBranches={hiddenBranches} />
     </div>
   );
 }

@@ -27,7 +27,7 @@ type Placed = {
   bx: number;
   by: number;
 };
-export type Body = Placed & { kind: "body"; id: string; scene: SceneBody };
+export type Body = Placed & { kind: "body"; id: string; scene: SceneBody; /** 0 a filled shape, 1 an open one: on a past date, nothing dated speaks for it. */ hollow: Track };
 export type Seat = Placed & { kind: "seat"; id: string; scene: SceneSeat; /** The colour it had, fading into the present one. */ was: string | null; tint: Track };
 export type Mark = Body | Seat;
 
@@ -52,6 +52,8 @@ export type Tie = {
   key: string;
   tie: FocusTie;
   grow: Track;
+  /** 1 when nothing dated says that it held on the past date shown. */
+  doubt: Track;
   /** 0 set aside, 1 drawn, 2 followed. */
   light: Track;
   wake: number;
@@ -86,6 +88,8 @@ export class WheelState {
   readonly rimAngle = track(0);
   /** How far everything the pick does not touch has stepped back. */
   readonly dim = track(0);
+  /** 1 on a past date, when a body on record is solid. */
+  readonly past = track(0);
   hovered: string | null = null;
   hoveredCell: string | null = null;
   /** The mouse, in CSS pixels, as the middle of the magnifier; null for a finger, which would cover it. */
@@ -174,7 +178,10 @@ export class WheelState {
       map.set(entry.id, fresh);
       return fresh;
     };
-    for (const entry of scene.bodies) put(this.bodies, entry, (placed) => ({ ...placed, kind: "body", id: entry.id, scene: entry })).scene = entry;
+    for (const entry of scene.bodies) put(this.bodies, entry, (placed) => ({ ...placed, kind: "body", id: entry.id, scene: entry, hollow: track(entry.unknown ? 1 : 0) })).scene = entry;
+    for (const body of this.bodies.values()) body.hollow.target = body.scene.unknown ? 1 : 0;
+    this.past.target = scene.past ? 1 : 0;
+    if (first) place(this.past, this.past.target);
     const seats = new Set<string>();
     for (const entry of scene.seats) {
       seats.add(entry.id);
@@ -231,11 +238,12 @@ export class WheelState {
         // The tie the reader followed is already whole: it stays, seen from its other end.
         if (known.tie.near !== tie.near && known.grow.value < 0.98) place(known.grow, 0);
         known.tie = tie;
+        known.doubt.target = tie.unknown ? 1 : 0;
         known.gone = false;
         known.grow.target = 1;
         continue;
       }
-      const fresh: Tie = { key: tie.key, tie, grow: track(0), light: track(1), wake: now, gone: false, curve: null, line: [] };
+      const fresh: Tie = { key: tie.key, tie, grow: track(0), doubt: track(tie.unknown ? 1 : 0), light: track(1), wake: now, gone: false, curve: null, line: [] };
       fresh.grow.target = 1;
       this.ties.set(tie.key, fresh);
     }
@@ -341,6 +349,7 @@ export class WheelState {
       if (now < tie.wake || (before && !tie.gone && before.grow.value < 0.75)) moving = true;
       else go(tie.grow, tie.gone ? OMEGA.tieBack : OMEGA.tie);
       go(tie.light, OMEGA.hover);
+      go(tie.doubt, OMEGA.layout);
       if (tie.gone && tie.grow.value < 0.01) this.ties.delete(tie.key);
       if (tie.gone || tie.grow.value < 0.6 || tie.light.target < 0.3) continue;
       reached.add(tie.tie.far);
@@ -353,6 +362,7 @@ export class WheelState {
     this.rim.target = rim;
     go(this.rim, OMEGA.light);
     go(this.dim, OMEGA.light);
+    go(this.past, OMEGA.layout);
     go(this.rimAngle, OMEGA.layout);
 
     const marks = <T extends Mark>(map: Map<string, T>) => {
@@ -367,6 +377,7 @@ export class WheelState {
         go(mark.light, OMEGA.light);
         mark.light.target = held;
         if (mark.kind === "seat") go(mark.tint, OMEGA.light);
+        else go(mark.hollow, OMEGA.layout);
         if (now < mark.wake) moving = true;
         else go(mark.show, OMEGA.layout);
         if (mark.gone && mark.show.value < 0.004) map.delete(mark.id);
@@ -394,7 +405,7 @@ export class WheelState {
     }
     for (const tie of [...this.ties.values()]) {
       if (tie.gone) this.ties.delete(tie.key);
-      end(tie.grow, tie.light);
+      end(tie.grow, tie.light, tie.doubt);
       tie.wake = 0;
     }
     for (const mark of [...this.bodies.values(), ...this.seats.values()]) {
@@ -402,9 +413,11 @@ export class WheelState {
       end(mark.a, mark.r, mark.size, mark.show, mark.hover, mark.pick, mark.light);
       if (reached.has(mark.id)) place(mark.light, LIGHT.lit);
       if (mark.kind === "seat") end(mark.tint);
+      else end(mark.hollow);
       mark.wake = 0;
     }
     place(this.dim, this.dim.target);
+    place(this.past, this.past.target);
     const voters = this.focus.ties.find((tie) => tie.far === WHEEL_VOTERS);
     place(this.rim, voters ? 1 : 0);
     if (voters) place(this.rimAngle, this.middle(voters.near).a);

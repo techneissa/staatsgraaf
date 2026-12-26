@@ -147,19 +147,22 @@ function glyphOf(glyph: GlyphClass): Path2D {
 /** How strongly a body shows at rest, by rank, in each theme. */
 const REST = { dark: [0.55, 0.8, 1], light: [0.6, 0.85, 1] } as const;
 
-function paintBody({ ctx, ratio, palette }: Frame, body: Body): void {
+function paintBody({ ctx, ratio, palette }: Frame, body: Body, past: number): void {
   const show = clamp01(body.show.value);
   const light = body.light.value;
   const { rank, branch } = body.scene;
-  const rest = REST[palette.dark ? "dark" : "light"][rank];
-  const strength = light < 1 ? lerp(palette.dark ? 0.16 : 0.2, rest, light) : lerp(rest, 1, light - 1);
+  const pick = body.pick.value;
+  // On a past date a body on record is solid whatever its rank, and one nothing dated speaks for is a pale open shape.
+  const hollow = body.hollow.value * (1 - pick);
+  const rest = lerp(lerp(REST[palette.dark ? "dark" : "light"][rank], 0.95, past), 0.5, hollow);
+  const strength = light < 1 ? lerp(palette.dark ? 0.16 : 0.2, rest, light) : lerp(rest, lerp(1, 0.75, hollow), light - 1);
   const alpha = Math.max(strength, body.hover.value) * show;
   const size = body.ps;
   if (alpha < 0.01 || size < 0.2) return;
   const color = palette.branch[branch];
   const lift = Math.max(clamp01(light - 1) * 0.35, body.hover.value * 0.5, body.pick.value * 0.6);
   // Small shapes are solid; larger ones open up into an outline with a tinted face.
-  const open = smooth(5, 13, size) * (1 - Math.max(body.pick.value, clamp01(light - 1) * 0.7, body.hover.value * 0.6));
+  const open = smooth(5, 13, size) * (1 - past) * (1 - Math.max(body.pick.value, clamp01(light - 1) * 0.7, body.hover.value * 0.6));
   const k = (size / GLYPH_SCALE) * ratio;
   // A capsule lies along its ring; every other shape stands upright, as in the legend.
   const spin = body.scene.glyph === "capsule" ? body.a.value + Math.PI / 2 : 0;
@@ -168,7 +171,7 @@ function paintBody({ ctx, ratio, palette }: Frame, body: Body): void {
   ctx.setTransform(cos, sin, -sin, cos, body.px * ratio, body.py * ratio);
   ctx.globalAlpha = alpha;
   const { glyph } = body.scene;
-  if (open < 0.02 && (glyph === "dot" || glyph === "small-dot" || glyph === "capsule")) {
+  if (open < 0.02 && hollow < 0.02 && (glyph === "dot" || glyph === "small-dot" || glyph === "capsule")) {
     // The many small ones, drawn with shapes a browser needs no outline for: it would build one anew at every scale.
     ctx.fillStyle = ctx.strokeStyle = rgb(mixed(color, palette.dark ? [255, 255, 255] : [0, 0, 0], lift * 0.35));
     ctx.beginPath();
@@ -185,16 +188,17 @@ function paintBody({ ctx, ratio, palette }: Frame, body: Body): void {
     return;
   }
   const path = glyphOf(glyph);
-  if (open > 0.02 || body.light.value > 1.02) {
+  if (open > 0.02 || hollow > 0.02 || body.light.value > 1.02) {
     // Opaque behind the face, so ties end at the shape and do not show through it.
     ctx.fillStyle = rgb(palette.ground);
     ctx.fill(path);
   }
-  ctx.fillStyle = rgba(mixed(color, palette.dark ? [255, 255, 255] : [0, 0, 0], lift * 0.35), 1 - open * 0.62);
+  ctx.fillStyle = rgba(mixed(color, palette.dark ? [255, 255, 255] : [0, 0, 0], lift * 0.35), (1 - open * 0.62) * (1 - hollow));
   ctx.fill(path);
-  if (open > 0.02) {
+  const line = Math.max(1.3 * open, Math.min(1.3, Math.max(0.7, size * 0.24)) * hollow);
+  if (line > 0.03) {
     ctx.strokeStyle = rgb(color);
-    ctx.lineWidth = (1.3 * open * GLYPH_SCALE) / size;
+    ctx.lineWidth = (line * GLYPH_SCALE) / size;
     ctx.lineJoin = "round";
     ctx.stroke(path);
   }
@@ -294,7 +298,7 @@ function paintTie(frame: Frame, state: WheelState, tie: Tie, many: number): void
   const groupOf = (id: string) => state.cells.get(state.bodies.get(id)?.scene.cell ?? id)?.scene.group;
   const near = tie.tie.gathered && groupOf(tie.tie.near) === groupOf(tie.tie.far);
   // Many ties at once are each quieter, so a fan reads as one shape.
-  const alpha = (light > 1 ? lerp(many, 1, light - 1) : many * lerp(0.05, 1, light)) * Math.min(1, grown * 4) * (near && light <= 1 ? 0.7 : 1);
+  const alpha = (light > 1 ? lerp(many, 1, light - 1) : many * lerp(0.05, 1, light)) * Math.min(1, grown * 4) * (near && light <= 1 ? 0.7 : 1) * lerp(1, 0.4, tie.doubt.value);
   const whole = [px(curve[0]), px(curve[3])];
   const ink = ctx.createLinearGradient(whole[0].x, whole[0].y, whole[1].x + 0.01, whole[1].y);
   const lift = Math.max(0, light - 1) * 0.35;
@@ -501,7 +505,7 @@ export function paintWheel(frame: Frame, state: WheelState, text: CoreText, show
       if (!visible(mark)) continue;
       magnify(mark, state, frame);
       if (mark.light.value > 1.02 || mark.pick.value > 0.02 || mark.hover.value > 0.02) front.push(mark);
-      else if (mark.kind === "body") paintBody(frame, mark);
+      else if (mark.kind === "body") paintBody(frame, mark, state.past.value);
       else paintSeat(frame, mark);
     }
   }
@@ -512,7 +516,7 @@ export function paintWheel(frame: Frame, state: WheelState, text: CoreText, show
   for (const tie of ties) paintTie(frame, state, tie, many);
   for (const mark of front) {
     paintHalo(frame, mark);
-    if (mark.kind === "body") paintBody(frame, mark);
+    if (mark.kind === "body") paintBody(frame, mark, state.past.value);
     else paintSeat(frame, mark);
   }
   paintCore(frame, text, show);

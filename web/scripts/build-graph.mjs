@@ -3,10 +3,12 @@ import { fileURLToPath } from "node:url";
 
 import { GRAPH_LAYOUT, GRAPH_SCHEMA, toWireNode } from "../lib/graph.ts";
 import { computeLayout } from "../lib/graph-layout.ts";
-import { isSplinterGroup, partyByDataset } from "../lib/parties.ts";
+import { buildChambers, chamberShapesOf, hallPeopleAndTies } from "../lib/graph-people.ts";
+import { partyByDataset } from "../lib/parties.ts";
 import { seatOrder } from "../lib/seats.ts";
 import { isCabinetPost, newsReferenceDate, scoreConnections } from "../lib/power-connections.ts";
 import { buildHierarchy } from "../lib/hierarchy.ts";
+import { buildHistory } from "../lib/as-of-history.ts";
 
 const DATA_DIR = fileURLToPath(new URL("../../data/", import.meta.url));
 const WINDOW_DAYS = 90;
@@ -14,6 +16,7 @@ const OUT_DIR = fileURLToPath(new URL("../public/", import.meta.url));
 const OUT_FILE = fileURLToPath(new URL("../public/graph.json", import.meta.url));
 const POWER_FILE = fileURLToPath(new URL("../public/power-map.json", import.meta.url));
 const HIERARCHY_FILE = fileURLToPath(new URL("../public/hierarchy.json", import.meta.url));
+const HISTORY_FILE = fileURLToPath(new URL("../public/history.json", import.meta.url));
 
 function readJson(name) {
   return JSON.parse(readFileSync(`${DATA_DIR}${name}`, "utf8"));
@@ -330,56 +333,6 @@ function portraitOf(person) {
 }
 
 /**
- * Seat blocks per chamber from current memberships and the sourced party
- * registry, so the canvas can draw the ∩ arches without loading the dataset.
- * Blocks are sorted largest first, then by label, which is the H6 seat order.
- *
- * Each block carries its members in seat order. Named gap (workstream S):
- * neither chamber publishes a seat per member, `seatNumber` is null on every
- * membership, so a member gets one of their fractie's seats in the stable
- * order of lib/seats.ts (by surname), never a real chair.
- */
-function buildChambers() {
-  const chambers = {};
-  const seatPeople = {};
-  const byOrg = new Map();
-  for (const membership of memberships) {
-    if (membership.end !== null) continue;
-    if (!isOrgId(membership.organization) || !orgIds.has(membership.organization)) continue;
-    const list = byOrg.get(membership.organization) ?? [];
-    list.push(membership);
-    byOrg.set(membership.organization, list);
-  }
-  for (const [orgId, list] of byOrg) {
-    const grouped = new Map();
-    for (const membership of list) {
-      const fractie = typeof membership.fractie === "string" ? membership.fractie : null;
-      const party = fractie !== null ? partyByDataset(fractie) : null;
-      const key = party?.key ?? fractie ?? "__none__";
-      const entry = grouped.get(key) ?? {
-        key: party?.key ?? null,
-        label: party?.abbrev ?? fractie ?? "",
-        color: party?.color ?? null,
-        splinter: fractie !== null && isSplinterGroup(fractie),
-        seats: 0,
-        people: [],
-      };
-      entry.seats += 1;
-      const person = peopleById.get(membership.person);
-      entry.people.push({ id: membership.person, name: person?.name ?? membership.person });
-      if (person) seatPeople[person.id] = { name: person.name, slug: person.slug, image: portraitOf(person) };
-      grouped.set(key, entry);
-    }
-    const entries = [...grouped.values()]
-      .sort((a, b) => b.seats - a.seats || (a.label < b.label ? -1 : a.label > b.label ? 1 : 0))
-      .map(({ people: members, ...entry }) => ({ ...entry, members: seatOrder(members).map((member) => member.id) }));
-    chambers[orgId] = { total: list.length, majority: Math.floor(list.length / 2) + 1, entries };
-  }
-  const sortedPeople = Object.fromEntries(Object.keys(seatPeople).sort().map((id) => [id, seatPeople[id]]));
-  return { chambers, seatPeople: sortedPeople };
-}
-
-/**
  * An abbreviation per organisation for the wheel form of the graph: the
  * shortest alias of at most eight characters without spaces that has a
  * capital (BZK, IGJ, CPB), where the dataset records one.
@@ -399,7 +352,11 @@ const hub = hubOrg ? { id: hubOrg.id, slug: hubOrg.slug, name: hubOrg.name } : n
 
 // The layout is computed here, once, and shipped. The client hydrates it and
 // never runs the packer (, phase 2).
-const { chambers, seatPeople } = buildChambers();
+const currentMemberships = memberships.filter(
+  (membership) => membership.end === null && isOrgId(membership.organization) && orgIds.has(membership.organization),
+);
+const personPortrait = (id) => portraitOf(peopleById.get(id));
+const { chambers, seatPeople } = buildChambers(currentMemberships, peopleById, personPortrait);
 const layout = computeLayout({ hub, nodes, edges, chambers });
 const hubNode = hub ? nodes.find((node) => node.id === hub.id) : null;
 const laidOutNodes = layout.nodes.map(toWireNode);
@@ -477,72 +434,37 @@ const hierarchy = buildHierarchy({
   seatOrder,
   plans: readArray("chamber-plans.json"),
 });
-// The chambers' halls, compact, for the wheel form of the graph: seat
-// positions in seat pitches as the sourced floor plans lay them out
-// (lib/chamber-hall.ts) and the fractie colour of each seat.
-bundle.chamberShapes = Object.fromEntries(
-  hierarchy.trees
-    .filter((tree) => tree.hall)
-    .map((tree) => {
-      const colorOf = new Map(tree.hubs.map((hub) => [hub.id, hub.color ?? null]));
-      const colors = [...new Set(tree.hall.seats.map((seat) => colorOf.get(seat.hub) ?? null))];
-      return [
-        tree.org,
-        {
-          width: tree.hall.width,
-          height: tree.hall.height,
-          r: tree.hall.r,
-          colors,
-          seats: tree.hall.seats.map((seat) => [seat.x, seat.y, colors.indexOf(colorOf.get(seat.hub) ?? null), seat.chair ? 1 : 0]),
-          // Who sits in each seat, in the same order, so the wheel can pick a member by their seat.
-          people: tree.hall.seats.map((seat) => seat.person ?? null),
-          // The chair at the desk (Tweede Kamer) and the kabinet bench, as the floor plan places them.
-          chair: tree.hall.chair ? [tree.hall.chair.x, tree.hall.chair.y, tree.hall.chair.r, tree.hall.chair.person ?? null] : null,
-          bench: { r: tree.hall.cabinet.r, seats: tree.hall.cabinet.seats.map((seat) => [seat.x, seat.y, seat.person]) },
-        },
-      ];
-    }),
-);
-// Each person in a hall's current posts outside that chamber (a commissie
-// seat, a commissie chair, a post such as burgemeester or minister), from
-// tenures.json, so the wheel draws a picked person's ties from their own
-// seat. A commission position is a seat on that body; every other position is
-// a post there. The people on the bench and at the chair's desk who are not
-// seated members get their name and portrait in `hallPeople`.
+// The chambers' halls, and each seated person's posts outside their chamber
+// (lib/graph-people.ts).
+bundle.chamberShapes = chamberShapesOf(hierarchy);
 {
-  const seatedIn = new Map();
-  const hallPeople = {};
-  for (const tree of hierarchy.trees) {
-    if (!tree.hall) continue;
-    for (const seat of tree.hall.seats) if (seat.person) seatedIn.set(seat.person, tree.org);
-    const others = [...tree.hall.cabinet.seats.map((seat) => seat.person), tree.hall.chair?.person].filter(Boolean);
-    for (const id of others) {
-      if (!seatedIn.has(id)) seatedIn.set(id, tree.org);
-      const person = peopleById.get(id);
-      if (person && !seatPeople[id]) hallPeople[id] = { name: person.name, slug: person.slug, image: portraitOf(person) };
-    }
-  }
-  bundle.hallPeople = Object.fromEntries(Object.keys(hallPeople).sort().map((id) => [id, hallPeople[id]]));
-  const seatTies = {};
-  for (const tenure of tenures) {
-    if (tenure.end !== null || !seatedIn.has(tenure.person)) continue;
-    const position = positionsById.get(tenure.position);
-    if (!position?.organization || position.organization === seatedIn.get(tenure.person)) continue;
-    const kind = position.type === "commission" ? "member" : "post";
-    const ties = (seatTies[tenure.person] ??= []);
-    const same = ties.find(([organization]) => organization === position.organization);
-    // A chair of a commissie is also a member of it: the post wins.
-    if (same) same[1] = same[1] === "post" || kind === "post" ? "post" : "member";
-    else ties.push([position.organization, kind]);
-  }
-  for (const ties of Object.values(seatTies)) ties.sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
-  bundle.seatTies = Object.fromEntries(Object.entries(seatTies).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0)));
+  const currentTenures = tenures.filter((tenure) => tenure.end === null);
+  const { hallPeople, seatTies } = hallPeopleAndTies(hierarchy, currentTenures, positionsById, peopleById, seatPeople, personPortrait);
+  bundle.hallPeople = hallPeople;
+  bundle.seatTies = seatTies;
 }
 const json = JSON.stringify(bundle);
 writeFileSync(OUT_FILE, json);
 
 const hierarchyJson = JSON.stringify(hierarchy);
 writeFileSync(HIERARCHY_FILE, hierarchyJson);
+
+// The dated records for the "as of" date (lib/as-of-history.ts), loaded only when a reader picks one.
+const historyJson = JSON.stringify(
+  buildHistory({
+    organizations,
+    positions,
+    tenures,
+    memberships,
+    people,
+    coalitions,
+    elections: readArray("elections.json"),
+    plans: readArray("chamber-plans.json"),
+    sources: readArray("sources.json"),
+    portraitOf: personPortrait,
+  }),
+);
+writeFileSync(HISTORY_FILE, historyJson);
 
 const bytes = Buffer.byteLength(json, "utf8");
 const powerBytes = Buffer.byteLength(powerJson, "utf8");
@@ -563,3 +485,4 @@ console.log(
       .join(", ") +
     `, sources ${hierarchy.sources.length}`,
 );
+console.log(`history.json: ${(Buffer.byteLength(historyJson, "utf8") / 1024).toFixed(1)} KiB`);

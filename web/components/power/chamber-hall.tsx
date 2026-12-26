@@ -219,8 +219,11 @@ export function ChamberHallView({
   const oppositionHubs = tree.hubs.filter((hub) => !hub.coalition).sort((x, y) => (y.seats ?? 0) - (x.seats ?? 0));
   const seatsOf = (hubs: HierarchyHub[]) => hubs.reduce((sum, hub) => sum + (hub.seats ?? 0), 0);
   const source = bundle.sources[hall.src] ?? null;
+  // A past date says nothing here: the (i) by the date control does.
   const basisText =
-    hall.basis === "person"
+    hall.basis === "date"
+      ? null
+      : hall.basis === "person"
       ? t("hallBasisPerson", { date: formatDutchDate(hall.asOf) })
       : hall.basis === "fractie"
         ? t("hallBasisFractie", { date: formatDutchDate(hall.asOf) })

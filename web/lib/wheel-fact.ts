@@ -19,6 +19,7 @@ export function tieFact(
   const seat = bundle.seatTies?.[from]?.find(([organization, kind]) => resolve(organization) === to && (kind === "post") === (type === "holds_post"));
   if (seat) return { from, to: seat[0], type, since: null };
   for (const edge of bundle.edges) {
+    if (edge.gone) continue;
     // consists_of runs from the whole to its part, and is drawn as the part's part_of.
     const whole = edge.type === "consists_of";
     if ((whole ? "part_of" : edge.type) !== type) continue;

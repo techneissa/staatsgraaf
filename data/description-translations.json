@@ -4448,11 +4448,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "Dienst ICT Uitvoering (DICTU) is an ICT service provider of central government, part of the Ministry of Economic Affairs. It develops and manages over 1,500 applications, including for subsidies and identity management.",
-    "sourceHash": "8514d171c85e",
-    "engine": "claude-sonnet-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "text": "Dienst ICT Uitvoering (DICTU) is an ICT service provider of the central government, part of the ministry of Economische Zaken en Klimaat. It develops and manages more than 1,500 applications, including for subsidies and identity management.",
+    "sourceHash": "748e65427c42",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:dienst-identificatie-en-screening-asielzoekers",
@@ -4492,11 +4492,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "The Dienst Terugkeer en Vertrek (DT&V) implements Dutch return policy. It arranges the departure of foreigners with no right of residence, such as failed asylum seekers. It has been operational since January 2007 and falls under the Ministry of Asylum and Migration.",
-    "sourceHash": "121f3a8e66a5",
-    "engine": "claude-sonnet-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "text": "The Dienst Terugkeer en Vertrek (DT&V) implements Dutch return policy. It arranges the departure of foreign nationals without a right of residence, such as rejected asylum seekers. The service has been operational since January 2007 and falls under the ministry of Justitie en Veiligheid.",
+    "sourceHash": "de06f9bcff92",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:dienst-toeslagen",
@@ -13501,11 +13501,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "The Netherlands Foreign Investment Agency (NFIA) is an operational unit of the Rijksdienst voor Ondernemend Nederland, under the responsibility of the Ministry of Economic Affairs. It promotes the Netherlands as a business location and supports foreign companies that want to establish or expand here.",
-    "sourceHash": "ae6d5f00ff38",
-    "engine": "claude-sonnet-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "text": "The Netherlands Foreign Investment Agency (NFIA) is an executive unit of the Rijksdienst voor Ondernemend Nederland, under the responsibility of the ministry of Economische Zaken en Klimaat. It promotes the Netherlands as a business location and supports foreign companies that wish to establish or expand here.",
+    "sourceHash": "b67156ba7ccd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:omgevingsdienst-achterhoek",
@@ -14425,11 +14425,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "The Rijksdienst voor Ondernemend Nederland is an agency of the Ministry of Economic Affairs. On behalf of ministries, local authorities and the European Union it carries out subsidy and other schemes for entrepreneurs.",
-    "sourceHash": "301449998ad6",
-    "engine": "claude-sonnet-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "text": "The Rijksdienst voor Ondernemend Nederland is an agency of the ministry of Economische Zaken en Klimaat. On behalf of ministries, decentralised authorities and the European Union, it implements subsidy and other schemes for entrepreneurs.",
+    "sourceHash": "29b451a29cfc",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:rijksinkoopsamenwerking",
@@ -14447,11 +14447,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "The Rijksinspectie Digitale Infrastructuur supervises the availability, continuity and reliability of IT and communication networks. It enforces rules, strengthens digital resilience and issues permits and registrations for certain equipment. It falls under the Ministry of Economic Affairs.",
-    "sourceHash": "c5926eb9ce42",
-    "engine": "claude-sonnet-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "text": "The Rijksinspectie Digitale Infrastructuur supervises the availability, continuity and reliability of IT and communication networks. It enforces rules, strengthens digital resilience and issues licences and registrations for certain equipment. It falls under the ministry of Economische Zaken en Klimaat.",
+    "sourceHash": "cb296e79d0e0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:rijksinstituut-voor-volksgezondheid-en-milieu",
@@ -14634,11 +14634,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "The Stichting Centraal Orgaan Voorraadvorming Aardolieproducten (COVA) is a legal entity with a statutory task. COVA is the central, independent organisation that holds strategic oil stocks for the Netherlands on behalf of the minister of Klimaat en Groene Groei. The mandatory oil stock consists of at most 2/3 crude oil and at least 1/3 refined product. The product stock consists of petrol, diesel and kerosene, divided in proportion to domestic use.",
-    "sourceHash": "413ea02a122c",
-    "engine": "claude-opus-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-09-25"
+    "text": "The Stichting Centraal Orgaan Voorraadvorming Aardolieproducten (COVA) is a legal entity with a statutory task (Rechtspersoon met een Wettelijke Taak). COVA is the central, independent organisation that, on behalf of the minister of Economische Zaken en Klimaat, maintains strategic oil stocks for the Netherlands. The mandatory oil stock consists of a maximum of 2/3 crude oil and a minimum of 1/3 refined product. The product stock consists of petrol, diesel and kerosene with a mutual distribution proportional to domestic use.",
+    "sourceHash": "11cdcdf94d44",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:rwt-commissie-voor-de-milieueffectrapportage-commissie-m-e-r",
@@ -14986,11 +14986,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "Rendac Son B.V. carries out the statutory task of collecting, transporting and processing carcasses and category 1 and 2 animal by-products. The Wet dieren obliges holders to offer them to Rendac. The Ministry of Agriculture, Nature and Food Quality concludes the agreement.",
-    "sourceHash": "3764e63cf328",
-    "engine": "claude-sonnet-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "text": "Rendac Son B.V. carries out the statutory task of collecting, transporting and processing carcasses and animal by-products of categories 1 and 2. The Wet dieren obliges keepers to offer these to Rendac. The ministry of Landbouw, Visserij, Voedselzekerheid en Natuur concludes the agreement.",
+    "sourceHash": "b5368e9d424a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:rwt-samenwerkingsverbanden-passend-onderwijs-in-het-po",
@@ -15118,11 +15118,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "About Halt: Halt focuses on preventing, combating and punishing youth crime. Halt has the statutory task of punishing transgressive behaviour by young people. About 17,000 young people a year receive a Halt penalty. Halt is also active in prevention. Halt gives many information sessions at schools, sports clubs or in the neighbourhood. Halt also offers tailored interventions and projects. Halt is a connecting partner between the family, the world of juvenile criminal law, the municipality and organisations that young people deal with. In this way Halt actively contributes to a safe and liveable environment. Organisation: since 1 January 2013, Halt has been one organisation with teams throughout the country. In this way Halt continues to meet local wishes. Halt joins forces into one vital organisation that has more clout and works efficiently. Halt is a foundation with a director/board member and a supervisory board. The organisation consists of regional teams (in line with the judicial map and the 10 police regions) and a national office, each with a team manager. Funding: Halt carries out the Halt penalty under the responsibility of the Openbaar Ministerie. The ministry of Veiligheid en Justitie funds the execution of the Halt penalty. Halt carries out prevention assignments on behalf of municipalities and other clients, such as central government, provinces, care and welfare organisations, sports federations and schools. TASK: preventing, combating and punishing transgressive behaviour by young people.",
-    "sourceHash": "a1e663012f77",
-    "engine": "claude-opus-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-09-25"
+    "text": "About HaltHalt focuses on preventing, combating and punishing youth crime.Halt has the statutory task of punishing transgressive behaviour by young people. Around 17,000 young people per year receive a Halt punishment. Halt is also active in the field of prevention. Halt gives many information sessions at schools, sports clubs or in the neighbourhood. Halt also offers tailor-made interventions and projects.Halt is a connecting partner between the family, the world of juvenile criminal law, the municipality and organisations with which young people come into contact. In this way, Halt makes an active contribution to a safe and liveable environment.OrganisationSince 1 January 2013, Halt has been one organisation with teams throughout the country. In this way, Halt continues to meet local needs. Halt joins forces into one vital organisation that has more clout and does its work efficiently. Halt is a foundation with a director/board member and a Supervisory Board. The organisation consists of regional teams (in line with the judicial map and the 10 police regions) and a national office, each with a team manager.FinancingHalt carries out the Halt punishment under the responsibility of the Openbaar Ministerie. The ministry of Justitie en Veiligheid finances the execution of the Halt punishment. Halt carries out prevention assignments on behalf of municipalities and other clients, such as the central government, provinces, care and welfare organisations, sports associations and schools.TASKPreventing, combating and punishing transgressive behaviour by young people.",
+    "sourceHash": "cf701b63f6c3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:rwt-stichting-leerplanontwikkeling-slo",
@@ -15327,11 +15327,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "Independent supervisor of mineral extraction and energy production, under the Ministry of Climate and Green Growth. It oversees safety of people and the environment in gas and geothermal extraction, among others. Its tasks are set in the Mijnbouwwet and the Gaswet.",
-    "sourceHash": "ad41e7e6ba68",
-    "engine": "claude-sonnet-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-10-01"
+    "text": "Independent supervisor of mineral extraction and energy production, under the ministry of Economische Zaken en Klimaat. It supervises the safety of people and the environment in, among other things, gas and geothermal energy extraction. The tasks are set out in the Mijnbouwwet and the Gaswet.",
+    "sourceHash": "b9e7d4d4e54d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:staten-aruba",
@@ -17824,11 +17824,11 @@
     "field": "description",
     "language": "en",
     "sourceLanguage": "nl",
-    "text": "The Nederlandse Algemene Keuringsdienst voor zaaizaad en pootgoed van landbouwgewassen carries out statutory inspections on behalf of and under the supervision of the ministerie van Landbouw, Natuur en Voedselkwaliteit. Among other things, potatoes, soil and seeds are assessed on various quality characteristics.\n\nStatutory task: * Promoting, by means of inspections, that reliable propagating material of agricultural crops is placed on the market, traded further and exported;* issuing certificates as proof of approval;* supervising compliance with the regulations;* carrying out phytosanitary export and import inspections and authenticating the phytosanitary certificate.",
-    "sourceHash": "45731e633485",
-    "engine": "claude-opus-5-5",
-    "method": "claude-code-session",
-    "translated": "2026-09-25"
+    "text": "The Nederlandse Algemene Keuringsdienst voor zaaizaad en pootgoed van landbouwgewassen carries out statutory inspections on behalf of and under the supervision of the ministry of Landbouw, Visserij, Voedselzekerheid en Natuur. In this context, potatoes, soil and seeds, among other things, are assessed on various quality characteristics.\n\nStatutory task: * Promoting, by means of inspections, that reliable propagating material of agricultural crops is placed on the market, further traded and exported;* issuing certificates as proof of approval;* supervising compliance with the regulations;* carrying out phytosanitary export and import inspections and endorsing the phytosanitary certificate.",
+    "sourceHash": "685a1014ce1c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-26"
   },
   {
     "id": "org:zbo-stichting-nederlandse-algemene-kwaliteitsdienst-tuinbouw",

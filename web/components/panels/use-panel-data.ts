@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
+import { useAsOf } from "@/components/as-of/as-of-provider";
 import { hydrateLayout, type GraphBundle, type GraphLayout } from "@/lib/graph";
 import { loadJsonOnce } from "@/components/graph/use-graph-bundle";
 import {
@@ -96,7 +97,17 @@ export function loadGraphLayout(): Promise<GraphLayout> {
 
 export type PanelLayout = GraphLayout & { chambers: GraphBundle["chambers"]; seatPeople: GraphBundle["seatPeople"] };
 
-/** The hydrated graph layout plus the chamber seat blocks and the people on them. */
+/** The hydrated graph layout plus the chamber seat blocks and the people on them, on the date shown. */
 export function useGraphLayout(): Loaded<PanelLayout> {
-  return useLoaded("graph", () => loadGraphLayout() as Promise<PanelLayout>);
+  const { date, state, status } = useAsOf();
+  const today = useLoaded(date === null ? "graph" : null, () => loadGraphLayout() as Promise<PanelLayout>);
+  const past = useMemo(
+    () =>
+      state
+        ? (Object.assign(hydrateLayout(state.present), { chambers: state.present.chambers, seatPeople: state.present.seatPeople }) as PanelLayout)
+        : null,
+    [state],
+  );
+  if (date === null) return today;
+  return { value: past, status: status === "error" ? "error" : past ? "ready" : "loading" };
 }

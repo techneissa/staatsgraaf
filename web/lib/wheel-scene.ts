@@ -25,6 +25,8 @@ export type SceneBody = {
   cell: string;
   rank: Rank;
   ties: number;
+  /** On a past date: no dated record says it was there. An open shape. */
+  unknown: boolean;
   a: number;
   r: number;
   size: number;
@@ -69,6 +71,8 @@ export type SceneCell = {
 export type SceneTitle = { id: string; text: string; branch: Branch | null; a0: number; a1: number; r: number; lane: number };
 
 export type WheelScene = {
+  /** Drawn for a past date: a body on record is solid. */
+  past: boolean;
   bodies: SceneBody[];
   seats: SceneSeat[];
   cells: SceneCell[];
@@ -102,7 +106,7 @@ function inside(cell: WheelCell, headBand: number): WheelCell {
 
 export function buildScene(
   model: WheelModel,
-  bundle: Pick<GraphBundle, "chamberShapes">,
+  bundle: Pick<GraphBundle, "chamberShapes" | "asOf">,
   hiddenBranches: ReadonlySet<string>,
   lanes: typeof import("./wheel").WHEEL_LANES,
 ): WheelScene {
@@ -158,7 +162,8 @@ export function buildScene(
 
     const headBand = cell.head ? (cell.headBand ?? 0) : 0;
     const add = (entry: WheelItem, a: number, r: number, size: number, rank: Rank) => {
-      if (hiddenBranches.has(entry.branch)) return;
+      // A body that was not there on a past date leaves its place empty.
+      if (hiddenBranches.has(entry.branch) || entry.absent) return;
       drawn.add(entry.id);
       bodies.push({
         id: entry.id,
@@ -170,6 +175,7 @@ export function buildScene(
         cell: cell.id,
         rank,
         ties: entry.ties,
+        unknown: Boolean(entry.unknown),
         a,
         r,
         size,
@@ -207,5 +213,5 @@ export function buildScene(
     titles.push({ id: `group:${group.id}`, text: group.title, branch: group.branch, a0: group.a0, a1: beside ? (group.a0 + group.a1) / 2 : group.a1, ...(group.label === "inner" ? lanes.inner : lanes.outer) });
   }
 
-  return { bodies, seats, cells, titles, spots, drawn, body: new Map(bodies.map((body) => [body.id, body])), cell: new Map(cells.map((cell) => [cell.id, cell])) };
+  return { past: bundle.asOf !== undefined, bodies, seats, cells, titles, spots, drawn, body: new Map(bodies.map((body) => [body.id, body])), cell: new Map(cells.map((cell) => [cell.id, cell])) };
 }

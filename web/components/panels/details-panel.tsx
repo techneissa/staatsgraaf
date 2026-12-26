@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import { useId } from "react";
 import { useDict } from "@/components/i18n/use-t";
+import { useAsOf } from "@/components/as-of/as-of-provider";
 import { useSelection } from "@/components/selection/selection-provider";
 import { DefaultBody } from "./panel-bodies";
 import { PanelHeader } from "./panel-header";
@@ -50,7 +51,9 @@ export function DetailsPanel() {
 }
 
 function DefaultPanel() {
-  const index = usePanelIndex();
+  // The people in the news and the latest changes are today's: not shown for a past date.
+  const past = useAsOf().date !== null;
+  const index = usePanelIndex(!past);
   const graph = useGraphLayout();
   const t = useDict("panels");
   return (

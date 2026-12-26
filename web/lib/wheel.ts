@@ -56,6 +56,10 @@ export type WheelItem = {
   branch: WireNode["branch"];
   /** Bodies it is tied to: its edges, its parent and the bodies under it (its connected nodes). */
   ties: number;
+  /** On a past date: not there that day. It keeps its place and is not drawn. */
+  absent?: boolean;
+  /** On a past date: no dated record says it was there. Drawn hollow. */
+  unknown?: boolean;
 };
 
 /**
@@ -248,6 +252,8 @@ export function buildWheel(
     subtype: node.subtype,
     branch: node.branch,
     ties: node.degree + (childCount.get(node.id) ?? 0) + (node.parent ? 1 : 0),
+    ...(node.absent ? { absent: true } : {}),
+    ...(node.unknown ? { unknown: true } : {}),
   });
   const cells: (Omit<WheelCell, "group"> & { group?: string })[] = [];
   /** Titles of the groups of more than one cell; the others take their cell's. */
@@ -580,6 +586,18 @@ export function buildWheel(
     });
   }
 
+  // On a past date the counts are of the bodies that were there; the places stay.
+  if (bundle.nodes.some((node) => node.absent)) {
+    const absent = (list: readonly (WheelItem | undefined)[]) => list.filter((entry) => entry?.absent).length;
+    for (const group of groups) {
+      if (group.count === null || group.cells.length === 1) continue;
+      const own = placed.filter((cell) => cell.group === group.id);
+      group.count -= absent(own.flatMap((cell) => (group.id === "ministeries" ? [cell.head] : cell.items)));
+    }
+    for (const cell of placed) if (cell.count !== null) cell.count -= absent(cell.items);
+    for (const group of groups) if (group.cells.length === 1) group.count = placed.find((cell) => cell.id === group.cells[0])!.count;
+  }
+
   return { cells: placed, groups, wedges, familyOf };
 }
 
@@ -764,8 +782,12 @@ const WHEEL_LINK_TYPES: ReadonlySet<string> = new Set<WheelLinkType>([
   "joint_arrangement_member",
 ]);
 
-/** One tie of the selected body: the other end (a drawn body, or the voters at the rim) and which way it points. */
-export type WheelLink = { other: string; type: WheelLinkType; outgoing: boolean };
+/**
+ * One tie of the selected body: the other end (a drawn body, or the voters at
+ * the rim) and which way it points. `unknown` marks a tie without a date on a
+ * past date.
+ */
+export type WheelLink = { other: string; type: WheelLinkType; outgoing: boolean; unknown?: boolean };
 
 /** The id that stands for the voters: their ties are drawn from the rim. */
 export const WHEEL_VOTERS = "voters";
@@ -794,7 +816,7 @@ export function wheelResolver(byId: ReadonlyMap<string, { parent: string | null;
  * drawn body fall away, and each pair is drawn once.
  */
 export function wheelLinks(
-  bundle: Pick<GraphBundle, "nodes" | "edges">,
+  bundle: Pick<GraphBundle, "nodes" | "edges" | "asOf">,
   selectedId: string,
   drawn: ReadonlySet<string>,
 ): { self: string | null; links: WheelLink[] } {
@@ -803,11 +825,15 @@ export function wheelLinks(
   const self = resolve(selectedId);
   if (!self || self === WHEEL_VOTERS) return { self, links: [] };
   const links = new Map<string, WheelLink>();
-  const add = (other: string | null, type: WheelLinkType, outgoing: boolean) => {
-    if (!other || other === self || links.has(other)) return;
-    links.set(other, { other, type, outgoing });
+  const add = (other: string | null, type: WheelLinkType, outgoing: boolean, unknown?: boolean) => {
+    if (!other || other === self) return;
+    // A dated tie to the same body says more than an undated one.
+    const known = links.get(other);
+    if (known && !(known.unknown && !unknown)) return;
+    links.set(other, { other, type, outgoing, ...(unknown ? { unknown: true } : {}) });
   };
   for (const edge of bundle.edges) {
+    if (edge.gone) continue;
     const from = resolve(edge.from);
     const to = resolve(edge.to);
     if (from === to) continue;
@@ -816,13 +842,14 @@ export function wheelLinks(
     if (!WHEEL_LINK_TYPES.has(type)) continue;
     const kind = type as WheelLinkType;
     // consists_of runs from the whole to its part; part_of from the part to the whole.
-    if (from === self) add(to, kind, edge.type !== "consists_of");
-    else if (to === self) add(from, kind, edge.type === "consists_of");
+    if (from === self) add(to, kind, edge.type !== "consists_of", edge.unknown);
+    else if (to === self) add(from, kind, edge.type === "consists_of", edge.unknown);
   }
-  // The parent line: the body it falls under, and the bodies that fall under it.
+  // The parent line: the body it falls under, and the bodies that fall under it. It has no date.
+  const undated = bundle.asOf !== undefined;
   const parent = byId.get(self)?.parent;
-  if (parent) add(resolve(parent), "part_of", true);
-  for (const node of bundle.nodes) if (node.parent === self) add(resolve(node.id), "part_of", false);
+  if (parent && !byId.get(parent)?.absent) add(resolve(parent), "part_of", true, undated);
+  for (const node of bundle.nodes) if (node.parent === self && !node.absent) add(resolve(node.id), "part_of", false, undated);
   return { self, links: [...links.values()].sort((a, b) => a.other.localeCompare(b.other)) };
 }
 
@@ -837,7 +864,7 @@ export function wheelLinks(
  * itself do.
  */
 export function seatLinks(
-  bundle: Pick<GraphBundle, "nodes" | "edges" | "seatTies">,
+  bundle: Pick<GraphBundle, "nodes" | "edges" | "seatTies" | "asOf">,
   personId: string,
   chamberId: string,
   drawn: ReadonlySet<string>,

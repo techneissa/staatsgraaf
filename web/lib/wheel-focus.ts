@@ -25,6 +25,8 @@ export type FocusTie = {
   outgoing: boolean;
   /** Many ties of this kind run to the same cell: they go there as one stream. */
   gathered: boolean;
+  /** On a past date: nothing dated says that it held. */
+  unknown?: boolean;
   /** It grows once this tie has arrived: the steps of a route. */
   after?: string | null;
 };
@@ -89,7 +91,7 @@ export function buildFocus({
 
   let self: string | null = null;
   let id: string | null = null;
-  let links: { other: string; type: WheelLinkType; outgoing: boolean }[] = [];
+  let links: { other: string; type: WheelLinkType; outgoing: boolean; unknown?: boolean }[] = [];
   if (person && seat) {
     self = seat.id;
     id = person;
@@ -123,6 +125,7 @@ export function buildFocus({
     other: link.other,
     own: id!,
     outgoing: link.outgoing,
+    unknown: link.unknown,
     gathered: perCell.get(group)! >= GATHER,
   }));
 

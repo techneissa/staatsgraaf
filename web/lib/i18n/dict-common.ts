@@ -31,14 +31,6 @@ export const COMMON_DICT = {
   },
   viewGraph: { nl: "Grafiek", en: "Graph" },
   viewPower: { nl: "Verbanden", en: "Connections" },
-  asOfLabel: {
-    nl: "Zoals op",
-    en: "As of",
-  },
-  asOfClear: {
-    nl: "Nu",
-    en: "Now",
-  },
   legendLabel: { nl: "Legenda", en: "Legend" },
   legendSeatsTk: { nl: "Zetels in de Tweede Kamer", en: "Seats in the House of Representatives" },
   legendSeatsEk: { nl: "Zetels in de Eerste Kamer", en: "Seats in the Senate" },

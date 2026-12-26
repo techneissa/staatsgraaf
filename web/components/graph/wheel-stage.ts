@@ -26,17 +26,18 @@ const ARRANGE_MS = 120;
 /** A row of one line under the wheel, and some air. */
 const ROW_ROOM = 56;
 
-/** The view a reader left behind, for when they come back to the graph. */
-let remembered: { k: number; x: number; y: number } | null = null;
-/** The wheel comes up from the core once per visit; after that it is simply there. */
-let seenBefore = false;
+/**
+ * What a reader left behind: the next stage goes on from there, when they come
+ * back from another view or when the state on another date had to load first.
+ */
+let left: { state: WheelState; view: { k: number; x: number; y: number } } | null = null;
 
 /**
  * The drawing and its clock. Something changes, the stage wakes, draws a frame
  * for as long as anything still moves, and stops: at rest nothing runs.
  */
 export class WheelStage {
-  readonly state = new WheelState();
+  readonly state: WheelState;
   readonly camera = new WheelCamera(WHEEL_VIEW, WHEEL_RADIUS);
   private readonly ctx: CanvasRenderingContext2D;
   private readonly names: WheelNames;
@@ -66,18 +67,20 @@ export class WheelStage {
     this.names = new WheelNames(nameOf);
     this.palette = readPalette(canvas);
     this.show.target = 1;
-    if (seenBefore) place(this.show, 1);
-    if (remembered) {
-      place(this.camera.k, remembered.k);
-      place(this.camera.x, remembered.x);
-      place(this.camera.y, remembered.y);
+    this.state = left?.state ?? new WheelState();
+    if (left) {
+      place(this.show, 1);
+      place(this.camera.k, left.view.k);
+      place(this.camera.x, left.view.x);
+      place(this.camera.y, left.view.y);
     }
   }
 
   destroy(): void {
     cancelAnimationFrame(this.frame);
     this.frame = 0;
-    remembered = this.camera.zoomed ? { k: this.camera.k.target, x: this.camera.x.target, y: this.camera.y.target } : null;
+    this.state.hovered = this.state.hoveredCell = this.state.followed = this.state.only = this.state.lens = null;
+    if (this.state.scene) left = { state: this.state, view: { k: this.camera.k.target, x: this.camera.x.target, y: this.camera.y.target } };
   }
 
   get still(): boolean {
@@ -93,11 +96,7 @@ export class WheelStage {
   }
 
   setScene(scene: WheelScene): void {
-    // Coming back to the graph finds it as it was left, without the first appearance again.
-    const back = seenBefore && this.state.scene === null;
-    this.state.setScene(scene, performance.now(), this.still || back);
-    if (back) this.state.settle();
-    seenBefore = true;
+    this.state.setScene(scene, performance.now(), this.still);
     this.names.dirty = true;
     this.wake();
   }

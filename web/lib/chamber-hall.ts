@@ -73,8 +73,8 @@ export type ChamberHall = {
   asOf: string;
   /** Index into `HierarchyBundle.sources`. */
   src: number;
-  /** How members are placed: named per seat, by fractie seats, or refilled by blocks. */
-  basis: "person" | "fractie" | "blocks";
+  /** How members are placed: named per seat, by fractie seats, refilled by blocks, or as on record for a past date. */
+  basis: "person" | "fractie" | "blocks" | "date";
   width: number;
   height: number;
   /** Seat radius, in pitches. */

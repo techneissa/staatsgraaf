@@ -13,7 +13,10 @@ import { ChevronUp, Orbit } from "lucide";
 import { LucideIcon } from "./icons/lucide-icon";
 import type { FractieResolver, NameResolver } from "./power/connections-view";
 import { useSelection } from "./selection/selection-provider";
+import { useAsOf } from "./as-of/as-of-provider";
+import { AsOfNote } from "./as-of/as-of-note";
 import { seatIndex } from "@/lib/seats";
+import { RENAMED } from "@/lib/as-of";
 import { pathEntity, type Selection } from "@/lib/selection";
 import { partyBySlug } from "@/lib/parties";
 import { useGraphBundle, usePowerMapBundle } from "./graph/use-graph-bundle";
@@ -112,26 +115,57 @@ export function CanvasFrame() {
   }, [onScreen, isHome, open, expanded]);
   const visible = onScreen && heavyReady;
   // The graph is fetched when the canvas is on screen; folded, it costs nothing.
-  const { bundle, status } = useGraphBundle(visible);
+  const { bundle: todayBundle, status: todayStatus } = useGraphBundle(visible);
+  // On a past date everything on the canvas reads the state of that day; today's is not shown in its place.
+  const asOf = useAsOf();
+  const bundle = asOf.date === null ? todayBundle : (asOf.state?.bundle ?? null);
+  const status = asOf.date === null ? todayStatus : asOf.status;
   const [view, setView] = useState<CanvasView>("graph");
   // The wheel's code is requested with the graph data, not after it.
   useEffect(() => {
     if (visible && view === "graph") void loadWheel();
   }, [visible, view]);
   const [hiddenBranches, setHiddenBranches] = useState<Set<string>>(new Set());
-  /** The date the relations are drawn for; null is today. Only the dated relations change. */
-  const [asOf, setAsOf] = useState<string | null>(null);
-  const datedEdges = useMemo(() => bundle?.edges.some((edge) => Boolean(edge.validFrom || edge.validTo)) ?? false, [bundle]);
 
   /**
    * What is picked lives in the selection store (lib/selection.ts), for both
    * canvases and the panels. The frame only decides which canvas shows it.
    */
-  const { current, select } = useSelection();
+  const { current, select, replace, clear } = useSelection();
 
   // The connections bundle (power-map.json) is loaded only when it is shown.
   const wantsPower = visible && (view === "power" || current?.kind === "news" || current?.kind === "topic");
   const power = usePowerMapBundle(wantsPower);
+  const powerBundle = useMemo(() => {
+    if (asOf.date === null) return power.bundle;
+    const { state, history, engine } = asOf;
+    return power.bundle && state && history && engine ? engine.connectionsOn(state, history, power.bundle) : null;
+  }, [asOf, power.bundle]);
+
+  // A fractie is picked by its place in the row, which differs per date: follow its members, else its name.
+  const fractiePick = useRef<{ chamberId: string; label: string; members: readonly string[] } | null>(null);
+  const setDate = (next: string | null) => {
+    if (next === asOf.date) return;
+    if (current?.kind === "fractie") {
+      const entry = bundle?.chambers?.[current.chamberId]?.entries[current.index];
+      fractiePick.current = entry ? { chamberId: current.chamberId, label: entry.label, members: entry.members ?? [] } : null;
+    }
+    asOf.setDate(next);
+  };
+  useEffect(() => {
+    const wanted = fractiePick.current;
+    if (!wanted || !bundle) return;
+    fractiePick.current = null;
+    const entries = bundle.chambers[wanted.chamberId]?.entries ?? [];
+    const members = new Set(wanted.members);
+    const shared = entries.map((entry) => (entry.members ?? []).filter((id) => members.has(id)).length);
+    const most = Math.max(0, ...shared);
+    const sameName = (label: string) => label === wanted.label || label === RENAMED[wanted.label] || RENAMED[label] === wanted.label;
+    const index = most > 0 ? shared.indexOf(most) : entries.findIndex((entry) => sameName(entry.label));
+    if (index < 0) clear();
+    // The same pick under another date, not a step to go back from.
+    else replace({ kind: "fractie", chamberId: wanted.chamberId, index, surface: "graph" });
+  }, [bundle, replace, clear]);
 
   const seats = useMemo(() => (bundle ? seatIndex(bundle.chambers) : new Map()), [bundle]);
   const personBySlug = useMemo(() => {
@@ -278,10 +312,15 @@ export function CanvasFrame() {
   }, [expanded]);
 
   // One counting function for the legend and the sector panel (lib/layer-counts.ts).
-  const branches = useMemo(
-    () => (bundle ? (legendLayers(bundle.nodes, SECTOR_ORDER) as { branch: OrgBranch; count: number; municipalities?: number }[]) : []),
-    [bundle],
-  );
+  // On a past date every layer stays listed, counting the bodies that were there.
+  const branches = useMemo(() => {
+    type Layer = { branch: OrgBranch; count: number; municipalities?: number };
+    if (!bundle) return [];
+    const all = legendLayers(bundle.nodes, SECTOR_ORDER) as Layer[];
+    if (!bundle.asOf) return all;
+    const there = new Map((legendLayers(bundle.nodes.filter((node) => !node.absent), SECTOR_ORDER) as Layer[]).map((entry) => [entry.branch, entry]));
+    return all.map((entry) => there.get(entry.branch) ?? { branch: entry.branch, count: 0 });
+  }, [bundle]);
 
   const toggleBranch = (branch: OrgBranch, visible: boolean) => {
     setHiddenBranches((current) => {
@@ -306,7 +345,7 @@ export function CanvasFrame() {
       }`}
     >
       <div
-        className={`flex flex-wrap items-start gap-2 border-b border-line py-2 pl-[max(0.75rem,var(--safe-left))] pr-[max(0.75rem,var(--safe-right))] sm:items-center sm:pl-[max(1rem,var(--safe-left))] sm:pr-[max(1rem,var(--safe-right))] lg:flex-nowrap ${
+        className={`flex flex-wrap items-start gap-2 border-b border-line py-2 pl-[max(0.75rem,var(--safe-left))] pr-[max(0.75rem,var(--safe-right))] sm:items-center sm:pl-[max(1rem,var(--safe-left))] sm:pr-[max(1rem,var(--safe-right))] ${
           expanded ? "pt-[max(0.5rem,var(--safe-top))]" : ""
         }`}
       >
@@ -326,16 +365,14 @@ export function CanvasFrame() {
         )}
         <div data-canvas-tools className="flex min-w-0 flex-1 flex-wrap items-center justify-between gap-x-3 gap-y-2">
           <CanvasControls
-            asOfClassName={expanded ? "flex" : "hidden sm:flex"}
             view={view}
             onViewChange={setView}
             branches={branches}
             hiddenBranches={hiddenBranches}
             onToggleBranch={toggleBranch}
             onShowAll={() => setHiddenBranches(new Set())}
-            asOf={asOf}
-            onAsOfChange={setAsOf}
-            datedEdges={datedEdges}
+            asOf={asOf.date}
+            onAsOfChange={setDate}
           />
         </div>
         <button
@@ -367,6 +404,7 @@ export function CanvasFrame() {
             </svg>
           )}
         </button>
+        <AsOfNote onToday={() => setDate(null)} />
       </div>
 
       <noscript>
@@ -391,10 +429,10 @@ export function CanvasFrame() {
         ) : null}
 
         {status === "ready" && bundle && view === "graph" ? (
-          <GraphWheel bundle={bundle} hiddenBranches={hiddenBranches} asOf={asOf} />
+          <GraphWheel bundle={bundle} hiddenBranches={hiddenBranches} />
         ) : null}
 
-        {view === "power" && power.status !== "ready" ? (
+        {view === "power" && !(power.status === "ready" && powerBundle) ? (
           <div className="flex h-full items-center justify-center p-6">
             <p className="text-sm text-ink-muted">
               {power.status === "error" ? t("graphErrorTitle") : t("graphLoading")}
@@ -402,8 +440,8 @@ export function CanvasFrame() {
           </div>
         ) : null}
 
-        {view === "power" && power.status === "ready" && power.bundle ? (
-          <ConnectionsView bundle={power.bundle} resolveName={resolveName} fractieOf={fractieOf} />
+        {view === "power" && power.status === "ready" && powerBundle ? (
+          <ConnectionsView bundle={powerBundle} resolveName={resolveName} fractieOf={fractieOf} />
         ) : null}
       </div>
     </aside>

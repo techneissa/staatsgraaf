@@ -7,7 +7,7 @@
 # the values of every matching rule with a comma, so no path may match two
 # Cache-Control rules and /* must never set one. Anything not listed keeps the
 # Pages default (max-age=0, must-revalidate). Cloudflare Pages Free allows 100
-# rules in this file; this file uses 27.
+# rules in this file; this file uses 28.
 
 /*
   Strict-Transport-Security: max-age=63072000; includeSubDomains; preload
@@ -33,6 +33,8 @@
 /hierarchy.json
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
 /power-map.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=3600
+/history.json
   Cache-Control: public, max-age=300, stale-while-revalidate=3600
 /search-index.json
   Cache-Control: public, max-age=300, stale-while-revalidate=3600

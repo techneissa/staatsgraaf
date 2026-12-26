@@ -5,6 +5,7 @@ import { LanguageProvider } from "@/components/i18n/language-provider";
 import { LocaleHtml } from "@/components/i18n/locale-html";
 import { CanvasFrame } from "@/components/canvas-frame";
 import { SelectionProvider } from "@/components/selection/selection-provider";
+import { AsOfProvider } from "@/components/as-of/as-of-provider";
 import { SelectionProfileGate } from "@/components/selection/selection-profile-gate";
 import { Workspace } from "@/components/panels/workspace";
 import { PANELS_INIT_SCRIPT } from "@/components/panels/panel-prefs";
@@ -70,6 +71,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           <SkipLink />
           <NavRecovery />
           <SelectionProvider>
+          <AsOfProvider>
             {/* svh, not dvh: iOS dvh tracks the URL bar and reflows the page while you scroll. */}
             <div className="flex min-h-svh flex-col lg:h-dvh lg:min-h-0 lg:overflow-hidden">
               <WelcomeBanner />
@@ -101,6 +103,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
                 and on phones a button in reach of the thumb. */}
             <SwipeBack />
             <FloatingBack />
+          </AsOfProvider>
           </SelectionProvider>
           <PeekProvider />
           <RevealObserver />

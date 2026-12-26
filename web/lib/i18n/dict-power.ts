@@ -78,6 +78,7 @@ export const POWER_DICT = {
   hubOpen: { nl: "{name}, {count}: toon wie erbij hoort", en: "{name}, {count}: show who belongs to it" },
   hubClose: { nl: "{name} sluiten", en: "Close {name}" },
   sourceOf: { nl: "Bron: {title}, opgehaald {date}", en: "Source: {title}, retrieved {date}" },
+  kabinetNobody: { nl: "Niemand vastgelegd voor deze dag", en: "Nobody on record for this day" },
   hierarchySource: {
     nl: "Bronnen: benoemingen en Kamerlidmaatschappen uit de dataset, per persoon.",
     en: "Sources: appointments and seats from the dataset, per person.",

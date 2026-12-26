@@ -2,6 +2,7 @@
 
 import { useMemo, type ReactNode } from "react";
 import { Amount } from "@/components/budget/amount";
+import { useAsOf } from "@/components/as-of/as-of-provider";
 import { useLocale } from "@/components/i18n/language-provider";
 import { useDict } from "@/components/i18n/use-t";
 import { PartyPill } from "@/components/party-pill";
@@ -136,8 +137,10 @@ export function OrgStructure({ id, layout, variant }: { id: string; layout: Pane
       if (edge.type === "part_of" && (other === node?.parent || children.includes(other))) continue;
       if (other === overseer && edge.type === "oversees") continue;
       const verb = EDGE_TYPE_LABELS_I18N[edge.type]?.[locale] ?? edge.type;
-      const key = `${outgoing ? "out" : "in"}:${edge.type}`;
-      const label = outgoing ? verb : t("relationIncoming", { verb });
+      const key = `${outgoing ? "out" : "in"}:${edge.type}:${edge.unknown ? "undated" : ""}`;
+      const relation = outgoing ? verb : t("relationIncoming", { verb });
+      // On a past date a relation without a date is not known to have held that day.
+      const label = edge.unknown ? `${relation}, ${t("relationUndated")}` : relation;
       const group = groups.get(key) ?? { verb: label, ids: [] };
       if (!group.ids.includes(other)) group.ids.push(other);
       groups.set(key, group);
@@ -152,6 +155,8 @@ export function OrgStructure({ id, layout, variant }: { id: string; layout: Pane
   const cluster = node?.cluster ? layout.clusterById.get(node.cluster) ?? null : null;
   const sector = node ? layout.sectors.find((entry) => entry.id === node.sector) ?? null : null;
   const limit = variant === "page" ? 10 : 8;
+  // What a body is part of has no date, so on a past date the parts say so.
+  const past = useAsOf().date !== null;
 
   if (!node) return null;
   return (
@@ -209,7 +214,7 @@ export function OrgStructure({ id, layout, variant }: { id: string; layout: Pane
       ) : null}
 
       {children.length > 0 ? (
-        <Section title={t("parts")} count={children.length} size={variant === "page" ? "md" : "sm"}>
+        <Section title={past ? `${t("parts")}, ${t("relationUndated")}` : t("parts")} count={children.length} size={variant === "page" ? "md" : "sm"}>
           <LimitedList
             items={children}
             limit={limit}
@@ -407,7 +412,8 @@ export function OrgBody({
   const t = useDict("panels");
   const node = layout?.byId.get(id) ?? null;
   // One count for every place that says it: relations, the parent and the parts, a body once.
-  const ties = layout ? orgTies(layout, id) : null;
+  // A body that was not there on a past date has no place in the structure, so no ties to count.
+  const ties = layout && node ? orgTies(layout, id) : null;
   const degree = ties ? ties.connections : null;
   const childCount = ties ? ties.children.length : null;
 
@@ -496,7 +502,9 @@ export function PersonBody({
 }) {
   const t = useDict("panels");
   const size = variant === "page" ? "md" : "sm";
-  const seat = selection.seat ? fractieOf(layout, { kind: "fractie", chamberId: selection.seat.chamberId, index: selection.seat.fractieIndex, surface: "graph" }) : null;
+  // The seat that came with the pick is today's; on a past date the record of that day says where they sat.
+  const past = useAsOf().date !== null;
+  const seat = selection.seat && !past ? fractieOf(layout, { kind: "fractie", chamberId: selection.seat.chamberId, index: selection.seat.fractieIndex, surface: "graph" }) : null;
   const chamberMembership = record?.memberships.find((membership) => layout?.chambers[membership.organization.id]) ?? null;
   const party = partyForKey(record?.partyKey);
 
