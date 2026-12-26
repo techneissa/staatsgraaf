@@ -16,6 +16,11 @@ function membersOf(orgId) {
     .map((membership) => ({ person: membership.person, fractie: membership.fractie ?? "", name: people.get(membership.person)?.name ?? membership.person }));
 }
 
+/** Members that fit the plan exactly. The refresh changes the real ones, so the tests of a matching plan do not use them. */
+function membersOfPlan(plan) {
+  return plan.seats.map((seat, i) => ({ person: seat.person ?? `person:seat-${i}`, fractie: seat.fractie, name: `Lid ${String(i).padStart(3, "0")}` }));
+}
+
 const bench = Array.from({ length: 12 }, (_, i) => ({ person: `person:bench-${i}`, hub: "org:ministerie-van-financien" }));
 
 function hallFor(orgId, overrides = {}) {
@@ -34,21 +39,31 @@ function hallFor(orgId, overrides = {}) {
 
 test("the Eerste Kamer plan names every sitting member once, in their own seat", () => {
   const plan = plans.find((entry) => entry.organization === "org:eerste-kamer");
-  const hall = hallFor("org:eerste-kamer");
+  const members = membersOfPlan(plan);
+  const hall = hallFor("org:eerste-kamer", { members });
   assert.equal(hall.basis, "person");
   assert.equal(hall.seats.length, 75);
   const seated = hall.seats.map((seat) => seat.person);
   assert.equal(new Set(seated).size, 75);
-  assert.deepEqual(new Set(seated), new Set(membersOf("org:eerste-kamer").map((member) => member.person)));
+  assert.deepEqual(new Set(seated), new Set(members.map((member) => member.person)));
   plan.seats.forEach((seat, index) => assert.equal(hall.seats[index].person, seat.person));
   assert.equal(hall.seats.filter((seat) => seat.chair).length, 1);
   assert.equal(hall.majority, 38);
 });
 
+test("the sitting members of today get a seat each, whether or not the plan still matches", () => {
+  for (const organization of ["org:eerste-kamer", "org:tweede-kamer"]) {
+    const members = membersOf(organization);
+    const seated = hallFor(organization).seats.map((seat) => seat.person).filter(Boolean);
+    assert.deepEqual(new Set(seated), new Set(members.map((member) => member.person)));
+    assert.equal(seated.length, members.length);
+  }
+});
+
 test("the Tweede Kamer plan keeps every fractie in its published seats", () => {
   const plan = plans.find((entry) => entry.organization === "org:tweede-kamer");
-  const members = membersOf("org:tweede-kamer");
-  const hall = hallFor("org:tweede-kamer");
+  const members = membersOfPlan(plan);
+  const hall = hallFor("org:tweede-kamer", { members });
   assert.equal(hall.basis, "fractie");
   assert.equal(hall.seats.length, 150);
   plan.seats.forEach((seat, index) => assert.equal(hall.seats[index].hub, `fractie:test:${seat.fractie}`));
@@ -72,7 +87,8 @@ test("the chair of the Tweede Kamer sits at the desk and leaves one fractie seat
 });
 
 test("a plan that no longer matches the members is refilled by blocks, largest first", () => {
-  const members = membersOf("org:tweede-kamer");
+  const planOf = (id) => plans.find((entry) => entry.organization === id);
+  const members = membersOfPlan(planOf("org:tweede-kamer"));
   // Someone crosses the floor: the published seat counts no longer hold.
   const moved = members.map((member, index) => (index === 0 ? { ...member, fractie: "Nieuwe fractie" } : member));
   const hall = hallFor("org:tweede-kamer", { members: moved });
@@ -80,7 +96,7 @@ test("a plan that no longer matches the members is refilled by blocks, largest f
   assert.equal(new Set(hall.seats.map((seat) => seat.person)).size, 150);
   assert.ok(hall.seats.some((seat) => seat.hub === "fractie:test:Nieuwe fractie"));
 
-  const ek = membersOf("org:eerste-kamer").slice(1);
+  const ek = membersOfPlan(planOf("org:eerste-kamer")).slice(1);
   const partial = hallFor("org:eerste-kamer", { members: ek });
   assert.equal(partial.basis, "blocks");
   assert.equal(partial.seats.filter((seat) => seat.person).length, 74);

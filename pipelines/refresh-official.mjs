@@ -930,7 +930,7 @@ export async function planRefresh({
       : null,
   };
 
-  return { envelope, stats, closures, openings, gaps, review, stopped, opsDrafts, coalitionChanges, planned: [...planned], guards, personMapUpdates, tkResult, decentralState, sourceUpgrades: [...sourceUpgrades] };
+  return { envelope, stats, closures, openings, gaps, review, stopped, opsDrafts, coalitionChanges, planned: [...planned], guards, personMapUpdates, tkResult, decentralState, sourceUpgrades: [...sourceUpgrades], renamedPositions: planned.has("tweedeKamer") ? tkResult.renamedPositions : [] };
 }
 
 // ---------- reports ----------

@@ -4,6 +4,15 @@ All notable changes to Staatsgraaf are recorded here. The format follows Keep a 
 
 ## [Unreleased]
 
+### Fixed (26-12-2026, stuck refresh)
+
+- The 3-hourly refresh runs again. It had stopped on 01-12-2026, so news and office holders stayed at 30-11-2026.
+- A fractie that only gets another name ("Lid Keijzer" is now "Groep Keijzer") keeps its memberships, its chair and the chair's page. The refresh read it as a change of party and wrote a membership that ended before it began.
+- A new person without other names gets an empty alias list; the people list needs one.
+- Dates inside review queue lines are written dd-MM-YYYY, as the date check asks.
+- The seating plan tests use the published plan instead of today's members, so a member who changes fractie no longer stops the refresh.
+- When the refreshed data fails validation, the run's log names the records.
+
 ### Changed (26-12-2026, translation)
 
 - News and description translation runs on Gemini Helium at its lowest thinking level when `GEMINI_API_KEY` is set. Claude Haiku 5.5 on OpenCode is the backup: it takes the items Helium drops, and the rest of the run when a request to Google fails (key refused, credit gone, overloaded, no answer in 90 seconds). Without a Gemini key nothing changes. `TRANSLATE_PROVIDER=opencode` goes back to Haiku.
