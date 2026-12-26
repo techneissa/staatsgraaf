@@ -807,8 +807,8 @@ html[data-panels-resizing] {
 
 /*
  * A past date (components/as-of): its note and date row take room in the
- * toolbar. Below lg the canvas has a set height, so the band grows instead of
- * squeezing the drawing.
+ * toolbar. Below lg the canvas has a set height, so the band grows by that room
+ * and the drawing keeps today's height (the band less its one toolbar row).
  */
 @media (max-width: 63.999rem) {
   html[data-canvas-open] [data-canvas-frame]:not([data-expanded]):has([data-as-of]),
@@ -817,10 +817,15 @@ html[data-panels-resizing] {
   }
   [data-canvas-frame]:not([data-expanded]):has([data-as-of]) [data-canvas-body] {
     flex: none;
-    height: max(17rem, 46svh);
+    height: calc(max(19rem, 50svh) - 4.25rem);
   }
   [data-canvas-frame]:not([data-expanded]):has([data-as-of]):has([data-power-view]) [data-canvas-body] {
-    height: max(28rem, 70svh);
+    height: calc(max(30rem, 82svh) - 4.25rem);
+  }
+}
+@media (min-width: 40rem) and (max-width: 63.999rem) {
+  [data-canvas-frame]:not([data-expanded]):has([data-as-of]):not(:has([data-power-view])) [data-canvas-body] {
+    height: calc(max(24rem, 56svh) - 4.25rem);
   }
 }
 

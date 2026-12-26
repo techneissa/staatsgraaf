@@ -2,6 +2,7 @@
 
 import { useDict } from "@/components/i18n/use-t";
 import { useAsOf } from "@/components/as-of/as-of-provider";
+import { InfoTip } from "@/components/info-tip";
 import { writeDay } from "@/lib/as-of";
 import type { Selection } from "@/lib/selection";
 import { ClusterBody, FractieBody, NewsBody, OrgBody, PersonBody, SectorBody, TopicBody, type PanelVariant } from "./panel-bodies";
@@ -30,24 +31,25 @@ export function SelectionBody(props: {
   );
 }
 
-/** What a reader must know about the pick on a past date, above its details. */
+/** Above a pick on a past date: the day, and behind an (i) what that means for the names. */
 function DayNote({ date, selection }: { date: string; selection: Selection }) {
   const t = useDict("panels");
   const { state } = useAsOf();
   if (!state) return null;
   const node = selection.kind === "org" ? state.bundle.nodes.find((entry) => entry.id === selection.id) : null;
   const lines: string[] = [];
-  if (node?.absent) lines.push(t("onDateAbsent"));
-  else if (selection.kind === "org" || selection.kind === "person") {
+  if (!node?.absent && (selection.kind === "org" || selection.kind === "person" || selection.kind === "fractie")) {
     if (node?.unknown) lines.push(t("onDateUnknown"));
     lines.push(t("onDateHolders"));
-    const undated = state.undatedHolders.get(selection.id) ?? 0;
+    const undated = selection.kind === "fractie" ? 0 : (state.undatedHolders.get(selection.id) ?? 0);
     if (undated > 0) lines.push(undated === 1 ? t("onDateUndated1") : t("onDateUndated", { n: undated }));
   }
   return (
-    <p className="text-xs leading-snug text-ink-muted">
-      <span className="font-semibold text-accent-text">{t("onDate", { date: writeDay(date) })}</span> {lines.join(" ")}
-    </p>
+    <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs leading-snug text-ink-muted">
+      <span className="font-semibold text-accent-text">{t("onDate", { date: writeDay(date) })}</span>
+      {node?.absent ? <span>{t("onDateAbsent")}</span> : null}
+      {lines.length > 0 ? <InfoTip label={t("onDateTip")}>{lines.join(" ")}</InfoTip> : null}
+    </div>
   );
 }
 

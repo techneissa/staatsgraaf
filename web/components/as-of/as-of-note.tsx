@@ -1,19 +1,20 @@
 "use client";
 
 import { useT } from "@/components/i18n/use-t";
+import { InfoTip } from "@/components/info-tip";
 import { writeDay } from "@/lib/as-of";
 import { useAsOf } from "./as-of-provider";
 
 /**
- * Under the date control while a past day is shown: that it is the past, the
- * cabinet of that day, and how facts without a date look. It takes its own room
- * above the canvas, and a screen reader hears the change once.
+ * Under the date control while a past day is shown: one line with the cabinet
+ * of that day, the way back, and an (i) on how facts without a date look. It
+ * takes its own room above the canvas, and a screen reader hears the change
+ * once.
  */
 export function AsOfNote({ onToday }: { onToday: () => void }) {
   const t = useT("graph");
   const { date, state, status } = useAsOf();
   const heading = date === null ? "" : t("asOfLooking", { date: writeDay(date) });
-  const cabinet = state?.cabinet ? `${state.cabinet.name}${state.cabinet.demissionary ? `, ${t("asOfDemissionary")}` : ""}` : null;
   const nobody = state ? state.ministers === 0 && state.chambers.every((chamber) => chamber.named === 0) : false;
 
   return (
@@ -22,14 +23,33 @@ export function AsOfNote({ onToday }: { onToday: () => void }) {
         {heading}
       </span>
       {date !== null ? (
-        <div data-as-of data-canvas-tools className="order-last flex basis-full flex-wrap items-baseline gap-x-2 gap-y-0.5 text-xs leading-snug text-ink-muted">
-          <span className="font-semibold text-accent-text">{heading}</span>
-          {cabinet ? <span lang="nl">{cabinet}</span> : null}
-          <button type="button" onClick={onToday} className="rounded-sm py-0.5 font-medium text-ink underline underline-offset-2 pointer-coarse:py-2">
-            {t("asOfBack")}
-          </button>
-          <span className="basis-full">
-            {status === "error" ? t("asOfError") : nobody ? `${t("asOfNobody")} ${t("asOfKey")}` : t("asOfKey")}
+        // Running text, so the longest cabinet name still ends in two lines on a narrow phone.
+        <div data-as-of data-canvas-tools className="order-last -mb-1 -mt-1.5 basis-full text-xs leading-4 text-ink-muted">
+          {status === "error" ? <span>{t("asOfError")} </span> : null}
+          {state?.cabinet ? (
+            <span>
+              <span lang="nl">{state.cabinet.name}</span>
+              {state.cabinet.demissionary ? `, ${t("asOfDemissionary")}` : ""}{" "}
+            </span>
+          ) : null}
+          <span className="inline-flex items-center gap-1.5 whitespace-nowrap align-top">
+            <button
+              type="button"
+              onClick={onToday}
+              className="relative rounded-sm font-medium text-ink underline underline-offset-2 pointer-coarse:after:absolute pointer-coarse:after:-inset-2 pointer-coarse:after:content-['']"
+            >
+              {t("asOfBack")}
+            </button>
+            <span className="-my-0.5 inline-flex">
+              <InfoTip label={t("asOfKeyLabel")}>
+                {nobody ? <span className="mb-1.5 block">{t("asOfNobody")}</span> : null}
+                {[t("asOfKeyHollow"), t("asOfKeyFaint"), t("asOfKeySeat"), t("asOfKeyPlaces")].map((line) => (
+                  <span key={line} className="mb-1 block last:mb-0">
+                    {line}
+                  </span>
+                ))}
+              </InfoTip>
+            </span>
           </span>
         </div>
       ) : null}

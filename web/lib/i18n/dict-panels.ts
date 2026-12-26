@@ -96,7 +96,8 @@ export const PANELS_DICT = {
   changes: { nl: "Recente wijzigingen", en: "Recent Changes" },
 
   // A pick on a past date.
-  onDate: { nl: "Stand op {date}.", en: "As of {date}." },
+  onDate: { nl: "Stand op {date}", en: "As of {date}" },
+  onDateTip: { nl: "Over de namen op deze datum", en: "About the names on this date" },
   onDateAbsent: { nl: "Bestond op deze dag niet.", en: "Did not exist on this day." },
   onDateUnknown: { nl: "Oprichtingsdatum niet vastgelegd.", en: "No founding date on record." },
   onDateHolders: {

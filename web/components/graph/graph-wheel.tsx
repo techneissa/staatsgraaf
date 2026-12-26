@@ -976,6 +976,7 @@ export function GraphWheel({
                   linkedKey={linkedKeyOf(marks, linkedIds)}
                   anyLinked={linked !== null}
                   openFamily={openFamily}
+                  past={bundle.asOf !== undefined}
                   familyOf={model.familyOf}
                   markRefs={markRefs}
                   onPick={pickBody}
@@ -1123,6 +1124,7 @@ const CellMarks = memo(function CellMarks({
   linkedKey,
   anyLinked,
   openFamily,
+  past,
   familyOf,
   markRefs,
   onPick,
@@ -1136,6 +1138,7 @@ const CellMarks = memo(function CellMarks({
   linkedKey: string;
   anyLinked: boolean;
   openFamily: string | null;
+  past: boolean;
   familyOf: Readonly<Record<string, string>>;
   markRefs: { current: Map<string, SVGPathElement> };
   onPick: (id: string) => void;
@@ -1156,6 +1159,8 @@ const CellMarks = memo(function CellMarks({
         const linkedMark = linkedIds.has(entry.id);
         const inOpenFamily = openFamily !== null && familyOf[entry.id] === openFamily;
         const faded = anyLinked && !linkedMark && !isSelected && !inOpenFamily;
+        // On a past date a body on record is solid; one nothing dated speaks for is a pale open shape.
+        const open = Boolean(entry.unknown) && !isSelected;
         return (
           <path
             key={mark.id}
@@ -1167,11 +1172,10 @@ const CellMarks = memo(function CellMarks({
             transform={`translate(${mark.x.toFixed(2)} ${mark.y.toFixed(2)}) rotate(${spin.toFixed(2)})`}
             d={glyphAt(glyph, isSelected ? mark.r * 1.25 : mark.r)}
             fill={markColor}
-            // Hollow on a past date: nothing dated says the body was there.
-            fillOpacity={entry.unknown && !isSelected ? 0.04 : isSelected ? 0.95 : linkedMark ? 0.8 : faded ? 0.14 : 0.45}
+            fillOpacity={open ? 0 : isSelected ? 0.95 : linkedMark ? 0.8 : faded ? 0.14 : past ? 0.95 : 0.45}
             stroke={isSelected ? "var(--t-color-ink)" : markColor}
-            strokeOpacity={faded ? 0.35 : 1}
-            strokeWidth={isSelected ? 1.8 : Math.max(0.6, mark.r * 0.14)}
+            strokeOpacity={open ? (faded ? 0.2 : 0.45) : faded ? 0.35 : 1}
+            strokeWidth={isSelected ? 1.8 : Math.max(0.6, mark.r * (open ? 0.2 : 0.14))}
             strokeLinejoin="round"
             data-name={entry.name}
             className="cursor-pointer transition-[fill-opacity] hover:[fill-opacity:0.85]"

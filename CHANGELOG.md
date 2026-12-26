@@ -7,7 +7,9 @@ All notable changes to Staatsgraaf are recorded here. The format follows Keep a 
 ### Changed (26-12-2026, the "as of" date)
 
 - Picking a past date shows that day as the dataset knows it, in the graph, the Connections view and the details panel: the cabinet, the fracties in both Kamers, office holders and Kamer members on record, and which bodies existed. Bodies keep their place on the wheel.
-- What has no date is not presented as known. A body without a founding date and a tie without a start date are drawn hollow or faint. A seat whose member is not on record stays empty in the colour of the last election's fractie, and is not called vacant. When a fractie split and the data cannot say which seats it changed, the other empty seats are of an unknown fractie.
+- What has no date is not presented as known. On a past date a body on record is drawn solid; one without a founding date is a pale open shape, and a tie without a start date is faint. A seat whose member is not on record stays empty in the colour of the last election's fractie, and is not called vacant. When a fractie split and the data cannot say which seats it changed, the other empty seats are of an unknown fractie.
+- While a past date is shown, one short line under the date button names the cabinet of that day and goes back to today; what the shapes and empty seats mean is behind an (i), as is the same note in the details panel.
+- On a narrow phone the Graph and Connections buttons show their icons and the Legend button an icon, so the date button fits on the same row.
 - The date control offers a free date, the cabinets since 1945 and the Tweede Kamer elections, works by keyboard and on a phone, and goes back to today in one step. Today's date counts as no date, and the note in the corner of the graph is gone.
 - A shared link with a picked fractie no longer loses everything after the fractie, the date included.
 - The past-date records (`history.json`) load only when a date is picked.

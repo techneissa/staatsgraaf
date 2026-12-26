@@ -233,9 +233,7 @@ export function ConnectionsView({
 
   const map = bundle.powerMap;
   const sourceText =
-    asOf.date !== null
-      ? t("sourceOnDate", { date: formatDutchDate(asOf.date) })
-      : map.sources.length > 0 && map.since && map.asOf
+    map.sources.length > 0 && map.since && map.asOf
       ? t("sourceNote", { outlets: map.sources.length, since: formatDutchDate(map.since), until: formatDutchDate(map.asOf) })
       : t("sourceNoteNoNews");
 
@@ -415,7 +413,7 @@ export function ConnectionsView({
       </div>
     );
 
-  const sourceLine = showHierarchy && asOf.date === null ? t("hierarchySource") : sourceText;
+  const sourceLine = showHierarchy ? t("hierarchySource") : sourceText;
   const bodyKey = showHierarchy ? "hierarchy" : `${mode}:${focusId ?? newsFocus?.id ?? "overview"}`;
 
   return (
@@ -436,8 +434,9 @@ export function ConnectionsView({
         @media (prefers-reduced-motion: reduce) { .verbanden-in { animation: none; } }
       `}</style>
       {toolbar}
-      {asOf.date !== null && showHierarchy && tree === "kabinet" ? (
-        <p className="shrink-0 px-3 pt-1 text-xs text-ink-muted sm:px-4">{t(asOf.state?.ministers === 0 ? "kabinetNobody" : "kabinetOnDate")}</p>
+      {asOf.state?.ministers === 0 && showHierarchy && tree === "kabinet" ? (
+        // An empty chart says why, in a few words; the rest is behind the (i) by the date.
+        <p className="shrink-0 px-3 pt-1 text-xs text-ink-muted sm:px-4">{t("kabinetNobody")}</p>
       ) : null}
 
       <div ref={bodyRef} className="relative min-h-0 flex-1">
