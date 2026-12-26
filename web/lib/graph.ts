@@ -117,6 +117,10 @@ export type BundleNode = {
   level: OrgLevel;
   degree: number;
   parent: string | null;
+  /** On the "as of" date: on record that the body did not exist (lib/as-of-state.ts). It keeps its place but is not drawn. */
+  absent?: boolean;
+  /** On the "as of" date: nothing dated says whether the body existed. */
+  unknown?: boolean;
 };
 
 export type BundleEdge = {
@@ -126,6 +130,10 @@ export type BundleEdge = {
   /** Dates of the relation, present only when the data states them. */
   validFrom?: string | null;
   validTo?: string | null;
+  /** On the "as of" date: the relation did not hold, so it is not drawn. */
+  gone?: boolean;
+  /** On the "as of" date: the relation has no start date, so it is not known to have held. */
+  unknown?: boolean;
 };
 
 export type HubNode = {
@@ -232,6 +240,8 @@ export type GraphBundle = {
   scope: string;
   snapshot: string | null;
   layout: string;
+  /** Set on a bundle built for a past date (lib/as-of-state.ts). */
+  asOf?: string;
   hub: HubNode | null;
   nodes: WireNode[];
   edges: BundleEdge[];

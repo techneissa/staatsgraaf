@@ -78,6 +78,18 @@ export const POWER_DICT = {
   hubOpen: { nl: "{name}, {count}: toon wie erbij hoort", en: "{name}, {count}: show who belongs to it" },
   hubClose: { nl: "{name} sluiten", en: "Close {name}" },
   sourceOf: { nl: "Bron: {title}, opgehaald {date}", en: "Source: {title}, retrieved {date}" },
+  kabinetOnDate: {
+    nl: "Alleen wie voor deze dag is vastgelegd: een ontbrekende minister is geen vacature.",
+    en: "Only those on record for this day: a missing minister is not a vacancy.",
+  },
+  kabinetNobody: {
+    nl: "Van dit kabinet is voor deze dag niemand vastgelegd. Dat is geen vacature.",
+    en: "Nobody of this cabinet is on record for this day. That is not a vacancy.",
+  },
+  sourceOnDate: {
+    nl: "Stand op {date}: alleen wat met een datum is vastgelegd. De zetelplaatsen zijn schematisch.",
+    en: "As of {date}: only what is on record with a date. Seat places are schematic.",
+  },
   hierarchySource: {
     nl: "Bronnen: benoemingen en Kamerlidmaatschappen uit de dataset, per persoon.",
     en: "Sources: appointments and seats from the dataset, per person.",

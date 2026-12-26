@@ -1,6 +1,8 @@
 "use client";
 
 import { useDict } from "@/components/i18n/use-t";
+import { useAsOf } from "@/components/as-of/as-of-provider";
+import { writeDay } from "@/lib/as-of";
 import type { Selection } from "@/lib/selection";
 import { ClusterBody, FractieBody, NewsBody, OrgBody, PersonBody, SectorBody, TopicBody, type PanelVariant } from "./panel-bodies";
 import { OpenPageLink, PanelSkeleton } from "./panel-parts";
@@ -12,7 +14,44 @@ import type { SelectionView } from "./use-selection-view";
  * description, budget, people, news and changes. `withStructure` lets the
  * page column also carry the graph structure when the side panel is hidden.
  */
-export function SelectionBody({
+export function SelectionBody(props: {
+  selection: Selection;
+  view: SelectionView;
+  variant: PanelVariant;
+  withStructure?: boolean;
+}) {
+  const { date } = useAsOf();
+  if (date === null) return <PickBody {...props} />;
+  return (
+    <div className="space-y-3">
+      <DayNote date={date} selection={props.selection} />
+      <PickBody {...props} />
+    </div>
+  );
+}
+
+/** What a reader must know about the pick on a past date, above its details. */
+function DayNote({ date, selection }: { date: string; selection: Selection }) {
+  const t = useDict("panels");
+  const { state } = useAsOf();
+  if (!state) return null;
+  const node = selection.kind === "org" ? state.bundle.nodes.find((entry) => entry.id === selection.id) : null;
+  const lines: string[] = [];
+  if (node?.absent) lines.push(t("onDateAbsent"));
+  else if (selection.kind === "org" || selection.kind === "person") {
+    if (node?.unknown) lines.push(t("onDateUnknown"));
+    lines.push(t("onDateHolders"));
+    const undated = state.undatedHolders.get(selection.id) ?? 0;
+    if (undated > 0) lines.push(undated === 1 ? t("onDateUndated1") : t("onDateUndated", { n: undated }));
+  }
+  return (
+    <p className="text-xs leading-snug text-ink-muted">
+      <span className="font-semibold text-accent-text">{t("onDate", { date: writeDay(date) })}</span> {lines.join(" ")}
+    </p>
+  );
+}
+
+function PickBody({
   selection,
   view,
   variant,

@@ -806,6 +806,25 @@ html[data-panels-resizing] {
 }
 
 /*
+ * A past date (components/as-of): its note and date row take room in the
+ * toolbar. Below lg the canvas has a set height, so the band grows instead of
+ * squeezing the drawing.
+ */
+@media (max-width: 63.999rem) {
+  html[data-canvas-open] [data-canvas-frame]:not([data-expanded]):has([data-as-of]),
+  [data-canvas-frame][data-route="home"]:not([data-expanded]):has([data-as-of]) {
+    height: auto;
+  }
+  [data-canvas-frame]:not([data-expanded]):has([data-as-of]) [data-canvas-body] {
+    flex: none;
+    height: max(17rem, 46svh);
+  }
+  [data-canvas-frame]:not([data-expanded]):has([data-as-of]):has([data-power-view]) [data-canvas-body] {
+    height: max(28rem, 70svh);
+  }
+}
+
+/*
  * Welcome banner (components/welcome-banner.tsx). A slim pill in the flow
  * above the top bar, as wide as the reading column at most, so it pushes the
  * page down and covers nothing. Quiet look: the accent tint with a thin accent

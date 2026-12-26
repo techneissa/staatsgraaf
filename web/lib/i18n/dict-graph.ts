@@ -224,24 +224,28 @@ export const GRAPH_DICT = {
     en: "Swipe to scroll the page. Pinch with two fingers to zoom, or choose Explore to drag the graph with one finger.",
   },
   touchHintClose: { nl: "Begrepen", en: "Got it" },
-  asOfNoteHidden: {
-    nl: "De datum filtert alleen verbindingen: {hidden} verborgen. Organisaties en functionarissen staan zoals nu.",
-    en: "The date only filters connections: {hidden} hidden. Organizations and office holders are shown as they are now.",
-  },
-  asOfNoteNone: {
-    nl: "De datum filtert alleen verbindingen met een begin- of einddatum; op deze datum is er geen verborgen. Organisaties en functionarissen staan zoals nu.",
-    en: "The date only filters connections that have a start or end date; none is hidden on this date. Organizations and office holders are shown as they are now.",
-  },
   graphOnlyNote: { nl: "Alleen beschikbaar in de grafiek", en: "Only available in the graph" },
   layerCountNote: { nl: "Aantal organisaties per laag", en: "Organizations per layer" },
   layerCountTitle: { nl: "{n} organisaties", en: "{n} organizations" },
   layerMunicipalitiesTitle: { nl: "{n} organisaties, waarvan {m} gemeenten", en: "{n} organizations, of which {m} municipalities" },
   layerMunicipalitiesNote: { nl: "waarvan {m} gemeenten", en: "of which {m} municipalities" },
   sectorOrganisations: { nl: "{n} organisaties", en: "{n} organizations" },
-  asOfTitle: {
-    nl: "Toon de verbindingen zoals ze op deze datum waren. Alleen verbindingen met een begin- of einddatum veranderen.",
-    en: "Show the connections as they were on this date. Only connections with a start or end date change.",
+  // The "as of" date.
+  asOfToday: { nl: "Vandaag", en: "Today" },
+  asOfButton: { nl: "Datum: {date}", en: "Date: {date}" },
+  asOfHeading: { nl: "Datum", en: "Date" },
+  asOfCabinets: { nl: "Kabinetten", en: "Cabinets" },
+  asOfElections: { nl: "Verkiezingen", en: "Elections" },
+  asOfLooking: { nl: "U kijkt terug: {date}", en: "Looking back: {date}" },
+  asOfBack: { nl: "Terug naar vandaag", en: "Back to today" },
+  asOfDemissionary: { nl: "demissionair", en: "caretaker" },
+  asOfKey: {
+    nl: "Hol of vaag: geen datum bekend. Zetelkleur zonder persoon: niet bekend wie er zat, geen vacature.",
+    en: "Hollow or faint: no date on record. Seat without a person: holder not on record, not a vacancy.",
   },
+  asOfNobody: { nl: "Voor deze dag zijn geen ambtsdragers vastgelegd.", en: "No office holder is on record for this day." },
+  asOfError: { nl: "De gegevens voor deze datum konden niet worden geladen.", en: "The data for this date could not be loaded." },
+  asOfUnknownFractie: { nl: "Onbekend", en: "Unknown" },
   hallPhotosShort: { nl: "Foto's", en: "Photos" },
 } as const satisfies Record<string, LocString>;
 

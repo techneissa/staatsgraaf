@@ -39,6 +39,8 @@ async function exists(selection: Selection): Promise<boolean> {
       case "sector":
         return (await layout()).sectors.some((sector) => sector.id === selection.id);
       case "fractie":
+        // On a past date the row of fracties is that day's, which the panel reads once it is built.
+        if (new URLSearchParams(window.location.search).has(URL_PARAMS.date)) return true;
         return Boolean((await layout()).chambers[selection.chamberId]?.entries[selection.index]);
       default:
         return (await data.loadPanelRecord(selection.id)) !== null;

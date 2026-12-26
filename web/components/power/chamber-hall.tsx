@@ -220,7 +220,9 @@ export function ChamberHallView({
   const seatsOf = (hubs: HierarchyHub[]) => hubs.reduce((sum, hub) => sum + (hub.seats ?? 0), 0);
   const source = bundle.sources[hall.src] ?? null;
   const basisText =
-    hall.basis === "person"
+    hall.basis === "date"
+      ? t("sourceOnDate", { date: formatDutchDate(hall.asOf) })
+      : hall.basis === "person"
       ? t("hallBasisPerson", { date: formatDutchDate(hall.asOf) })
       : hall.basis === "fractie"
         ? t("hallBasisFractie", { date: formatDutchDate(hall.asOf) })

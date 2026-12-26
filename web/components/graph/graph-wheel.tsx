@@ -2,7 +2,8 @@
 
 import { memo, useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent, type PointerEvent as ReactPointerEvent, type WheelEvent as ReactWheelEvent } from "react";
 import { useRouter } from "next/navigation";
-import { edgeAlive, GLYPH_BY_SUBTYPE, type GlyphClass, type GraphBundle } from "@/lib/graph";
+import { GLYPH_BY_SUBTYPE, type GlyphClass, type GraphBundle } from "@/lib/graph";
+import { presentOnly } from "@/lib/as-of";
 import { branchColorVar } from "@/lib/branch-colors";
 import { bodySeatLinks, buildWheel, cellMarks, OPEN_PITCH, REST_PITCH, seatLinks, tieScale, WHEEL_GUTTER, WHEEL_RADIUS, WHEEL_RINGS, WHEEL_VOTERS, wheelLinks, type WheelCell, type WheelGroup, type WheelItem, type WheelMark } from "@/lib/wheel";
 import { seatIndex } from "@/lib/seats";
@@ -11,7 +12,6 @@ import { useT } from "@/components/i18n/use-t";
 import { useLocale } from "@/components/i18n/language-provider";
 import { localizeWheelModel } from "@/lib/wheel-labels";
 import { glyphPathAt } from "./glyph";
-import { summariseAsOf } from "@/lib/graph-asof";
 import { GraphList } from "./graph-list";
 import { SeatLoupe } from "./seat-loupe";
 import { WHEEL_LINK_STYLE } from "./wheel-styles";
@@ -200,7 +200,8 @@ function cellTitle(cell: WheelCell, turn: number) {
  * in the hall too. A mark picks its body, a cell its sector or group. Scroll
  * to zoom, drag to pan; from the keyboard the arrow keys walk the bodies and
  * a chamber's seats (see `wheelInstructions`). The legend's branch filter
- * hides a branch's bodies, and its date draws the ties as they stood then.
+ * hides a branch's bodies. For a past date the bundle flags what was not
+ * there and what is not dated (lib/as-of-state.ts).
  */
 const NO_BRANCHES: ReadonlySet<string> = new Set();
 /** How long a name stays up after a finger touches a body or seat. */
@@ -210,23 +211,16 @@ type SeatSpot = { x: number; y: number; r: number; name: string; branch: WheelCe
 
 
 export function GraphWheel({
-  bundle: fullBundle,
+  bundle,
   hiddenBranches = NO_BRANCHES,
-  asOf = null,
 }: {
   bundle: GraphBundle;
   hiddenBranches?: ReadonlySet<string>;
-  asOf?: string | null;
 }) {
   const t = useT("graph");
   const router = useRouter();
   const { current, select, clear } = useSelection();
-  // The ties as they stood on the legend's date; the bodies stay, as on the rings.
-  const bundle = useMemo(
-    () => (asOf === null ? fullBundle : { ...fullBundle, edges: fullBundle.edges.filter((edge) => edgeAlive(edge, asOf)) }),
-    [fullBundle, asOf],
-  );
-  const asOfSummary = useMemo(() => (asOf === null ? null : summariseAsOf(fullBundle.edges, asOf)), [fullBundle, asOf]);
+  const present = useMemo(() => (bundle.asOf ? presentOnly(bundle) : bundle), [bundle]);
   const selectedId = current && "id" in current ? current.id : null;
   const selectedPerson = current?.kind === "person" ? current.id : null;
   // The family on the selection's path opens; all others stay packed.
@@ -291,7 +285,7 @@ export function GraphWheel({
         const itemById = new Map(cell.items.map((entry) => [entry.id, entry]));
         if (cell.head) itemById.set(cell.head.id, cell.head);
         // A branch switched off in the legend keeps its place but not its bodies, as on the rings.
-        const shown = marks.filter((mark) => !hiddenBranches.has(itemById.get(mark.id)?.branch ?? cell.branch));
+        const shown = marks.filter((mark) => !hiddenBranches.has(itemById.get(mark.id)?.branch ?? cell.branch) && !itemById.get(mark.id)?.absent);
         // A hall is fitted once per layout: the search in hallFit is the costliest step of drawing it.
         const fit = shape ? hallFit(shape, cell, named ? TITLE_BAND : 0) : null;
         return { cell, group, named, shape, fit, marks: shown, itemById };
@@ -545,6 +539,7 @@ export function GraphWheel({
           open: style.arrow === "open",
           dash: style.dash,
           color: branchColorVar(from.branch),
+          unknown: link.unknown,
         },
       ];
     });
@@ -1004,7 +999,7 @@ export function GraphWheel({
           >
             {linkPaths.map((link) => (
               <g key={link.key} className="animate-[sg-fade-in_300ms_ease-out_450ms_both]">
-                <path d={link.d} fill="none" stroke={link.color} strokeWidth={link.width} strokeOpacity={0.85} strokeDasharray={link.dash} strokeLinecap="round" />
+                <path d={link.d} fill="none" stroke={link.color} strokeWidth={link.width} strokeOpacity={link.unknown ? 0.3 : 0.85} strokeDasharray={link.dash} strokeLinecap="round" />
                 {link.head ? (
                   <path
                     d={link.head}
@@ -1085,16 +1080,8 @@ export function GraphWheel({
           {t("wheelReset")}
         </button>
       ) : null}
-      {asOfSummary ? (
-        <p
-          role="status"
-          className="pointer-events-none absolute bottom-3 right-3 z-10 max-w-[min(20rem,calc(100%-1.5rem))] rounded-sm border border-line bg-surface/95 px-2.5 py-1.5 text-xs leading-snug text-ink-muted shadow-sm"
-        >
-          {asOfSummary.hidden > 0 ? t("asOfNoteHidden", { hidden: asOfSummary.hidden }) : t("asOfNoteNone")}
-        </p>
-      ) : null}
       <GraphList
-        bundle={bundle}
+        bundle={present}
         selectedId={selectedId}
         onSelect={(id) => (id ? select({ kind: "org", id, surface: "graph" }) : clear())}
         hiddenBranches={hiddenBranches}
@@ -1180,7 +1167,8 @@ const CellMarks = memo(function CellMarks({
             transform={`translate(${mark.x.toFixed(2)} ${mark.y.toFixed(2)}) rotate(${spin.toFixed(2)})`}
             d={glyphAt(glyph, isSelected ? mark.r * 1.25 : mark.r)}
             fill={markColor}
-            fillOpacity={isSelected ? 0.95 : linkedMark ? 0.8 : faded ? 0.14 : 0.45}
+            // Hollow on a past date: nothing dated says the body was there.
+            fillOpacity={entry.unknown && !isSelected ? 0.04 : isSelected ? 0.95 : linkedMark ? 0.8 : faded ? 0.14 : 0.45}
             stroke={isSelected ? "var(--t-color-ink)" : markColor}
             strokeOpacity={faded ? 0.35 : 1}
             strokeWidth={isSelected ? 1.8 : Math.max(0.6, mark.r * 0.14)}

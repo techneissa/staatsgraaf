@@ -29,6 +29,7 @@ import { EntityMark, NewsRows, PartyChip, ProfileLink, SourceNote } from "./part
 import { FocusDiagram } from "./focus-diagram";
 import { HierarchyView, Segmented, TREE_KEYS, TreeIcon } from "./hierarchy-view";
 import { useHierarchyBundle } from "./use-hierarchy";
+import { useAsOf } from "../as-of/as-of-provider";
 
 /** The two forms of the view: the hierarchy (default) and the network of ties. */
 export type ConnectionsMode = "hierarchy" | "network";
@@ -94,7 +95,10 @@ export function ConnectionsView({
   // The Tweede Kamer's hall opens first; the kabinet sits on its bench there.
   const [tree, setTree] = useState<HierarchyTreeId>("tweede-kamer");
   const [expanded, setExpanded] = useState<string | null>(null);
-  const hierarchy = useHierarchyBundle(mode === "hierarchy");
+  const asOf = useAsOf();
+  const today = useHierarchyBundle(mode === "hierarchy" && asOf.date === null);
+  // On a past date the hierarchy is that day's, built with the rest of its state.
+  const hierarchy = asOf.date === null ? today : { bundle: asOf.state?.hierarchy ?? null, status: asOf.status };
 
   /**
    * A person or body pick focuses the view; a news or topic pick keeps the
@@ -229,7 +233,9 @@ export function ConnectionsView({
 
   const map = bundle.powerMap;
   const sourceText =
-    map.sources.length > 0 && map.since && map.asOf
+    asOf.date !== null
+      ? t("sourceOnDate", { date: formatDutchDate(asOf.date) })
+      : map.sources.length > 0 && map.since && map.asOf
       ? t("sourceNote", { outlets: map.sources.length, since: formatDutchDate(map.since), until: formatDutchDate(map.asOf) })
       : t("sourceNoteNoNews");
 
@@ -409,7 +415,7 @@ export function ConnectionsView({
       </div>
     );
 
-  const sourceLine = showHierarchy ? t("hierarchySource") : sourceText;
+  const sourceLine = showHierarchy && asOf.date === null ? t("hierarchySource") : sourceText;
   const bodyKey = showHierarchy ? "hierarchy" : `${mode}:${focusId ?? newsFocus?.id ?? "overview"}`;
 
   return (
@@ -430,6 +436,9 @@ export function ConnectionsView({
         @media (prefers-reduced-motion: reduce) { .verbanden-in { animation: none; } }
       `}</style>
       {toolbar}
+      {asOf.date !== null && showHierarchy && tree === "kabinet" ? (
+        <p className="shrink-0 px-3 pt-1 text-xs text-ink-muted sm:px-4">{t(asOf.state?.ministers === 0 ? "kabinetNobody" : "kabinetOnDate")}</p>
+      ) : null}
 
       <div ref={bodyRef} className="relative min-h-0 flex-1">
         <div

@@ -1,5 +1,8 @@
 "use client";
 
+import { useMemo } from "react";
+import { useAsOf } from "@/components/as-of/as-of-provider";
+import { recordOnDate } from "@/components/as-of/panel-on-date";
 import { useLocale } from "@/components/i18n/language-provider";
 import { useT } from "@/components/i18n/use-t";
 import { branchColorVar } from "@/lib/branch-colors";
@@ -208,7 +211,14 @@ function useDescribe() {
 export function useSelectionView(selection: Selection | null): SelectionView {
   const graph = useGraphLayout();
   const recordId = recordIdOf(selection);
-  const record = usePanelRecord(recordId);
+  const loaded = usePanelRecord(recordId);
+  const asOf = useAsOf();
+  const record = useMemo(() => {
+    if (asOf.date === null || loaded.value === null) return loaded;
+    // Today's record never stands in for the past day.
+    const value = asOf.state && asOf.history ? recordOnDate(loaded.value, asOf.state, asOf.history) : null;
+    return { value, status: value ? loaded.status : asOf.status === "error" ? ("error" as const) : ("loading" as const) };
+  }, [loaded, asOf]);
   const describe = useDescribe();
   if (selection === null) return { layout: graph.value, record: null, status: "ready", meta: null };
   const needsGraph = selection.kind === "cluster" || selection.kind === "fractie" || selection.kind === "sector";

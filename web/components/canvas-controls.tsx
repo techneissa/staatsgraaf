@@ -7,6 +7,7 @@ import {
   Cog,
   House,
   Landmark,
+  Layers,
   Lightbulb,
   Map as MapIcon,
   MessagesSquare,
@@ -29,9 +30,8 @@ import { WHEEL_LINK_ORDER, WHEEL_LINK_STYLE } from "./graph/wheel-styles";
 import type { WheelLinkType } from "@/lib/wheel";
 import { glyphPath } from "./graph/glyph";
 import type { OrgBranch } from "@/lib/types";
-import { amsterdamDay } from "@/lib/change-clock";
-import { EARLIEST_AS_OF } from "@/lib/canvas-url";
 import { useCanvasUrlState } from "./use-canvas-url-state";
+import { AsOfControl } from "./as-of/as-of-control";
 
 const segmentClass =
   "tap-target rounded-sm px-2.5 py-1 text-xs font-medium text-ink-muted transition-fast pointer-coarse:text-sm";
@@ -66,13 +66,10 @@ type CanvasControlsProps = {
   branches: { branch: OrgBranch; count: number; municipalities?: number }[];
   hiddenBranches: ReadonlySet<string>;
   onToggleBranch: (branch: OrgBranch, visible: boolean) => void;
-  /** Shown only when the bundle carries dated relations. */
+  /** The past day shown, or null for today. */
   asOf?: string | null;
   onAsOfChange?: (date: string | null) => void;
-  datedEdges?: boolean;
   onShowAll: () => void;
-  /** Display classes for the "as of" date; the frame hides it in the compact phone band. */
-  asOfClassName?: string;
 };
 
 function branchLabel(locale: "nl" | "en", branch: string): string {
@@ -111,13 +108,10 @@ export function CanvasControls({
   onShowAll,
   asOf = null,
   onAsOfChange,
-  datedEdges = false,
-  asOfClassName = "flex",
 }: CanvasControlsProps) {
   const t = useT("common");
   const tg = useT("graph");
   const locale = useLocale();
-  const today = amsterdamDay(new Date());
   useCanvasUrlState({
     view,
     onViewChange,
@@ -162,33 +156,7 @@ export function CanvasControls({
         </button>
       </div>
 
-      {datedEdges && onAsOfChange ? (
-        <label
-          className={`${asOf !== null ? "flex" : asOfClassName} items-center gap-1.5 text-xs text-ink-muted`}
-          title={view !== "graph" ? tg("graphOnlyNote") : tg("asOfTitle")}
-        >
-          <span>{t("asOfLabel")}</span>
-          <input
-            type="date"
-            value={asOf ?? ""}
-            min={EARLIEST_AS_OF}
-            max={today}
-            onChange={(event) => onAsOfChange(event.target.value === "" ? null : event.target.value)}
-            disabled={view !== "graph"}
-            aria-label={t("asOfLabel")}
-            className="tap-row rounded-sm border border-line bg-surface px-1.5 py-0.5 text-xs text-ink disabled:opacity-60 pointer-coarse:text-base"
-          />
-          {asOf !== null ? (
-            <button
-              type="button"
-              onClick={() => onAsOfChange(null)}
-              className="tap-target rounded-sm border border-line px-1.5 py-0.5 text-[11px] text-ink-muted hover:text-ink pointer-coarse:text-sm"
-            >
-              {t("asOfClear")}
-            </button>
-          ) : null}
-        </label>
-      ) : null}
+      {onAsOfChange ? <AsOfControl onChange={onAsOfChange} /> : null}
 
       <DropdownMenu.Root>
         <DropdownMenu.Trigger
@@ -197,7 +165,9 @@ export function CanvasControls({
           title={view !== "graph" ? tg("graphOnlyNote") : t("legendAndFilters")}
           className="tap-target flex items-center justify-center gap-1 rounded-sm border border-line px-2.5 py-1 text-xs font-medium text-ink-muted disabled:cursor-not-allowed disabled:opacity-60 pointer-coarse:text-sm"
         >
-          {t("legendLabel")}
+          {/* A narrow phone has room for the date button or this word, not both. */}
+          <span className="hidden min-[440px]:inline">{t("legendLabel")}</span>
+          <LucideIcon icon={Layers} size={16} className="min-[440px]:hidden" />
           <svg aria-hidden="true" viewBox="0 0 20 20" width="10" height="10">
             <path
               d="m5.5 7.5 4.5 4.5 4.5-4.5"

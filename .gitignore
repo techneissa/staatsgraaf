@@ -51,6 +51,7 @@ research/qa/*
 pipelines/.cache/
 web/public/data/v1/
 web/public/search-index.json
+web/public/history.json
 __pycache__/
 .wrangler/
 .dev.vars
