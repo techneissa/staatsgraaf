@@ -101,6 +101,8 @@ export const PROVIDERS = Object.freeze({
     url: "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
     kind: "openai",
     effort: "minimal",
+    // An overloaded Helium leaves requests hanging instead of refusing them.
+    timeoutMs: 90_000,
     backup: "opencode",
   }),
   opencode: Object.freeze({
@@ -159,14 +161,17 @@ export function resolveBackup(provider, env = process.env) {
   return key ? { ...spec, key, model: spec.defaultModel } : null;
 }
 
-/** A backup on another key still works when the main provider is refused, out of credit or down. */
+/** A backup on another key still works when the main provider is refused, out of credit or overloaded. */
 const ownKeyBackup = (provider, backup) => Boolean(backup) && backup.key !== provider.key;
 
+/** Errors that end the main provider's run: refused credentials, or any failed request when the backup can take over. */
+const endsRun = (error, provider, backup) => error?.status === 401 || error?.status === 403 || ownKeyBackup(provider, backup);
+
 /**
- * What the backup gets after the main provider refused its credentials: every
- * task without a translation when the backup has another key, else nothing.
+ * What the backup gets after the main provider's run ended early: every task
+ * without a translation when the backup has another key, else nothing.
  */
-function refusedTasks({ provider, backup, tasks, entries, error }) {
+function unfinishedTasks({ provider, backup, tasks, entries, error }) {
   if (!ownKeyBackup(provider, backup)) return null;
   const done = new Set(entries.map((entry) => entry.id));
   return tasks.filter((task) => !done.has(task.id)).map((task) => ({ id: task.id, problems: [error.message] }));
@@ -595,6 +600,7 @@ async function requestOpenAiCompatible(fetchImpl, provider, tasks, { jsonMode = 
       method: "POST",
       headers: { Authorization: `Bearer ${provider.key}`, "Content-Type": "application/json", Accept: "application/json" },
       body: JSON.stringify(body),
+      ...(provider.timeoutMs ? { signal: AbortSignal.timeout(provider.timeoutMs) } : {}),
     });
   } catch (error) {
     throw Object.assign(new Error(`network error: ${error?.message ?? error}`), { status: null });
@@ -786,17 +792,12 @@ async function runNewsApi({
       try {
         failed = await translateChunk(chunk);
       } catch (error) {
-        if (error?.status === 401 || error?.status === 403) {
+        if (endsRun(error, provider, backup)) {
           halted = error;
           for (const task of chunk) dropped.push({ id: task.id, problems: [error?.message ?? String(error)] });
           continue;
         }
         failed = chunk.map((task) => ({ task, problems: [error?.message ?? String(error)] }));
-        // Out of credit fails every request: straight to the backup, no slow item-by-item retries.
-        if (ownKeyBackup(provider, backup)) {
-          dropped.push(...failed.map((miss) => ({ id: miss.task.id, problems: miss.problems })));
-          continue;
-        }
       }
       // A batch that broke a tag or lost an item gets one more try, item by item,
       // so one hard item never costs the rest of the batch.
@@ -807,7 +808,7 @@ async function runNewsApi({
             const again = await translateChunk([task]);
             for (const miss of again) dropped.push({ id: miss.task.id, problems: miss.problems });
           } catch (error) {
-            if (error?.status === 401 || error?.status === 403) halted = error;
+            if (endsRun(error, provider, backup)) halted = error;
             dropped.push({ id: task.id, problems: [error?.message ?? String(error)] });
           }
         }
@@ -817,10 +818,10 @@ async function runNewsApi({
     }
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, chunks.length) }, worker));
-  const refused = halted ? refusedTasks({ provider, backup, tasks, entries, error: halted }) : null;
-  if (halted) log(`Stopped early: the API refused the credentials (${halted.status}).`);
-  if (refused) dropped = refused;
-  if (!halted || refused) dropped = await retryOnBackup({ backup, dropped, tasks, size: batchSize, attempt: translateChunk, log });
+  const unfinished = halted ? unfinishedTasks({ provider, backup, tasks, entries, error: halted }) : null;
+  if (halted) log(`Stopped ${provider.name} early: ${halted.message}`);
+  if (unfinished) dropped = unfinished;
+  if (!halted || unfinished) dropped = await retryOnBackup({ backup, dropped, tasks, size: batchSize, attempt: translateChunk, log });
   let result = mergeTranslations({ news, records, entries, engine: provider.model, method: provider.method, date });
   if (backupEntries.length > 0) {
     const second = mergeTranslations({ news, records: result.records, entries: backupEntries, engine: backup.model, method: backup.method, date });
@@ -1198,9 +1199,9 @@ export async function runDescriptionApi({
       try {
         failed = await attempt(chunk);
       } catch (error) {
-        if (error?.status === 401 || error?.status === 403) halted = error;
+        if (endsRun(error, provider, backup)) halted = error;
         failed = chunk.map((task) => ({ task, problems: [error?.message ?? String(error)] }));
-        if (halted || ownKeyBackup(provider, backup)) {
+        if (halted) {
           dropped.push(...failed.map((miss) => ({ id: miss.task.id, problems: miss.problems })));
           continue;
         }
@@ -1214,16 +1215,16 @@ export async function runDescriptionApi({
           const again = await attempt([task]);
           for (const miss of again) dropped.push({ id: miss.task.id, problems: miss.problems });
         } catch (error) {
-          if (error?.status === 401 || error?.status === 403) halted = error;
+          if (endsRun(error, provider, backup)) halted = error;
           dropped.push({ id: task.id, problems: [error?.message ?? String(error)] });
         }
       }
     }
   }
   await Promise.all(Array.from({ length: Math.min(concurrency, chunks.length) }, worker));
-  const refused = halted ? refusedTasks({ provider, backup, tasks, entries, error: halted }) : null;
-  if (refused) dropped = refused;
-  if (!halted || refused) dropped = await retryOnBackup({ backup, dropped, tasks, size: descriptionBatchSize, attempt, log });
+  const unfinished = halted ? unfinishedTasks({ provider, backup, tasks, entries, error: halted }) : null;
+  if (unfinished) dropped = unfinished;
+  if (!halted || unfinished) dropped = await retryOnBackup({ backup, dropped, tasks, size: descriptionBatchSize, attempt, log });
   let result = mergeDescriptionTranslations({ entities, records, entries, engine: provider.model, method: provider.method, date });
   if (backupEntries.length > 0) {
     const second = mergeDescriptionTranslations({ entities, records: result.records, entries: backupEntries, engine: backup.model, method: backup.method, date });
