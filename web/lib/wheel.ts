@@ -26,20 +26,24 @@ export const WHEEL_RADIUS = 480;
 /**
  * The rings, with an open lane between them: a group's name sits in that
  * lane, outside its background (the national groups on their inner side,
- * the decentrale and Koninkrijk groups on their outer side, the branch
- * names between the national rings and the decentrale ring).
+ * the decentrale and Koninkrijk groups on their outer side). The branch names
+ * are the first thing to read, so the lane between the national rings and the
+ * decentrale ring is the widest.
  */
 export const WHEEL_RINGS = {
-  core: 56,
+  core: 50,
   national: [
-    [72, 142],
-    [156, 226],
-    [240, 312],
+    [64, 130],
+    [147, 218],
+    [218, 290],
   ] as const,
-  decentraal: [332, 400] as const,
-  koninkrijk: [412, 442] as const,
+  decentraal: [319, 387] as const,
+  koninkrijk: [405, 446] as const,
   frame: [456, 476] as const,
 };
+
+/** The lanes the names sit in: between the first and second national ring, outside a group, and the lane of the branch names. */
+export const WHEEL_LANES = { inner: { r: 138.5, lane: 17 }, outer: { r: 396, lane: 18 }, wedge: { r: 304.5, lane: 27 } };
 
 /** What a cell picks when it is clicked, in the selection store's own terms. */
 export type WheelPick = { kind: "org"; id: string } | { kind: "sector"; id: string } | { kind: "cluster"; id: string };
@@ -105,6 +109,8 @@ export type WheelCell = {
 /** Step between marks of a family at rest, and when it is open. */
 export const REST_PITCH = 10;
 export const OPEN_PITCH = 24;
+/** An open provincie has up to 56 gemeenten in a thin ring: a smaller step, so it never pushes half the ring aside. */
+export const OPEN_PITCH_THIN = 12.9;
 
 /**
  * Cells drawn on one shared background with one name outside it, like the
@@ -135,7 +141,7 @@ export type WheelModel = {
 /** Angles a family needs: the least (room for its head), at rest, and open. */
 type FamilyNeed = { min: number; rest: number; open: number };
 
-function familyNeed(count: number, r0: number, r1: number, headBand: number, titleBand: number, headPitch: number): FamilyNeed {
+function familyNeed(count: number, r0: number, r1: number, headBand: number, titleBand: number, headPitch: number, openPitch: number = OPEN_PITCH): FamilyNeed {
   const inner = r0 + headBand;
   const depth = r1 - titleBand - inner - 3;
   const middle = (inner + r1 - titleBand) / 2;
@@ -145,7 +151,7 @@ function familyNeed(count: number, r0: number, r1: number, headBand: number, tit
     return (Math.ceil(count / rows) * pitch + 6) / middle;
   };
   const min = headPitch > 0 ? (headPitch + 2) / (r0 + headBand / 2) : need(REST_PITCH) * 0.6;
-  return { min, rest: Math.max(min, need(REST_PITCH)), open: Math.max(min, need(OPEN_PITCH)) };
+  return { min, rest: Math.max(min, need(REST_PITCH)), open: Math.max(min, need(openPitch)) };
 }
 
 /**
@@ -451,7 +457,7 @@ export function buildWheel(
   const top = deg(-130);
   const decentraalNeeds = [
     ...gemeenteGroups.map((group) =>
-      familyNeed(group.members.length, d0, d1, group.head ? PROVINCIE_HEAD.band : 0, PART_TITLE, group.head ? PROVINCIE_HEAD.pitch : 0),
+      familyNeed(group.members.length, d0, d1, group.head ? PROVINCIE_HEAD.band : 0, PART_TITLE, group.head ? PROVINCIE_HEAD.pitch : 0, group.head ? OPEN_PITCH_THIN : OPEN_PITCH),
     ),
     familyNeed(waterschappen.length, d0, d1, 0, 3, 0),
     familyNeed(caribisch.length, d0, d1, 0, 3, 0),
@@ -787,7 +793,7 @@ export type WheelLink = { other: string; type: WheelLinkType; outgoing: boolean;
 export const WHEEL_VOTERS = "voters";
 
 /** The drawn body that stands for `id`: itself, or the nearest drawn body it belongs to; the voters stand for the electorate. */
-function wheelResolver(byId: ReadonlyMap<string, { parent: string | null; subtype: string }>, drawn: ReadonlySet<string>) {
+export function wheelResolver(byId: ReadonlyMap<string, { parent: string | null; subtype: string }>, drawn: ReadonlySet<string>) {
   return (id: string): string | null => {
     let at: string | null | undefined = id;
     for (let step = 0; at && step < 4; step += 1) {
