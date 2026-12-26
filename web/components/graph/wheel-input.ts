@@ -62,7 +62,7 @@ export function attachInput(host: HTMLElement, stage: WheelStage, on: { tap: (ta
     moved = false;
     if (camera.zoomed || event.pointerType !== "touch") startGrip(at);
     // A finger shows at once what it is on, before it is known to be a tap.
-    if (start.touch) stage.point(at.x, at.y, REACH.touch);
+    if (start.touch) stage.point(at.x, at.y, REACH.touch, true);
   };
 
   const move = (event: PointerEvent) => {

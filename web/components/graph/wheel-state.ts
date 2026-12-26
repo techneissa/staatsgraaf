@@ -23,6 +23,9 @@ type Placed = {
   px: number;
   py: number;
   ps: number;
+  /** The same place without the magnifier. */
+  bx: number;
+  by: number;
 };
 export type Body = Placed & { kind: "body"; id: string; scene: SceneBody };
 export type Seat = Placed & { kind: "seat"; id: string; scene: SceneSeat; /** The colour it had, fading into the present one. */ was: string | null; tint: Track };
@@ -39,6 +42,8 @@ export type Cell = {
   hover: Track;
   pick: Track;
   light: Track;
+  /** How far the magnifier is open in this cell. */
+  lens: Track;
   wake: number;
   gone: boolean;
 };
@@ -83,6 +88,8 @@ export class WheelState {
   readonly dim = track(0);
   hovered: string | null = null;
   hoveredCell: string | null = null;
+  /** The mouse, in CSS pixels, as the middle of the magnifier; null for a finger, which would cover it. */
+  lens: Point | null = null;
   /** Titles and cells whose name can be read in the last frame. */
   readonly readable = new Set<string>();
   /** The tie the pointer or the keyboard is on. */
@@ -112,6 +119,7 @@ export class WheelState {
         hover: track(0),
         pick: track(0),
         light: track(LIGHT.rest),
+        lens: track(0),
         wake: wake(entry.r0),
         gone: false,
       };
@@ -157,6 +165,8 @@ export class WheelState {
         px: 0,
         py: 0,
         ps: 0,
+        bx: 0,
+        by: 0,
       });
       fresh.a.target = fresh.a.value + turnTo(fresh.a.value, entry.a);
       fresh.r.target = entry.r;
@@ -256,11 +266,14 @@ export class WheelState {
       seat.hover.target = this.hovered === seat.id ? 1 : 0;
     }
     this.dim.target = focus.dim ? 1 : 0;
+    // A cell that ties run to stays as it is: its bodies are where the ties end.
+    const tied = new Set(focus.ties.map((tie) => this.scene?.body.get(tie.far)?.cell ?? tie.far));
     const group = this.scene?.cell.get(this.hoveredCell ?? "")?.group ?? null;
     for (const cell of this.cells.values()) {
       cell.pick.target = focus.cells.has(cell.id) || focus.self === cell.id || focus.goal === cell.id ? 1 : 0;
       // Hovering a part lights its whole group a little, so it reads as one body with its parts.
       cell.hover.target = this.hoveredCell === cell.id ? 1 : group !== null && cell.scene.group === group ? 0.35 : 0;
+      cell.lens.target = this.lens !== null && this.hoveredCell === cell.id && !tied.has(cell.id) && cell.pick.target === 0 ? 1 : 0;
       cell.light.target = focus.dim ? LIGHT.back : LIGHT.rest;
     }
     for (const tie of this.ties.values()) tie.light.target = this.only !== null && !this.only.has(tie.key) ? 0 : this.followed === null ? 1 : this.followed === tie.key ? 2 : 0.35;
@@ -305,6 +318,7 @@ export class WheelState {
       go(cell.hover, OMEGA.hover);
       go(cell.pick, OMEGA.light);
       go(cell.light, OMEGA.light);
+      go(cell.lens, OMEGA.light);
       if (now < cell.wake) moving = true;
       else go(cell.show, OMEGA.layout);
       if (cell.gone && cell.show.value < 0.004) this.cells.delete(cell.id);
@@ -370,6 +384,7 @@ export class WheelState {
     for (const cell of [...this.cells.values()]) {
       if (cell.gone) this.cells.delete(cell.id);
       end(cell.a0, cell.a1, cell.r0, cell.r1, cell.show, cell.hover, cell.pick, cell.light);
+      place(cell.lens, 0);
       cell.wake = 0;
     }
     for (const [id, title] of [...this.titles]) {

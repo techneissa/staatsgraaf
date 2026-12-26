@@ -210,7 +210,7 @@ export class WheelStage {
     let least = Infinity;
     const consider = (mark: Body | Seat) => {
       if (mark.gone) return;
-      const distance = Math.hypot(mark.px - x, mark.py - y);
+      const distance = Math.hypot(mark.bx - x, mark.by - y);
       if (distance > mark.ps + reach) return;
       // Between two bodies the nearest one wins; the one already held keeps a small lead, so nothing flickers.
       const score = distance - (mark.id === this.state.hovered ? 1.2 : 0);
@@ -258,8 +258,9 @@ export class WheelStage {
     return best;
   }
 
-  point(x: number, y: number, reach: number): void {
+  point(x: number, y: number, reach: number, touch = false): void {
     this.pointer = { x, y, reach };
+    this.state.lens = touch || this.still ? null : { x, y };
     this.look();
     this.wake();
   }

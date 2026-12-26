@@ -2,6 +2,9 @@
 
 import { useImperativeHandle, useRef, type Ref } from "react";
 
+/** Clear of the handles that open the side panels. */
+const EDGE = 24;
+
 export type WheelTipHandle = {
   show: (title: string, detail: string | null) => void;
   /** Over the point (x, y), clear of a shape of radius `clear`. */
@@ -33,7 +36,7 @@ export function WheelTip({ ref }: { ref: Ref<WheelTipHandle> }) {
         if (!element || !parent) return;
         const width = element.offsetWidth;
         const height = element.offsetHeight;
-        const left = Math.max(4, Math.min(parent.clientWidth - width - 4, x - width / 2));
+        const left = Math.max(EDGE, Math.min(parent.clientWidth - width - EDGE, x - width / 2));
         // Above the body; below it where there is no room above.
         const above = y - clear - height - 9;
         const top = above < 4 ? y + clear + 9 : above;

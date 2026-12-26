@@ -1,7 +1,7 @@
 import type { GlyphClass } from "@/lib/graph";
 import { WHEEL_GUTTER, WHEEL_RINGS, type WheelCell } from "@/lib/wheel";
 import { firstPart, pointOn, tieCurve, trimmed, type Curve } from "@/lib/wheel-curve";
-import { TITLE_BAND } from "@/lib/wheel-scene";
+import { TITLE_BAND, turnTo } from "@/lib/wheel-scene";
 import { glyphPath } from "./glyph";
 import { mixed, parseColor, rgb, rgba, type Rgb, type WheelPalette } from "./wheel-palette";
 import { RIM, type Body, type Mark, type Seat, type Tie, type WheelState } from "./wheel-state";
@@ -445,6 +445,42 @@ function paintCore({ ctx, x, y, s, ratio, palette }: Frame, text: CoreText, show
   ctx.globalAlpha = 1;
 }
 
+/** The magnifier: how far it reaches, and how much it opens the smallest shapes, in CSS pixels. */
+const LENS = 52;
+const LENS_POWER = 1.25;
+
+/**
+ * Small shapes near the mouse make room and grow. The mouse is the one point
+ * that does not move, and nothing passes anything else, so what is aimed at
+ * stays under the pointer. Larger shapes need no help and stay put.
+ */
+function magnify(mark: Mark, state: WheelState, frame: Frame): void {
+  const cell = state.cells.get(mark.kind === "body" ? mark.scene.cell : mark.scene.hall);
+  if (!cell || !state.lens || cell.lens.value < 0.01) return;
+  const dx = mark.bx - state.lens.x;
+  const dy = mark.by - state.lens.y;
+  const distance = Math.hypot(dx, dy);
+  const power = LENS_POWER * cell.lens.value * smooth(9, 4, mark.ps);
+  if (distance >= LENS || distance < 0.01 || power < 0.01) {
+    if (distance < 0.01) mark.ps *= 1 + power * 0.7;
+    return;
+  }
+  const near = distance / LENS;
+  const spread = (power + 1) / (power * near + 1);
+  mark.ps *= Math.min(1.9, 1 + (((power + 1) / (power * near + 1) ** 2 - 1) * (1 - near)) * 0.75);
+  // No shape leaves its own cell or covers its name.
+  const rim = cell.r1.value - (cell.scene.named ? TITLE_BAND - 1 : 0);
+  const x = state.lens.x + dx * spread - frame.x;
+  const y = state.lens.y + dy * spread - frame.y;
+  const edge = mark.ps + 1.5;
+  const r = Math.min(rim * frame.s - edge, Math.max(cell.r0.value * frame.s + edge, Math.hypot(x, y)));
+  const mid = (cell.a0.value + cell.a1.value) / 2;
+  const half = Math.max(0, (cell.a1.value - cell.a0.value) / 2 - (edge + 1.5) / r);
+  const a = mid + Math.min(half, Math.max(-half, turnTo(mid, Math.atan2(y, x))));
+  mark.px = frame.x + Math.cos(a) * r;
+  mark.py = frame.y + Math.sin(a) * r;
+}
+
 /** One frame. `show` is the first appearance of what has no place in the scene: the rim and the core. */
 export function paintWheel(frame: Frame, state: WheelState, text: CoreText, show: number): void {
   const { ctx, x, y, s, ratio, width, height } = frame;
@@ -462,11 +498,12 @@ export function paintWheel(frame: Frame, state: WheelState, text: CoreText, show
   for (const map of [state.bodies, state.seats] as const) {
     for (const mark of map.values()) {
       const r = mark.r.value * s;
-      mark.px = x + Math.cos(mark.a.value) * r;
-      mark.py = y + Math.sin(mark.a.value) * r;
+      mark.px = mark.bx = x + Math.cos(mark.a.value) * r;
+      mark.py = mark.by = y + Math.sin(mark.a.value) * r;
       const chair = mark.kind === "seat" && mark.scene.chair ? 1.12 : 1;
       mark.ps = mark.size.value * s * chair * clamp01(mark.show.value) * (1 + 0.22 * mark.hover.value + 0.25 * mark.pick.value);
       if (!visible(mark)) continue;
+      magnify(mark, state, frame);
       if (mark.light.value > 1.02 || mark.pick.value > 0.02 || mark.hover.value > 0.02) front.push(mark);
       else if (mark.kind === "body") paintBody(frame, mark);
       else paintSeat(frame, mark);
