@@ -368,7 +368,7 @@ export function GraphWheel({
             goal={goal}
             steps={focus.ties.map((tie) => {
               const { from, verb, to } = stated(tie);
-              return { id: tie.other, leaves: tie.outgoing ? from : to, verb: tie.outgoing ? verb : null, kind: kindOf(tie), arrives: tie.outgoing ? to : from };
+              return { id: tie.other, leaves: tie.outgoing ? from : to, verb: tie.outgoing ? verb : null, kind: kindOf(tie), arrives: tie.outgoing ? to : from, undated: tie.unknown };
             })}
             nameOf={(id) => (id === WHEEL_VOTERS ? t("wheelVoters") : (byId.get(id)?.name ?? nameOf(id)))}
             onPick={(id) => {

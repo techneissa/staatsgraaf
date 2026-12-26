@@ -4,6 +4,19 @@ All notable changes to Staatsgraaf are recorded here. The format follows Keep a 
 
 ## [Unreleased]
 
+### Changed (26-12-2026, the graph moves)
+
+- The wheel is drawn on a canvas by a stage of its own (`web/components/graph/wheel-stage.ts`) and every change is one continuous move that can be interrupted: hover, pick, change of pick, clear, zoom, pan, a column that changes width, a layer switched off, another date. Bodies stay in their cell on the way, ties grow from the picked body and draw back into it, and at rest nothing is drawn.
+- Names on the wheel keep one readable size and show where there is room; the rings leave them more. Parts of a group are plates with a gap instead of dashed lines, the heads of families stand out from their bodies, and shapes stand upright as in the legend. Zoomed in, bodies carry their own names.
+- The wheel holds still on a pick. The caption on top of the drawing is gone.
+- Pinch to zoom, a glide after a drag, zoom buttons, double-click (or Z) to go closer, and shapes that answer a little beyond their edge. A dense group opens up around the mouse.
+
+### Added (26-12-2026, the graph moves)
+
+- Ties speak: pointing at one says it in a sentence with the names in the source and its start date, and a click follows it to the other end (T and Enter on the keyboard).
+- A row under the wheel counts the ties of a pick by kind and shows one kind at a time.
+- Route shows how two bodies are connected: the shortest chain of ties in the data, at most four steps, or that there is none.
+
 ### Changed (26-12-2026, the "as of" date)
 
 - Picking a past date shows that day as the dataset knows it, in the graph, the Connections view and the details panel: the cabinet, the fracties in both Kamers, office holders and Kamer members on record, and which bodies existed. Bodies keep their place on the wheel.

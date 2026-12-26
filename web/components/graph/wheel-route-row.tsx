@@ -22,7 +22,7 @@ export function RouteButton({ onOpen }: { onOpen: () => void }) {
  * One tie of the route: the body it goes to, the names its two ends have in
  * the source, and its verb, or null when it is read from its far end.
  */
-export type RouteTie = { id: string; leaves: string; verb: string | null; kind: string; arrives: string };
+export type RouteTie = { id: string; leaves: string; verb: string | null; kind: string; arrives: string; undated?: boolean };
 
 /** The answer, read from left to right: every body on the way and the tie to the next. */
 export function RouteRow({ start, goal, steps, nameOf, onPick, onClose }: { start: string; goal: string | null; steps: readonly RouteTie[]; nameOf: (id: string) => string; onPick: (id: string) => void; onClose: () => void }) {
@@ -42,7 +42,7 @@ export function RouteRow({ start, goal, steps, nameOf, onPick, onClose }: { star
       {goal !== null && steps.length === 0 ? <span className={words}>{t("wheelRouteNone", { name: nameOf(goal) })}</span> : null}
       {steps.map((step, index) => (
         <span key={step.id} className="contents">
-          <span className={words}>{step.verb ?? WHEEL_KIND_LABELS_I18N[step.kind]?.[locale].toLowerCase()}</span>
+          <span className={words}>{step.verb ?? WHEEL_KIND_LABELS_I18N[step.kind]?.[locale].toLowerCase()}{step.undated ? ` (${t("wheelUndated")})` : ""}</span>
           <RowButton onClick={() => onPick(step.id)}>{label(step.id, step.arrives, steps[index + 1]?.leaves)}</RowButton>
         </span>
       ))}

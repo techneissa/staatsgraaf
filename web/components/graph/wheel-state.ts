@@ -16,6 +16,8 @@ type Placed = {
   light: Track;
   hover: Track;
   pick: Track;
+  /** 0 a filled shape, 1 an open one: a seat without a known person, a body nothing dated speaks for on a past date. */
+  hollow: Track;
   /** Not before this time (ms): the first appearance runs outward from the core. */
   wake: number;
   gone: boolean;
@@ -27,7 +29,7 @@ type Placed = {
   bx: number;
   by: number;
 };
-export type Body = Placed & { kind: "body"; id: string; scene: SceneBody; /** 0 a filled shape, 1 an open one: on a past date, nothing dated speaks for it. */ hollow: Track };
+export type Body = Placed & { kind: "body"; id: string; scene: SceneBody };
 export type Seat = Placed & { kind: "seat"; id: string; scene: SceneSeat; /** The colour it had, fading into the present one. */ was: string | null; tint: Track };
 export type Mark = Body | Seat;
 
@@ -62,6 +64,8 @@ export type Tie = {
   /** The drawn line in CSS pixels, for the pointer. */
   line: Point[];
 };
+
+const isOpen = (entry: SceneBody | SceneSeat) => ("person" in entry ? entry.person === null : entry.unknown);
 
 const [FRAME_IN, FRAME_OUT] = WHEEL_RINGS.frame;
 export const RIM = (FRAME_IN + FRAME_OUT) / 2;
@@ -150,6 +154,7 @@ export class WheelState {
         known.r.target = entry.r;
         known.size.target = entry.size;
         known.show.target = 1;
+        known.hollow.target = isOpen(entry) ? 1 : 0;
         known.gone = false;
         return known;
       }
@@ -164,6 +169,7 @@ export class WheelState {
         light: track(LIGHT.rest),
         hover: track(0),
         pick: track(0),
+        hollow: track(isOpen(entry) ? 1 : 0),
         wake: wake(entry.r),
         gone: false,
         px: 0,
@@ -178,8 +184,7 @@ export class WheelState {
       map.set(entry.id, fresh);
       return fresh;
     };
-    for (const entry of scene.bodies) put(this.bodies, entry, (placed) => ({ ...placed, kind: "body", id: entry.id, scene: entry, hollow: track(entry.unknown ? 1 : 0) })).scene = entry;
-    for (const body of this.bodies.values()) body.hollow.target = body.scene.unknown ? 1 : 0;
+    for (const entry of scene.bodies) put(this.bodies, entry, (placed) => ({ ...placed, kind: "body", id: entry.id, scene: entry })).scene = entry;
     this.past.target = scene.past ? 1 : 0;
     if (first) place(this.past, this.past.target);
     const seats = new Set<string>();
@@ -377,7 +382,7 @@ export class WheelState {
         go(mark.light, OMEGA.light);
         mark.light.target = held;
         if (mark.kind === "seat") go(mark.tint, OMEGA.light);
-        else go(mark.hollow, OMEGA.layout);
+        go(mark.hollow, OMEGA.layout);
         if (now < mark.wake) moving = true;
         else go(mark.show, OMEGA.layout);
         if (mark.gone && mark.show.value < 0.004) map.delete(mark.id);
@@ -413,7 +418,7 @@ export class WheelState {
       end(mark.a, mark.r, mark.size, mark.show, mark.hover, mark.pick, mark.light);
       if (reached.has(mark.id)) place(mark.light, LIGHT.lit);
       if (mark.kind === "seat") end(mark.tint);
-      else end(mark.hollow);
+      end(mark.hollow);
       mark.wake = 0;
     }
     place(this.dim, this.dim.target);

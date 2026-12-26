@@ -229,14 +229,15 @@ function paintSeat({ ctx, ratio, palette }: Frame, seat: Seat): void {
   ctx.globalAlpha = alpha;
   ctx.beginPath();
   ctx.arc(seat.px, seat.py, size, 0, Math.PI * 2);
-  if (seat.scene.person === null) {
+  const hollow = seat.hollow.value;
+  if (hollow > 0.01) {
     // Nobody to pick here, so it must not look like a seat that can be picked.
-    ctx.strokeStyle = rgba(color, 0.7);
+    ctx.strokeStyle = rgba(color, 0.7 * hollow);
     ctx.lineWidth = Math.max(0.6, size * 0.24);
     ctx.stroke();
-    return;
   }
-  ctx.fillStyle = rgb(color);
+  if (hollow > 0.99) return;
+  ctx.fillStyle = rgba(color, 1 - hollow);
   ctx.fill();
   if (seat.scene.chair && size > 1.5) {
     ctx.strokeStyle = rgb(palette.ink);
