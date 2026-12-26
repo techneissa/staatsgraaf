@@ -8,6 +8,7 @@ import { ORG_SUBTYPE_LABELS_I18N, WHEEL_TIE_VERBS_I18N, WHEEL_TIE_VERBS_MANY_I18
 import { seatIndex } from "@/lib/seats";
 import { buildWheel, WHEEL_LANES, WHEEL_VOTERS } from "@/lib/wheel";
 import { tieFact } from "@/lib/wheel-fact";
+import { routeBetween, routeFocus } from "@/lib/wheel-route";
 import { buildFocus, type FocusTie } from "@/lib/wheel-focus";
 import { localizeWheelModel } from "@/lib/wheel-labels";
 import { buildScene } from "@/lib/wheel-scene";
@@ -21,6 +22,7 @@ import { attachInput, type Tap } from "./wheel-input";
 import { WheelStage, type Hit } from "./wheel-stage";
 import { kindOf, WheelKinds } from "./wheel-kinds";
 import { WheelRow } from "./wheel-row";
+import { RouteButton, RouteRow } from "./wheel-route-row";
 import { WheelTip, type WheelTipHandle } from "./wheel-tip";
 import { WheelZoom } from "./wheel-zoom";
 
@@ -83,10 +85,18 @@ export function GraphWheel({
   const seats = useMemo(() => seatIndex(bundle.chambers ?? {}), [bundle.chambers]);
   /** The hall a seat was picked in, so a bewindspersoon picked on one bench is not drawn from the other. */
   const [pickedHall, setPickedHall] = useState<string | null>(null);
-  const focus = useMemo(
+  const picked = useMemo(
     () => buildFocus({ scene, model, bundle, current, hall: pickedHall, family, seats }),
     [scene, model, bundle, current, pickedHall, family, seats],
   );
+
+  /** The question how the pick is connected to another body: null when it is not asked, `goal` null until the other is chosen. */
+  const [route, setRoute] = useState<{ goal: string | null } | null>(null);
+  useEffect(() => setRoute(null), [picked.self]);
+  const goal = route?.goal && scene.drawn.has(route.goal) ? route.goal : null;
+  const steps = useMemo(() => (picked.self && goal ? routeBetween(bundle, picked.self, goal, scene.drawn) : []), [bundle, picked.self, goal, scene]);
+  const focus = useMemo(() => (goal ? routeFocus(picked, steps, goal) : picked), [picked, steps, goal]);
+  const canRoute = picked.self !== null && scene.drawn.has(picked.self);
 
   const nameOf = useCallback(
     (id: string) => bundle.seatPeople?.[id]?.name ?? bundle.hallPeople?.[id]?.name ?? scene.body.get(id)?.name ?? scene.cell.get(id)?.title ?? id,
@@ -103,6 +113,8 @@ export function GraphWheel({
   const [zoomed, setZoomed] = useState(false);
 
   const pickBody = useCallback((id: string) => select({ kind: "org", id, surface: "graph" }), [select]);
+  /** While a route is asked for, choosing a body chooses its other end. */
+  const choose = (id: string) => (route && scene.drawn.has(id) ? setRoute({ goal: id === picked.self ? null : id }) : pickBody(id));
   /** A seat is its member: the pick is the person, with the fractie block they sit in. */
   const pickSeat = useCallback(
     (person: string, hall: string | null = null) => {
@@ -114,15 +126,19 @@ export function GraphWheel({
   );
 
   const byId = useMemo(() => new Map(bundle.nodes.map((node) => [node.id, node])), [bundle]);
-  /** A tie as the source states it, in one sentence. */
-  const sentence = (tie: FocusTie): string => {
+  /** A tie as the source states it: the names of its two ends, and the verb between them. */
+  const stated = (tie: FocusTie) => {
     // A member's election is the chamber's.
     const near = tie.type === "elects" && tie.own === selectedPerson ? (scene.seats.find((seat) => seat.id === tie.near)?.hall ?? tie.own) : tie.own;
     const fact = tieFact(bundle, { near, other: tie.other, type: tie.type, outgoing: tie.outgoing }, scene.drawn);
     const name = (id: string) => byId.get(id)?.name ?? nameOf(id);
     const voters = (tie.outgoing ? tie.own : tie.other) === WHEEL_VOTERS;
     const many = voters || PLURAL_BODIES.has(byId.get(fact.from)?.subtype ?? "");
-    const words = `${voters ? t("wheelVoters") : name(fact.from)} ${(many ? WHEEL_TIE_VERBS_MANY_I18N : WHEEL_TIE_VERBS_I18N)[tie.type][locale]} ${name(fact.to)}`;
+    return { from: voters ? t("wheelVoters") : name(fact.from), verb: (many ? WHEEL_TIE_VERBS_MANY_I18N : WHEEL_TIE_VERBS_I18N)[tie.type][locale], to: name(fact.to), since: fact.since };
+  };
+  const sentence = (tie: FocusTie): string => {
+    const fact = stated(tie);
+    const words = `${fact.from} ${fact.verb} ${fact.to}`;
     return fact.since ? `${words}, ${t("wheelSince", { date: formatDateIn(fact.since, locale, "short") })}` : words;
   };
 
@@ -170,7 +186,7 @@ export function GraphWheel({
   const [only, setOnly] = useState<string | null>(null);
   useEffect(() => setOnly(null), [focus]);
   const showKind = (kind: string | null) => stageRef.current?.setOnly(kind === null ? null : new Set(focus.ties.filter((tie) => kindOf(tie) === kind).map((tie) => tie.key)));
-  const rowOpen = focus.ties.length > 0;
+  const rowOpen = focus.ties.length > 0 || route !== null;
   const [rowHeight, setRowHeight] = useState(0);
   useLayoutEffect(() => stageRef.current?.setRow(rowOpen ? rowHeight : 0), [rowOpen, rowHeight]);
 
@@ -181,7 +197,11 @@ export function GraphWheel({
     hold(list[at === -1 ? (delta > 0 ? 0 : list.length - 1) : (at + delta + list.length) % list.length]);
   };
 
-  const onTap = ({ hit, touch }: Tap) => {
+  const onTap = ({ hit, touch, shift }: Tap) => {
+    // Shift+click asks for the route to what is clicked, without the button.
+    const body = hit?.kind === "body" ? hit.mark.id : hit?.kind === "cell" && hit.cell.pick?.kind === "org" ? hit.cell.pick.id : hit?.kind === "seat" ? hit.mark.scene.hall : null;
+    if (body && (route || (shift && canRoute))) return setRoute({ goal: body === picked.self ? null : body });
+    if (!hit && route) return setRoute(null);
     if (hit?.kind === "tie") {
       // A finger has no hover: the first tap says what the tie is, the second follows it.
       const { tie } = hit.tie;
@@ -252,12 +272,14 @@ export function GraphWheel({
   const stepBody = (delta: number, jump?: "first" | "last") => {
     const list = walk.bodies;
     if (list.length === 0) return;
-    const at = list.indexOf(hallInFocus ?? focus.id ?? "");
+    const at = list.indexOf(goal ?? hallInFocus ?? focus.id ?? "");
     const next = jump === "first" ? 0 : jump === "last" ? list.length - 1 : at === -1 ? (delta > 0 ? 0 : list.length - 1) : (at + delta + list.length) % list.length;
+    if (route) return setRoute({ goal: list[next] });
     setPickedHall(null);
     pickBody(list[next]);
   };
   const stepSeat = (delta: number) => {
+    if (route) return stepBody(delta);
     const list = hallInFocus ? walk.seats.get(hallInFocus) : undefined;
     if (!hallInFocus || !list || list.length === 0) return stepBody(delta);
     const at = selectedPerson ? list.indexOf(selectedPerson) : -1;
@@ -287,8 +309,9 @@ export function GraphWheel({
       "0": () => stageRef.current?.fit(),
       t: () => stepTie(1),
       T: () => stepTie(-1),
+      r: () => canRoute && setRoute({ goal: null }),
       z: () => focus.self && stageRef.current?.visit(focus.self),
-      Escape: () => (held ? hold(null) : clear()),
+      Escape: () => (held ? hold(null) : route ? setRoute(null) : clear()),
       Enter: () => (held && held.other !== WHEEL_VOTERS ? goAlong(held) : openPage()),
     };
     const run = keys[event.key];
@@ -315,7 +338,7 @@ export function GraphWheel({
         {t("wheelInstructions")}
       </p>
       <p className="sr-only" aria-live="polite">
-        {held ? sentence(held) : selfName ? (focus.ties.length > 0 ? `${selfName}, ${t("wheelLinks", { n: focus.ties.length })}` : selfName) : ""}
+        {held ? sentence(held) : route ? (goal === null ? t("wheelRoutePick") : steps.length > 0 ? focus.ties.map(sentence).join(". ") : t("wheelRouteNone", { name: nameOf(goal) })) : selfName ? (focus.ties.length > 0 ? `${selfName}, ${t("wheelLinks", { n: focus.ties.length })}` : selfName) : ""}
       </p>
       <div
         ref={hostRef}
@@ -342,18 +365,39 @@ export function GraphWheel({
         />
       ) : null}
       <WheelRow open={rowOpen} label={t("wheelRow")} onHeight={setRowHeight}>
-        <WheelKinds
-          ties={focus.ties}
-          only={only}
-          onPeek={(kind) => showKind(kind ?? only)}
-          onOnly={(kind) => {
-            setOnly(kind);
-            showKind(kind);
-          }}
-        />
+        {route && picked.self ? (
+          <RouteRow
+            start={picked.self}
+            goal={goal}
+            steps={focus.ties.map((tie) => {
+              const { from, verb, to } = stated(tie);
+              return { id: tie.other, leaves: tie.outgoing ? from : to, verb: tie.outgoing ? verb : null, kind: kindOf(tie), arrives: tie.outgoing ? to : from };
+            })}
+            nameOf={(id) => (id === WHEEL_VOTERS ? t("wheelVoters") : (byId.get(id)?.name ?? nameOf(id)))}
+            onPick={(id) => {
+              if (id === WHEEL_VOTERS) return;
+              setRoute(null);
+              pickBody(id);
+            }}
+            onClose={() => setRoute(null)}
+          />
+        ) : (
+          <>
+            {canRoute ? <RouteButton onOpen={() => setRoute({ goal: null })} /> : null}
+            <WheelKinds
+              ties={focus.ties}
+              only={only}
+              onPeek={(kind) => showKind(kind ?? only)}
+              onOnly={(kind) => {
+                setOnly(kind);
+                showKind(kind);
+              }}
+            />
+          </>
+        )}
       </WheelRow>
       <WheelZoom zoomed={zoomed} above={rowOpen ? rowHeight : 0} onZoom={(factor) => stageRef.current?.zoomBy(factor)} onFit={() => stageRef.current?.fit()} />
-      <GraphList bundle={bundle} selectedId={selectedId} onSelect={(id) => (id ? pickBody(id) : clear())} hiddenBranches={hiddenBranches} />
+      <GraphList bundle={bundle} selectedId={selectedId} onSelect={(id) => (id ? choose(id) : clear())} hiddenBranches={hiddenBranches} />
     </div>
   );
 }
