@@ -41,9 +41,20 @@ export function reviewKey(entry) {
   return String(entry.key ?? `${entry.kind}|${entry.text}`).replace(/-->/g, "--&gt;");
 }
 
+// ISO dates in prose become dd-MM-YYYY, by the rule scripts/format-dates.py checks: not in code spans, URLs and paths.
+const UNTOUCHED = /(`[^`\n]*`|https?:\/\/\S+|\S*\/\S*)/;
+const ISO_IN_PROSE = /(?<![\w/.:-])(20\d{2}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\d|3[01]))(?![\w-]|T\d)/g;
+
+function proseDates(text) {
+  return text
+    .split(UNTOUCHED)
+    .map((part, i) => (i % 2 === 1 ? part : part.replace(ISO_IN_PROSE, (iso) => formatDateNL(iso))))
+    .join("");
+}
+
 function renderLine(entry, today) {
   const label = KIND_LABEL[entry.kind] ?? entry.kind;
-  return `- [ ] ${formatDateNL(today)} ${label}: ${entry.text.replace(/\s+/g, " ").trim()} <!-- key: ${reviewKey(entry)} -->`;
+  return `- [ ] ${formatDateNL(today)} ${label}: ${proseDates(entry.text.replace(/\s+/g, " ").trim())} <!-- key: ${reviewKey(entry)} -->`;
 }
 
 /** Entries not yet in the queue (by key), appended below the existing lines. Returns the entries that were added. */

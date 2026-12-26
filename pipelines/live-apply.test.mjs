@@ -56,6 +56,18 @@ test("new records are inserted, closed records replace open ones, unchanged reco
   assert.equal(meta.snapshotId, "2026-10-05");
 });
 
+test("a new person gets an aliases list, and only a renamed position changes its title", async () => {
+  const position = (id, title) => ({ id, slug: id.slice(4), title, aliases: [title], seatsCount: 1, sources: [REF] });
+  const dir = await makeData({ people: [], tenures: [], memberships: [], relations: [], sources: [], positions: [position("pos:a", "Oud A"), position("pos:b", "Oud B")] });
+  const envelope = {
+    people: [{ id: "person:n", slug: "n", name: "N", sources: [REF] }],
+    positions: [{ ...position("pos:a", "Nieuw A"), aliases: ["Oud A", "Nieuw A"] }, position("pos:b", "Nieuw B")],
+  };
+  await applyEnvelopeToData({ dataDir: dir, envelope, now: new Date("2026-10-05T12:00:00Z"), renamedPositions: new Set(["pos:a"]) });
+  assert.deepEqual((await read(dir, "people"))[0].aliases, []);
+  assert.deepEqual((await read(dir, "positions")).map((entry) => entry.title), ["Nieuw A", "Oud B"]);
+});
+
 test("a person with no changed tenure or membership keeps their source references as they are", async () => {
   const dir = await makeData({
     people: [{ id: "person:z", slug: "z", name: "Z", sources: [REF] }],

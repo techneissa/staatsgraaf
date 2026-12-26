@@ -375,7 +375,7 @@ export const PARTIES: PartyRecord[] = [
 
 /**
  * Dataset spellings that differ from the canonical key, including the
- * one-member splinter factions that have no sourced colour of their own.
+ * splinter factions that have no sourced colour of their own.
  */
 const SPLINTER_GROUPS: Record<string, string> = {
   "Fractie-Beukering": "Fractie-Beukering",
@@ -383,7 +383,7 @@ const SPLINTER_GROUPS: Record<string, string> = {
   "Fractie-Van de Sanden": "Fractie-Van de Sanden",
   "Fractie-Van Gasteren": "Fractie-Van Gasteren",
   "Fractie-Visseren-Hamakers": "Fractie-Visseren-Hamakers",
-  "Lid Keijzer": "Lid Keijzer",
+  "Groep Keijzer": "Groep Keijzer",
 };
 
 const ALIAS_KEYS: Record<string, string> = {

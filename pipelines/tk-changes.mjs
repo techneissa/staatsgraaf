@@ -471,8 +471,23 @@ export async function planTweedeKamer({
       .map((membership) => membership.fractie),
   );
   const activeLabels = new Set(activeRows.map((row) => row.fractie));
-  const newFracties = [...activeLabels].filter((label) => !datasetFractieLabels.has(label)).sort();
-  const goneFracties = [...datasetFractieLabels].filter((label) => !activeLabels.has(label)).sort();
+  // A fractie that only got another name ("Lid Keijzer" to "Groep Keijzer") keeps its rows: a member's current row
+  // under the new name began no later than the membership under the old one, and the source no longer knows the old
+  // name. A merger or a split starts new rows and leaves the old fractie as ended.
+  const activeRowByPerson = new Map(activeRows.map((row) => [memberIds.get(row.persoonId), row]));
+  const renamedFrom = new Map(); // new label -> old label
+  for (const membership of dataset.memberships ?? []) {
+    if (membership.organization !== TK_ORG || membership.end || !membership.start) continue;
+    if (!membership.fractie || activeLabels.has(membership.fractie)) continue;
+    const row = activeRowByPerson.get(membership.person);
+    if (!row?.van || !row.fractie || datasetFractieLabels.has(row.fractie) || row.van > membership.start) continue;
+    if (fracties.some((fractie) => fractie.afkorting === membership.fractie)) continue;
+    if ((closedByPersoon.get(row.persoonId) ?? []).some((closed) => closed.fractie === membership.fractie)) continue;
+    renamedFrom.set(row.fractie, membership.fractie);
+  }
+  const renamedLabels = new Set(renamedFrom.values());
+  const newFracties = [...activeLabels].filter((label) => !datasetFractieLabels.has(label) && !renamedFrom.has(label)).sort();
+  const goneFracties = [...datasetFractieLabels].filter((label) => !activeLabels.has(label) && !renamedLabels.has(label)).sort();
   // A Fractie row that became active or inactive inside the event window is a change as well (a new party after an
   // election, a split or a merger), even when the labels in the dataset happen to be the same.
   const recentFractieRows = fracties.filter(
@@ -483,6 +498,13 @@ export async function planTweedeKamer({
   );
   const fractieChanged = newFracties.length > 0 || goneFracties.length > 0 || recentFractieRows.length > 0;
   const fractieByLabel = new Map(activeFracties.map((fractie) => [fractie.afkorting, fractie]));
+  for (const [label, old] of renamedFrom) {
+    review.push({
+      kind: "name-change",
+      key: `fractie-renamed|${old}|${label}`,
+      text: `Fractie ${old} heet in de Tweede Kamer-bron nu ${label}; de lidmaatschappen en de fractievoorzitter lopen door. Controleer web/lib/parties.ts.`,
+    });
+  }
   for (const label of newFracties) {
     const fractie = fractieByLabel.get(label);
     const registered = registeredFractieKeys ? registeredFractieKeys.has(label) : null;
@@ -540,6 +562,11 @@ export async function planTweedeKamer({
     const existing = openByPerson.get(personId);
     if (existing && existing.fractie === row.fractie) {
       memberships.push({ ...existing, source: refOpen });
+      membershipsCarried += 1;
+      continue;
+    }
+    if (existing && renamedFrom.get(row.fractie) === existing.fractie) {
+      memberships.push({ ...existing, fractie: row.fractie, source: refOpen });
       membershipsCarried += 1;
       continue;
     }
@@ -675,10 +702,30 @@ export async function planTweedeKamer({
     rowsByFractie.get(row.fractie).push(row);
   }
   const seenChairPositions = new Set();
+  const renamedPositions = [];
+
+  /**
+   * The chair position of a fractie. A renamed fractie keeps its position id, so its page keeps its address; the old
+   * title stays as an alias, and later runs find the position by its title.
+   */
+  function chairPositionId(label, title) {
+    const plain = `pos:fractievoorzitter-${slugify(label)}`;
+    if (positionsById.has(plain)) return plain;
+    const byTitle = [...positionsById.values()].find((position) => position.organization === TK_ORG && position.id.startsWith("pos:fractievoorzitter-") && position.title === title);
+    if (byTitle) return byTitle.id;
+    const old = renamedFrom.has(label) ? positionsById.get(`pos:fractievoorzitter-${slugify(renamedFrom.get(label))}`) : null;
+    if (!old) return plain;
+    const renamed = { ...old, title, aliases: [...new Set([...(old.aliases ?? []), old.title, title])] };
+    positionsById.set(old.id, renamed);
+    renamedPositions.push(renamed);
+    return old.id;
+  }
+
   for (const [label, rows] of [...rowsByFractie].sort((a, b) => a[0].localeCompare(b[0]))) {
     const chairs = rows.filter((row) => row.functie === "Fractievoorzitter");
     const fractie = fractieByLabel.get(label);
-    const positionId = `pos:fractievoorzitter-${slugify(label)}`;
+    const title = `Fractievoorzitter ${fractie?.naamNL ?? label}`;
+    const positionId = chairPositionId(label, title);
     seenChairPositions.add(positionId);
     if (chairs.length !== 1) {
       gaps.push(
@@ -693,7 +740,7 @@ export async function planTweedeKamer({
     }
     ensurePosition({
       id: positionId,
-      title: `Fractievoorzitter ${fractie?.naamNL ?? label}`,
+      title,
       sourceRefForPosition: refOpen,
     });
     await reconcileSeat({
@@ -794,7 +841,8 @@ export async function planTweedeKamer({
     memberships: byIdSort(memberships),
     tenures: byIdSort(tenures),
     people: byIdSort(people),
-    positions: byIdSort(newPositions),
+    positions: byIdSort([...newPositions, ...renamedPositions]),
+    renamedPositions: renamedPositions.map((position) => position.id),
     relations: byIdSort(newRelations),
     sources: byIdSort(usedSources),
     closures,

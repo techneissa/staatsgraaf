@@ -11,7 +11,7 @@
 //  - organisations (ADR 0027): inserted when new; an existing one changes only in the fields the live sources own
 //    (name, aliases, seats, established, dissolved, website) and gains missing source references;
 //  - positions and relations: inserted when new; an existing one changes only its seats (`seatsCount`,
-//    `seatsAppointed`) and the end of a relation (`validTo`);
+//    `seatsAppointed`) and the end of a relation (`validTo`), and the title and aliases of a renamed fractie's chair;
 //  - coalitions (cabinet-state.mjs): inserted when new; an existing one changes only `end` and `demissionairSince`;
 //  - sources: inserted when new (license and credit note resolved as merge does),
 //    otherwise the retrieval date moves forward.
@@ -65,8 +65,9 @@ function sortById(records) {
 /**
  * `sourceUpgrades`: ids of tenures whose only change is the source (a secondary source replaced by the official one);
  * they are rewritten once, so the dataset cites the source that now confirms them.
+ * `renamedPositions`: ids of positions whose title changed because their fractie was renamed.
  */
-export async function applyEnvelopeToData({ dataDir, envelope, now = new Date(), attributionPath = null, sourceUpgrades = new Set() }) {
+export async function applyEnvelopeToData({ dataDir, envelope, now = new Date(), attributionPath = null, sourceUpgrades = new Set(), renamedPositions = new Set() }) {
   const counts = {};
   const next = {};
   const changedFiles = new Set();
@@ -83,6 +84,8 @@ export async function applyEnvelopeToData({ dataDir, envelope, now = new Date(),
       if (!existing) {
         const record = structuredClone(incoming);
         if (entity === "sources") applyLicenses([record]);
+        // The site reads every person's aliases as a list.
+        if (entity === "people") record.aliases ??= [];
         byId.set(record.id, record);
         tally.added += 1;
         if (entity === "tenures" || entity === "memberships") touchedPeople.add(record.person);
@@ -119,7 +122,8 @@ export async function applyEnvelopeToData({ dataDir, envelope, now = new Date(),
       }
       if (PATCH_FIELDS[entity]) {
         let changed = false;
-        for (const field of PATCH_FIELDS[entity]) {
+        const fields = entity === "positions" && renamedPositions.has(incoming.id) ? [...PATCH_FIELDS.positions, "title", "aliases"] : PATCH_FIELDS[entity];
+        for (const field of fields) {
           if (incoming[field] === undefined) continue;
           if (JSON.stringify(existing[field] ?? null) !== JSON.stringify(incoming[field] ?? null)) {
             existing[field] = structuredClone(incoming[field]);

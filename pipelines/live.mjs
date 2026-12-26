@@ -357,6 +357,7 @@ export async function runLive(options = {}) {
         now,
         attributionPath: join(root, "ATTRIBUTION.md"),
         sourceUpgrades: new Set(plan.sourceUpgrades ?? []),
+        renamedPositions: new Set(plan.renamedPositions ?? []),
       });
       const changes = await writeChanges({ dataDir: join(root, "data") });
       summary.merge = { mode: "apply-envelope", changedFiles: applied.changedFiles, counts: applied.counts, changes: changes.changes.length };
@@ -364,6 +365,7 @@ export async function runLive(options = {}) {
         const checked = runValidate(root);
         summary.validate = { ok: checked.ok, skipped: checked.skipped, tail: checked.output };
         if (!checked.ok) {
+          log(`live: de validatie faalde, data/ is hersteld:\n${checked.output}`);
           await restore(root, envelopeBackup);
           summary.outcome = "error";
           summary.gaps.push({ what: "bun run validate na de live-run", why: "de validatie faalde; data/ en de envelope zijn hersteld", endpoint: "scripts/validate.mjs", resume: "Lees het staartstuk in summary.validate en herstel de bron of het schema." });

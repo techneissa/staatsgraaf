@@ -271,6 +271,27 @@ test("the GroenLinks-PvdA to PRO merger of 09-06-2026 passes with at least 20 cl
   assert.ok(result.review.some((entry) => entry.kind === "new-fractie" && entry.text.includes("PRO")));
 });
 
+test("a renamed fractie keeps its memberships, its chair and the chair's page, also on the next run", async () => {
+  const snapshot = snapshotFromFixtures();
+  const chair = snapshot.rows.find((row) => row.functie === "Fractievoorzitter");
+  const old = "Lid Voorbeeld";
+  const dataset = datasetFor(snapshot, { relabel: (label) => (label === chair.fractie ? old : label) });
+  const result = await plan(snapshot, dataset);
+  assert.equal(result.closures.length, 0);
+  assert.deepEqual([result.newFracties, result.goneFracties], [[], []]);
+  const before = dataset.memberships.filter((membership) => membership.fractie === old).map((membership) => membership.id).sort();
+  const after = result.memberships.filter((membership) => membership.fractie === chair.fractie).map((membership) => membership.id).sort();
+  assert.deepEqual(after, before);
+  assert.deepEqual(result.renamedPositions, ["pos:fractievoorzitter-lid-voorbeeld"]);
+  const position = result.positions.find((entry) => entry.id === "pos:fractievoorzitter-lid-voorbeeld");
+  assert.ok(position.aliases.includes(`Fractievoorzitter ${old}`));
+
+  const next = { ...dataset, memberships: result.memberships, positions: dataset.positions.map((entry) => (entry.id === position.id ? position : entry)) };
+  const again = await plan(snapshot, next);
+  assert.equal(again.closures.length, 0);
+  assert.equal(again.positions.some((entry) => entry.id.startsWith("pos:fractievoorzitter-")), false);
+});
+
 test("the same bulk closures are refused when no fractie changed and no election or cabinet event is recent", async () => {
   const snapshot = snapshotFromFixtures();
   const dataset = datasetFor(snapshot);
