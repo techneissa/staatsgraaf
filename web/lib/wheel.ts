@@ -771,7 +771,7 @@ export type WheelLink = { other: string; type: WheelLinkType; outgoing: boolean 
 export const WHEEL_VOTERS = "voters";
 
 /** The drawn body that stands for `id`: itself, or the nearest drawn body it belongs to; the voters stand for the electorate. */
-function wheelResolver(byId: ReadonlyMap<string, { parent: string | null; subtype: string }>, drawn: ReadonlySet<string>) {
+export function wheelResolver(byId: ReadonlyMap<string, { parent: string | null; subtype: string }>, drawn: ReadonlySet<string>) {
   return (id: string): string | null => {
     let at: string | null | undefined = id;
     for (let step = 0; at && step < 4; step += 1) {

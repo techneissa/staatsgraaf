@@ -19,8 +19,10 @@ export type FocusTie = {
   /** The end it grows from, and the other. */
   near: string;
   far: string;
-  /** What the far end picks: a body or person id, or the voters. */
+  /** What the two ends pick: a body or person id, or the voters. */
   other: string;
+  own: string;
+  outgoing: boolean;
   /** Many ties of this kind run to the same cell: they go there as one stream. */
   gathered: boolean;
 };
@@ -115,6 +117,8 @@ export function buildFocus({
     near: self!,
     far,
     other: link.other,
+    own: id!,
+    outgoing: link.outgoing,
     gathered: perCell.get(group)! >= GATHER,
   }));
 

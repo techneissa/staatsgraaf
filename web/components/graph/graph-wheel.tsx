@@ -3,10 +3,12 @@
 import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent as ReactKeyboardEvent } from "react";
 import { useRouter } from "next/navigation";
 import { edgeAlive, type GraphBundle } from "@/lib/graph";
-import { ORG_SUBTYPE_LABELS_I18N } from "@/lib/i18n/dict-graph";
+import { formatDateIn } from "@/lib/format";
+import { ORG_SUBTYPE_LABELS_I18N, WHEEL_TIE_VERBS_I18N } from "@/lib/i18n/dict-graph";
 import { seatIndex } from "@/lib/seats";
-import { buildWheel, WHEEL_LANES } from "@/lib/wheel";
-import { buildFocus } from "@/lib/wheel-focus";
+import { buildWheel, WHEEL_LANES, WHEEL_VOTERS } from "@/lib/wheel";
+import { tieFact } from "@/lib/wheel-fact";
+import { buildFocus, type FocusTie } from "@/lib/wheel-focus";
 import { localizeWheelModel } from "@/lib/wheel-labels";
 import { buildScene } from "@/lib/wheel-scene";
 import { buildWalk } from "@/lib/wheel-walk";
@@ -107,19 +109,36 @@ export function GraphWheel({
     [seats, select],
   );
 
+  const byId = useMemo(() => new Map(bundle.nodes.map((node) => [node.id, node])), [bundle]);
+  /** A tie as the source states it, in one sentence. */
+  const sentence = (tie: FocusTie): string => {
+    // A member's election is the chamber's.
+    const near = tie.type === "elects" && tie.own === selectedPerson ? (scene.seats.find((seat) => seat.id === tie.near)?.hall ?? tie.own) : tie.own;
+    const fact = tieFact(bundle, { near, other: tie.other, type: tie.type, outgoing: tie.outgoing }, scene.drawn);
+    const name = (id: string) => byId.get(id)?.name ?? nameOf(id);
+    const voters = tie.outgoing ? false : tie.other === WHEEL_VOTERS;
+    const words = `${voters ? t("wheelVoters") : name(fact.from)} ${WHEEL_TIE_VERBS_I18N[voters ? "voters_elect" : tie.type][locale]} ${name(fact.to)}`;
+    return fact.since ? `${words}, ${t("wheelSince", { date: formatDateIn(fact.since, locale, "short") })}` : words;
+  };
+
   const describe = (hit: Hit): [string, string | null] | null => {
     if (!hit) return null;
     if (hit.kind === "body") {
+      const tie = focus.ties.find((entry) => entry.far === hit.mark.id);
+      if (tie) return [hit.mark.scene.name, sentence(tie)];
       const kind = ORG_SUBTYPE_LABELS_I18N[hit.mark.scene.subtype];
       return [hit.mark.scene.name, kind ? kind[locale] : null];
     }
     if (hit.kind === "seat") {
       const { person, hall, where, chair } = hit.mark.scene;
       if (!person) return null;
+      const tie = focus.ties.find((entry) => entry.far === hit.mark.id);
+      if (tie) return [nameOf(person), sentence(tie)];
       const block = seats.get(person);
       const label = where === "bench" ? t("wheelBench") : [chair ? t("wheelChair") : null, block ? bundle.chambers[hall]?.entries[block.fractieIndex]?.label : null].filter(Boolean).join(", ");
       return [nameOf(person), label || null];
     }
+    if (hit.kind === "tie") return [sentence(hit.tie.tie), null];
     if (hit.kind === "cell") {
       // A name that can be read on the wheel needs no second one.
       const readable = stageRef.current?.state.readable;
@@ -128,7 +147,35 @@ export function GraphWheel({
     }
     return null;
   };
-  const onTap = ({ hit }: Tap) => {
+  /** Along a tie to its other end, which becomes the pick. */
+  const goAlong = (tie: FocusTie) => {
+    if (tie.other === WHEEL_VOTERS) return;
+    const spot = scene.seats.find((seat) => seat.id === tie.far);
+    if (spot?.person) pickSeat(spot.person, spot.hall);
+    else pickBody(tie.other);
+  };
+  /** The tie held with the keyboard or a finger, for the live region and for Enter. */
+  const [held, setHeld] = useState<FocusTie | null>(null);
+  const hold = (tie: FocusTie | null) => {
+    setHeld(tie);
+    stageRef.current?.hold(tie?.key ?? null);
+  };
+  useEffect(() => setHeld(null), [focus]);
+  const stepTie = (delta: number) => {
+    const list = focus.ties;
+    if (list.length === 0) return;
+    const at = held ? list.findIndex((tie) => tie.key === held.key) : -1;
+    hold(list[at === -1 ? (delta > 0 ? 0 : list.length - 1) : (at + delta + list.length) % list.length]);
+  };
+
+  const onTap = ({ hit, touch }: Tap) => {
+    if (hit?.kind === "tie") {
+      // A finger has no hover: the first tap says what the tie is, the second follows it.
+      const { tie } = hit.tie;
+      if (touch && held?.key !== tie.key) return hold(tie);
+      return goAlong(tie);
+    }
+    if (held) hold(null);
     // A tap on nothing (a gutter, a lane, the core, the space around the wheel) lets go of the pick.
     if (!hit) return clear();
     if (hit.kind === "body") return pickBody(hit.mark.id);
@@ -225,9 +272,11 @@ export function GraphWheel({
       "=": () => stageRef.current?.zoomBy(1.4),
       "-": () => stageRef.current?.zoomBy(1 / 1.4),
       "0": () => stageRef.current?.fit(),
+      t: () => stepTie(1),
+      T: () => stepTie(-1),
       z: () => focus.self && stageRef.current?.visit(focus.self),
-      Escape: () => clear(),
-      Enter: openPage,
+      Escape: () => (held ? hold(null) : clear()),
+      Enter: () => (held && held.other !== WHEEL_VOTERS ? goAlong(held) : openPage()),
     };
     const run = keys[event.key];
     if (!run || (event.key === "Escape" && !current)) return;
@@ -253,7 +302,7 @@ export function GraphWheel({
         {t("wheelInstructions")}
       </p>
       <p className="sr-only" aria-live="polite">
-        {selfName ? (focus.ties.length > 0 ? `${selfName}, ${t("wheelLinks", { n: focus.ties.length })}` : selfName) : ""}
+        {held ? sentence(held) : selfName ? (focus.ties.length > 0 ? `${selfName}, ${t("wheelLinks", { n: focus.ties.length })}` : selfName) : ""}
       </p>
       <div
         ref={hostRef}

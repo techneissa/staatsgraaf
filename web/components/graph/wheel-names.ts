@@ -52,8 +52,8 @@ export class WheelNames {
     // The head of a family is already named along its cell, which lights up with it.
     if (self && !(self.kind === "body" && self.scene.rank === 2)) wanted.push({ mark: self, role: "self" });
     const far = focus.ties
-      .filter((tie) => state.followed === null || state.followed === tie.key || !tie.gathered)
-      .sort((a, b) => Number(a.gathered) - Number(b.gathered) || Number(b.key === state.followed) - Number(a.key === state.followed));
+      .filter((tie) => state.followed === null || state.followed === tie.key)
+      .sort((a, b) => Number(a.gathered) - Number(b.gathered));
     let room = width < 480 ? 7 : 16;
     for (const tie of far) {
       const mark = state.mark(tie.far);

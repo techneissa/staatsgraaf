@@ -50,6 +50,8 @@ export class WheelStage {
   private zoomed = false;
   private pointer: { x: number; y: number; reach: number } | null = null;
   private hover: Hit = null;
+  /** A tie held by the keyboard or a tap; the pointer on something else goes first. */
+  private held: string | null = null;
   private arranged = 0;
 
   constructor(
@@ -98,9 +100,18 @@ export class WheelStage {
   }
 
   setFocus(focus: WheelFocus): void {
+    this.held = null;
     this.state.followed = null;
     this.state.setFocus(focus, performance.now());
     this.names.dirty = true;
+    this.look();
+    this.wake();
+  }
+
+  /** Hold on to one tie of the pick, or let it go. */
+  hold(key: string | null): void {
+    this.held = key;
+    this.look();
     this.wake();
   }
 
@@ -184,6 +195,8 @@ export class WheelStage {
     for (const seat of this.state.seats.values()) if (seat.scene.person !== null) consider(seat);
     const mark = best as Body | Seat | null;
     if (mark) return mark.kind === "body" ? { kind: "body", mark } : { kind: "seat", mark };
+    const tie = this.tieAt(x, y, Math.min(12, reach * 0.8));
+    if (tie) return { kind: "tie", tie };
 
     const { left, top, scale } = this.camera;
     const r = Math.hypot(x - left, y - top) / scale;
@@ -195,6 +208,27 @@ export class WheelStage {
       if (Math.abs(turnTo(mid, a)) <= (cell.a1.value - cell.a0.value) / 2) return { kind: "cell", cell: cell.scene };
     }
     return null;
+  }
+
+  private tieAt(x: number, y: number, reach: number): Tie | null {
+    let best: Tie | null = null;
+    let least = reach;
+    for (const tie of this.state.ties.values()) {
+      if (tie.gone || tie.grow.value < 0.9) continue;
+      const lead = tie.key === this.state.followed ? 1.5 : 0;
+      for (let index = 1; index < tie.line.length; index += 1) {
+        const a = tie.line[index - 1];
+        const b = tie.line[index];
+        const dx = b.x - a.x;
+        const dy = b.y - a.y;
+        const along = Math.min(1, Math.max(0, ((x - a.x) * dx + (y - a.y) * dy) / (dx * dx + dy * dy || 1)));
+        const distance = Math.hypot(a.x + dx * along - x, a.y + dy * along - y) - lead;
+        if (distance >= least) continue;
+        least = distance;
+        best = tie;
+      }
+    }
+    return best;
   }
 
   point(x: number, y: number, reach: number): void {
@@ -211,11 +245,19 @@ export class WheelStage {
 
   /** What the pointer is on, also when the wheel moves under a still pointer. */
   private look(): void {
-    const hit = this.pointer ? this.hit(this.pointer.x, this.pointer.y, this.pointer.reach) : null;
+    const pointed = this.pointer ? this.hit(this.pointer.x, this.pointer.y, this.pointer.reach) : null;
+    const held = this.held === null ? undefined : this.state.ties.get(this.held);
+    const hit: Hit = pointed && (pointed.kind !== "cell" || !held) ? pointed : held && !held.gone ? { kind: "tie", tie: held } : pointed;
     const id = hit && "mark" in hit ? hit.mark.id : null;
     const cell = !hit ? null : hit.kind === "cell" ? hit.cell.id : hit.kind === "body" ? hit.mark.scene.cell : hit.kind === "seat" ? hit.mark.scene.hall : null;
-    if (id === this.state.hovered && cell === this.state.hoveredCell && hit?.kind === this.hover?.kind) return;
+    // On a tie, or on a body the pick is tied to: that one tie comes forward and the others make way.
+    const followed = hit?.kind === "tie" ? hit.tie.key : id !== null ? ([...this.state.ties.values()].find((tie) => !tie.gone && tie.tie.far === id)?.key ?? null) : null;
+    if (id === this.state.hovered && cell === this.state.hoveredCell && hit?.kind === this.hover?.kind && followed === this.state.followed) return;
     this.hover = hit;
+    if (followed !== this.state.followed) {
+      this.state.followed = followed;
+      this.names.dirty = true;
+    }
     this.state.hovered = id;
     this.state.hoveredCell = cell;
     this.state.aim();
@@ -265,6 +307,9 @@ export class WheelStage {
     paintWheel({ ctx, ratio, width, height, x: camera.left, y: camera.top, s: camera.scale, palette }, this.state, this.text, this.show.value);
     this.names.paint(ctx, ratio, palette);
     if (this.hover && "mark" in this.hover) this.events.onAnchor(this.hover.mark.px, this.hover.mark.py, this.hover.mark.ps);
-    else if (this.hover && this.pointer) this.events.onAnchor(this.pointer.x, this.pointer.y, 6);
+    else if (this.hover?.kind === "tie" && !this.pointer) {
+      const middle = this.hover.tie.line[Math.round(this.hover.tie.line.length / 2)];
+      if (middle) this.events.onAnchor(middle.x, middle.y, 6);
+    } else if (this.hover && this.pointer) this.events.onAnchor(this.pointer.x, this.pointer.y, 6);
   }
 }

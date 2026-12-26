@@ -1,3 +1,4 @@
+import type { WheelLinkType } from "../wheel";
 import type { LocString } from "./locales";
 
 /**
@@ -195,6 +196,7 @@ export const GRAPH_DICT = {
   wheelReset: { nl: "Passend maken", en: "Fit" },
   wheelZoomIn: { nl: "Inzoomen", en: "Zoom in" },
   wheelZoomOut: { nl: "Uitzoomen", en: "Zoom out" },
+  wheelSince: { nl: "sinds {date}", en: "since {date}" },
   wheelBodies: { nl: "{n} organen", en: "{n} bodies" },
   wheelSeats: { nl: "{n} zetels", en: "{n} seats" },
   wheelLinks: { nl: "{n} verbindingen", en: "{n} connections" },
@@ -203,8 +205,8 @@ export const GRAPH_DICT = {
     en: "The state as a wheel. Use the arrow keys to browse, Enter to open and Escape to clear.",
   },
   wheelInstructions: {
-    nl: "Het wiel toont de Grondwet in het midden, de landelijke organen in vier machten eromheen, daarbuiten de decentrale overheden en het Koninkrijk, en de kiesgerechtigden als rand. De Tweede en Eerste Kamer staan er als hun zaal: elke stoel is een Kamerlid, met de voorzitter en de regeringsbank erbij. Klik een orgaan of een stoel om die te selecteren: zijn verbindingen worden getekend. Dubbelklik om dichterbij te komen. Pijl rechts en links bladeren door de organen, pijl omlaag en omhoog door de stoelen van de Kamer die geselecteerd is, Home en End springen naar het eerste en laatste. Enter opent de pagina, Escape wist de selectie, plus en min zoomen, Z gaat dichter naar de selectie, nul maakt het wiel weer passend.",
-    en: "The wheel shows the constitution in the centre, the national bodies in four branches around it, decentral government and the Kingdom beyond them, and the voters as the rim. The Tweede and Eerste Kamer are drawn as their halls: every seat is a member, with the chair and the government bench. Click a body or a seat to select it: its connections are drawn. Double-click to go closer. Arrow right and left browse the bodies, arrow down and up the seats of the selected chamber, Home and End jump to the first and last. Enter opens the page, Escape clears the selection, plus and minus zoom, Z goes closer to the selection, zero fits the wheel again.",
+    nl: "Het wiel toont de Grondwet in het midden, de landelijke organen in vier machten eromheen, daarbuiten de decentrale overheden en het Koninkrijk, en de kiesgerechtigden als rand. De Tweede en Eerste Kamer staan er als hun zaal: elke stoel is een Kamerlid, met de voorzitter en de regeringsbank erbij. Klik een orgaan of een stoel om die te selecteren: zijn verbindingen worden getekend. Dubbelklik om dichterbij te komen. Pijl rechts en links bladeren door de organen, pijl omlaag en omhoog door de stoelen van de Kamer die geselecteerd is, Home en End springen naar het eerste en laatste. T en Shift+T lopen langs de verbindingen van de selectie en Enter volgt er een; anders opent Enter de pagina, Escape wist de selectie, plus en min zoomen, Z gaat dichter naar de selectie, nul maakt het wiel weer passend.",
+    en: "The wheel shows the constitution in the centre, the national bodies in four branches around it, decentral government and the Kingdom beyond them, and the voters as the rim. The Tweede and Eerste Kamer are drawn as their halls: every seat is a member, with the chair and the government bench. Click a body or a seat to select it: its connections are drawn. Double-click to go closer. Arrow right and left browse the bodies, arrow down and up the seats of the selected chamber, Home and End jump to the first and last. T and Shift+T step through the connections of the selection and Enter follows one; otherwise Enter opens the page, Escape clears the selection, plus and minus zoom, Z goes closer to the selection, zero fits the wheel again.",
   },
   wheelBench: { nl: "Regeringsbank", en: "Government bench" },
   wheelChair: { nl: "Voorzitter", en: "Chair" },
@@ -359,6 +361,21 @@ export const EDGE_TYPE_LABELS_I18N: Record<string, LocString> = {
   accountable_to: { nl: "is verantwoording verschuldigd aan", en: "is accountable to" },
   succeeded_by: { nl: "wordt opgevolgd door", en: "is succeeded by" },
   joint_arrangement_member: { nl: "doet mee in", en: "takes part in" },
+};
+
+/** The verb of a tie in a sentence, between the two names; the voters are many. */
+export const WHEEL_TIE_VERBS_I18N: Record<WheelLinkType | "voters_elect", LocString> = {
+  elects: { nl: "kiest", en: "elects" },
+  voters_elect: { nl: "kiezen", en: "elect" },
+  oversees: { nl: "houdt toezicht op", en: "oversees" },
+  accountable_to: { nl: "legt verantwoording af aan", en: "is accountable to" },
+  advises: { nl: "adviseert", en: "advises" },
+  appoints: { nl: "benoemt", en: "appoints" },
+  confirms: { nl: "bevestigt", en: "confirms" },
+  part_of: { nl: "maakt deel uit van", en: "is part of" },
+  joint_arrangement_member: { nl: "doet mee in", en: "takes part in" },
+  member_of: { nl: "zit in", en: "sits on" },
+  holds_post: { nl: "bekleedt een functie bij", en: "holds a post at" },
 };
 
 /** Bilingual labels for the ties the wheel draws (lib/wheel.ts WheelLinkType), for the legend's key. */

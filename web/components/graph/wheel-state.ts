@@ -85,7 +85,7 @@ export class WheelState {
   hoveredCell: string | null = null;
   /** Titles and cells whose name can be read in the last frame. */
   readonly readable = new Set<string>();
-  /** The tie the pointer or the keyboard follows. */
+  /** The tie the pointer or the keyboard is on. */
   followed: string | null = null;
 
   setScene(scene: WheelScene, now: number, still: boolean): void {
