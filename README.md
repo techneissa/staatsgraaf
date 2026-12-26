@@ -95,7 +95,7 @@ The dataset does not have everything. Where it has no value, it says so.
 - Some people have no portrait. The site shows a portrait only when its licence allows reuse and the photo can be matched to the person by more than a name. The Eerste Kamer and rijksoverheid.nl do not allow reuse of their photos, and many mayors and board members have no freely licensed photo.
 - Party leaders have no official register. The dataset uses the Tweede Kamer fractievoorzitter instead.
 - Candidate lists are not in the dataset.
-- The English interface translates labels and glosses. Page titles and meta descriptions stay Dutch, because the site is a static export with one HTML file per route.
+- The English interface translates labels and glosses. Outside the English news pages the title and description in the HTML file are Dutch, because the site is a static export with one HTML file per route; the browser tab shows the English title once the page has loaded.
 
 ## Corrections
 

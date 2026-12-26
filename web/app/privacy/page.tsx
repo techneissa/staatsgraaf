@@ -45,7 +45,7 @@ function List({ children }: { children: ReactNode }) {
 }
 
 /** The day this statement last changed. Update it with the text. */
-const UPDATED = "2026-10-28";
+const UPDATED = "2026-12-26";
 
 export default function PrivacyPage() {
   return (
@@ -78,6 +78,9 @@ export default function PrivacyPage() {
             </li>
             <li>
               <T area="pages" k="privacyStored5" />
+            </li>
+            <li>
+              <T area="pages" k="privacyStored6" />
             </li>
           </List>
           <p>

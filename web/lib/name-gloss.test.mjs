@@ -47,7 +47,7 @@ describe("positionEn", () => {
   test("translates combined committees on both sides of the slash", () => {
     expect(
       positionEn("Voorzitter Commissie voor Economische Zaken / Klimaat en Groene Groei"),
-    ).toBe("Chair of the committee on Economic Affairs / Climate Policy and Green Growth");
+    ).toBe("Chair of the committee on Economic Affairs / Climate and Green Growth");
   });
 
   test("translates party leaders through the party registry", () => {
@@ -233,7 +233,7 @@ describe("orgEnGloss", () => {
       "Standing committee on Asylum and Migration",
     );
     expect(orgEnGloss("Commissie voor Economische Zaken / Klimaat en Groene Groei")).toBe(
-      "Committee on Economic Affairs / Climate Policy and Green Growth",
+      "Committee on Economic Affairs / Climate and Green Growth",
     );
   });
 

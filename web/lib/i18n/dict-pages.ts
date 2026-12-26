@@ -360,6 +360,7 @@ export const PAGES_DICT = {
     nl: "Dat je de welkomstbanner hebt gesloten",
     en: "That you closed the welcome banner",
   },
+  privacyStored6: { nl: "Of je het nieuws in de grote weergave leest", en: "Whether you read the news in the large view" },
   privacyStoredP2: {
     nl: "Scrollposities en of de grafiek openstaat, blijven alleen bewaard tot je het tabblad sluit.",
     en: "Scroll positions and whether the graph is open are kept only until you close the tab.",
@@ -370,8 +371,8 @@ export const PAGES_DICT = {
     en: "The site runs on Cloudflare Pages. Cloudflare handles every request and may log technical details such as your IP address.",
   },
   privacyElsewhereP2: {
-    nl: "Sommige nieuwskaarten tonen een afbeelding van de server van de nieuwsbron zelf. Je browser haalt die daar op, dus die bron ziet je IP-adres. Scripts, lettertypen en al het andere komen van deze site.",
-    en: "Some news cards show a picture from the outlet's own server. Your browser fetches it there, so that outlet can see your IP address. Scripts, fonts and everything else come from this site.",
+    nl: "Sommige nieuwskaarten tonen een afbeelding van de server van de nieuwsbron zelf. Je browser haalt die daar op, dus die bron ziet je IP-adres. Hetzelfde geldt voor logo's op organisatiepagina's: die komen van de website van de organisatie zelf. Scripts, lettertypen en al het andere komen van deze site.",
+    en: "Some news cards show a picture from the outlet's own server. Your browser fetches it there, so that outlet can see your IP address. The same goes for logos on organisation pages: they come from the organisation's own website. Scripts, fonts and everything else come from this site.",
   },
   privacyDataTitle: { nl: "De gegevens", en: "The data" },
   privacyDataP1: {
