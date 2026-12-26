@@ -58,10 +58,10 @@ export class WheelNames {
     for (const tie of far) {
       const mark = state.mark(tie.far);
       if (!mark || room <= 0 || wanted.some((entry) => entry.mark === mark)) continue;
-      // A stream of many bodies is named by its cell until its bodies are large enough to carry names.
-      if (tie.gathered && tie.key !== state.followed && spot(mark).r < NEAR_RADIUS) continue;
+      // A stream of many bodies is named by its cell; close by, its bodies carry their own names like any other.
+      if (tie.gathered && tie.key !== state.followed) continue;
       wanted.push({ mark, role: "tied" });
-      if (!tie.gathered) room -= 1;
+      room -= 1;
     }
     const seen = new Set(wanted.map((entry) => entry.mark.id));
     const marks: { mark: Mark; at: ReturnType<typeof spot> }[] = [];
@@ -130,7 +130,7 @@ export class WheelNames {
           const { x, y, r } = other.at;
           if (x + r < box.x0 || x - r > box.x1 || y + r < box.y0 || y - r > box.y1) continue;
           // Never over a body that is part of the story.
-          cost += seen.has(other.mark.id) ? 40 : 1;
+          cost += seen.has(other.mark.id) || other.mark.pick.target > 0 ? 40 : 1;
         }
         for (const { x, y } of dots) if (x + 5 > box.x0 && x - 5 < box.x1 && y + 5 > box.y0 && y - 5 < box.y1) cost += 3;
         if (role === "near" && cost > 0) continue;
