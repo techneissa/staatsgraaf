@@ -4,6 +4,18 @@ All notable changes to Staatsgraaf are recorded here. The format follows Keep a 
 
 ## [Unreleased]
 
+### Changed (26-12-2026, calm ties and graded colour)
+
+- A tie runs through the lanes between the rings and the gutters between the groups (`web/lib/wheel-lanes.ts`), and goes under a ring where there is no gutter near. No tie lies over a group it does not belong to.
+- Ties of one kind to one group are one ribbon, broad where it comes from and fine where it goes. It ends in a lit edge along the bodies that are meant. Ties inside the pick's own family are not drawn: the bodies light up. Pointing at a ribbon says what it holds, and a click goes closer to it.
+- A tie ends in an arrow, or in a dot where it means being part of something; dashes and dots along the line are gone, on the wheel and in the legend.
+- Plates, shapes, ties and the rim are graded within their own hue and lit from one side. The seats of the Kamers have the exact colour of their party.
+- Names on the wheel stand clear of each other, and one makes way for a tie that needs its place.
+
+### Fixed (26-12-2026, calm ties and graded colour)
+
+- The number behind a name on the far right of the wheel was upside down ("Noord-Brabant 56").
+
 ### Changed (26-12-2026, the graph moves)
 
 - The wheel is drawn on a canvas by a stage of its own (`web/components/graph/wheel-stage.ts`) and every change is one continuous move that can be interrupted: hover, pick, change of pick, clear, zoom, pan, a column that changes width, a layer switched off, another date. Bodies stay in their cell on the way, ties grow from the picked body and draw back into it, and at rest nothing is drawn.

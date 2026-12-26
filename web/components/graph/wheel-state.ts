@@ -1,7 +1,7 @@
 import { follow, OMEGA, place, track, type Track } from "@/lib/motion";
 import { WHEEL_RINGS, WHEEL_VOTERS } from "@/lib/wheel";
-import { cellPort, type Curve, type Point, type Polar } from "@/lib/wheel-curve";
-import { NO_FOCUS, type FocusTie, type WheelFocus } from "@/lib/wheel-focus";
+import { NO_FOCUS, type FocusTie, type Ribbon, type WheelFocus } from "@/lib/wheel-focus";
+import { planWay, wayPoints, type Point, type Polar, type Way, type WayEnd } from "@/lib/wheel-lanes";
 import { turnTo, type SceneBody, type SceneCell, type SceneSeat, type SceneTitle, type WheelScene } from "@/lib/wheel-scene";
 
 /** How far a body steps back, stands at rest, and comes forward. */
@@ -46,31 +46,39 @@ export type Cell = {
   light: Track;
   /** How far the magnifier is open in this cell. */
   lens: Track;
+  /** Where its name stands, from the middle. */
+  name: Track;
+  /** How far a tie of the pick has reached it. */
+  reach: Track;
   wake: number;
   gone: boolean;
 };
-export type Title = { scene: SceneTitle; a0: Track; a1: Track; r: Track; show: Track; wake: number; gone: boolean };
-export type Tie = {
+export type Title = { scene: SceneTitle; a0: Track; a1: Track; r: Track; show: Track; /** 1 while a tie of the pick takes its place in the lane. */ yields: Track; wake: number; gone: boolean };
+export type Band = {
   key: string;
-  tie: FocusTie;
+  ribbon: Ribbon;
+  /** The lanes it takes; null for a short line inside one cell. */
+  way: Way;
   grow: Track;
   /** 1 when nothing dated says that it held on the past date shown. */
   doubt: Track;
-  /** 0 set aside, 1 drawn, 2 followed. */
+  /** 0 set aside, 1 drawn, 2 pointed at. */
   light: Track;
-  wake: number;
   gone: boolean;
-  curve: Curve | null;
-  /** The drawn line in CSS pixels, for the pointer. */
+  /** Its middle line in CSS pixels as last drawn, for the pointer. */
   line: Point[];
 };
+/** The last stretch to one body of a ribbon or a family, there only while that tie is pointed at. */
+export type Branch = { tie: FocusTie; grow: Track; gone: boolean };
 
 const isOpen = (entry: SceneBody | SceneSeat) => ("person" in entry ? entry.person === null : entry.unknown);
 
 const [FRAME_IN, FRAME_OUT] = WHEEL_RINGS.frame;
 export const RIM = (FRAME_IN + FRAME_OUT) / 2;
-/** A chamber's ties end this far inside its cell's edge. */
-const PORT = 3;
+/** A tie meets a cell clear of its corners. */
+const PORT = 12;
+/** Inside a family the light runs outward from the pick at this pace, in ms per wheel unit. */
+const SPREAD_MS = 0.7;
 /** The first appearance reaches the rim after this long. */
 const ENTRY_MS = 260;
 
@@ -84,7 +92,9 @@ export class WheelState {
   seats = new Map<string, Seat>();
   cells = new Map<string, Cell>();
   titles = new Map<string, Title>();
-  ties = new Map<string, Tie>();
+  bands = new Map<string, Band>();
+  branches = new Map<string, Branch>();
+  private focusAt = 0;
   focus: WheelFocus = NO_FOCUS;
   scene: WheelScene | null = null;
   /** How far the voters' rim lights up, and where. */
@@ -102,6 +112,8 @@ export class WheelState {
   readonly readable = new Set<string>();
   /** The tie the pointer or the keyboard is on. */
   followed: string | null = null;
+  /** The ribbon the pointer is on. */
+  pointed: string | null = null;
   /** The ties that count, when the reader asked for one kind; the others are set aside. */
   only: ReadonlySet<string> | null = null;
 
@@ -128,12 +140,15 @@ export class WheelState {
         pick: track(0),
         light: track(LIGHT.rest),
         lens: track(0),
+        reach: track(0),
+        name: track(entry.nameAt),
         wake: wake(entry.r0),
         gone: false,
       };
       cell.scene = entry;
       cell.gone = false;
       cell.show.target = 1;
+      cell.name.target = entry.nameAt;
       cell.a0.target = entry.a0;
       cell.a1.target = entry.a1;
       cell.r0.target = entry.r0;
@@ -205,7 +220,7 @@ export class WheelState {
     for (const entry of scene.titles) {
       titles.add(entry.id);
       const known = this.titles.get(entry.id);
-      const title: Title = known ?? { scene: entry, a0: track(entry.a0), a1: track(entry.a1), r: track(entry.r), show: track(0), wake: wake(entry.r), gone: false };
+      const title: Title = known ?? { scene: entry, a0: track(entry.a0), a1: track(entry.a1), r: track(entry.r), show: track(0), yields: track(0), wake: wake(entry.r), gone: false };
       title.scene = entry;
       title.gone = false;
       title.show.target = 1;
@@ -235,29 +250,52 @@ export class WheelState {
 
   setFocus(focus: WheelFocus, now: number): void {
     this.focus = focus;
+    this.focusAt = now;
     const keys = new Set<string>();
-    for (const tie of focus.ties) {
-      keys.add(tie.key);
-      const known = this.ties.get(tie.key);
+    for (const ribbon of focus.ribbons) {
+      keys.add(ribbon.key);
+      const known = this.bands.get(ribbon.key);
       if (known) {
         // The tie the reader followed is already whole: it stays, seen from its other end.
-        if (known.tie.near !== tie.near && known.grow.value < 0.98) place(known.grow, 0);
-        known.tie = tie;
-        known.doubt.target = tie.unknown ? 1 : 0;
+        if (known.ribbon.near !== ribbon.near && known.grow.value < 0.98) place(known.grow, 0);
+        if (known.ribbon.near !== ribbon.near && known.way) known.way = { lanes: [...known.way.lanes].reverse(), gates: [...known.way.gates].reverse().map((gate) => (gate.at === "start" ? { at: "end" } : gate.at === "end" ? { at: "start" } : gate)) };
+        known.ribbon = ribbon;
+        known.doubt.target = ribbon.unknown ? 1 : 0;
         known.gone = false;
         known.grow.target = 1;
         continue;
       }
-      const fresh: Tie = { key: tie.key, tie, grow: track(0), doubt: track(tie.unknown ? 1 : 0), light: track(1), wake: now, gone: false, curve: null, line: [] };
+      const ends = this.scene && !ribbon.inside ? this.ends(ribbon, true) : null;
+      const fresh: Band = { key: ribbon.key, ribbon, way: ends && this.scene ? planWay(this.scene, ...ends) : null, grow: track(0), doubt: track(ribbon.unknown ? 1 : 0), light: track(1), gone: false, line: [] };
       fresh.grow.target = 1;
-      this.ties.set(tie.key, fresh);
+      this.bands.set(ribbon.key, fresh);
     }
-    for (const tie of this.ties.values()) {
-      if (keys.has(tie.key)) continue;
-      tie.gone = true;
-      tie.grow.target = 0;
+    for (const band of this.bands.values()) {
+      if (keys.has(band.key)) continue;
+      band.gone = true;
+      band.grow.target = 0;
     }
+    this.giveWay();
     this.aim();
+  }
+
+  /** A name in a lane makes way for a tie that runs through it. */
+  private giveWay(): void {
+    for (const title of this.titles.values()) title.yields.target = 0;
+    for (const band of this.bands.values()) {
+      const ends = band.gone || !band.way ? null : this.ends(band.ribbon, true);
+      if (!ends) continue;
+      for (const point of wayPoints(band.way, ...ends, (id) => this.cells.get(id)?.a0.target ?? 0)) {
+        const r = Math.hypot(point.x, point.y);
+        const a = Math.atan2(point.y, point.x);
+        for (const title of this.titles.values()) {
+          // Along a branch name there is room for a tie; one that crosses it is in its way.
+          if (Math.abs(title.r.target - r) > (title.scene.branch === null ? 7 : 9)) continue;
+          const mid = (title.a0.target + title.a1.target) / 2;
+          if (Math.abs(turnTo(mid, a)) < Math.min((title.a1.target - title.a0.target) / 2, (title.scene.text.length * 5) / r) + 0.02) title.yields.target = 1;
+        }
+      }
+    }
   }
 
   /** What every light goes to, from the focus and the pointer. */
@@ -289,8 +327,23 @@ export class WheelState {
       cell.lens.target = this.lens !== null && this.hoveredCell === cell.id && !tied.has(cell.id) && cell.pick.target === 0 ? 1 : 0;
       cell.light.target = focus.dim ? LIGHT.back : LIGHT.rest;
     }
-    for (const tie of this.ties.values()) tie.light.target = this.only !== null && !this.only.has(tie.key) ? 0 : this.followed === null ? 1 : this.followed === tie.key ? 2 : 0.35;
-    for (const tie of this.ties.values()) if (tie.gone) tie.light.target = 0;
+    const out = (tie: FocusTie) => this.only !== null && !this.only.has(tie.key);
+    for (const band of this.bands.values()) {
+      const { ties } = band.ribbon;
+      const held = this.followed !== null && ties.some((tie) => tie.key === this.followed);
+      band.light.target = band.gone || ties.every(out) ? 0 : held || this.pointed === band.key ? 2 : this.followed === null && this.pointed === null ? 1 : 0.4;
+    }
+    const followed = focus.ties.find((tie) => tie.key === this.followed);
+    for (const branch of this.branches.values()) {
+      if (branch.tie.key === followed?.key) continue;
+      branch.gone = true;
+      branch.grow.target = 0;
+    }
+    if (!followed?.gathered) return;
+    const branch = this.branches.get(followed.key) ?? { tie: followed, grow: track(0), gone: false };
+    branch.gone = false;
+    branch.grow.target = 1;
+    this.branches.set(followed.key, branch);
   }
 
   /** The mark with this scene id. */
@@ -298,24 +351,50 @@ export class WheelState {
     return this.bodies.get(id) ?? this.seats.get(id);
   }
 
-  /** Where a tie's end is now, seen from its other end; `size` is what to keep clear of. */
-  end(id: string, other: Polar): (Polar & { size: number; branch: SceneCell["branch"] | null }) | null {
-    if (id === WHEEL_VOTERS) return { a: other.a, r: RIM, size: 0, branch: null };
-    const mark = this.mark(id);
-    if (mark) return { a: mark.a.value, r: mark.r.value, size: mark.size.value * (1 + 0.25 * mark.pick.value) + 2.2, branch: mark.scene.branch };
-    const cell = this.cells.get(id);
-    if (!cell) return null;
-    return { ...cellPort({ r0: cell.r0.value, r1: cell.r1.value, a0: cell.a0.value, a1: cell.a1.value }, other, PORT), size: 0, branch: cell.scene.branch };
+  /** The ends of a ribbon: where they are, or with `settled` where they are going. */
+  ends({ near, far, ties }: Ribbon, settled = false): [WayEnd, WayEnd] | null {
+    const now = (state: Track) => (settled ? state.target : state.value);
+    const cellNow = (id: string) => {
+      const cell = this.cells.get(id);
+      return cell ? { r0: now(cell.r0), r1: now(cell.r1), a0: now(cell.a0), a1: now(cell.a1) } : null;
+    };
+    const markOf = (id: string): Polar | null => {
+      const mark = this.mark(id);
+      return mark ? { a: now(mark.a), r: now(mark.r) } : null;
+    };
+    /** Several bodies meet the ribbon at their middle. */
+    const middle = (id: string): Polar | null => {
+      const mark = markOf(id);
+      if (mark) return mark;
+      const cell = cellNow(id);
+      if (!cell) return null;
+      const mid = (cell.a0 + cell.a1) / 2;
+      if (id !== far || ties.length < 2) return { a: mid, r: (cell.r0 + cell.r1) / 2 };
+      const turns = ties.map((tie) => turnTo(mid, markOf(tie.far)?.a ?? mid));
+      return { a: mid + (Math.min(...turns) + Math.max(...turns)) / 2, r: (cell.r0 + cell.r1) / 2 };
+    };
+    const end = (id: string, other: Polar | null): WayEnd | null => {
+      if (id === WHEEL_VOTERS) return other && { kind: "rim", a: other.a, r: RIM };
+      const mark = this.mark(id);
+      const cell = cellNow(mark ? (mark.kind === "body" ? mark.scene.cell : mark.scene.hall) : id);
+      const at = middle(id);
+      if (!cell || !at) return null;
+      if (mark) return { kind: "body", ...at, cell };
+      // A ribbon leaves a chamber on the side its other end is on.
+      const mid = (cell.a0 + cell.a1) / 2;
+      const half = Math.max(0, (cell.a1 - cell.a0) / 2 - PORT / cell.r0);
+      const aim = id === far && ties.length > 1 ? turnTo(mid, at.a) : turnTo(mid, other?.a ?? mid);
+      return { kind: "cell", a: mid + Math.min(half, Math.max(-half, aim)), cell };
+    };
+    const a = end(near, middle(far) ?? middle(near));
+    const b = end(far, middle(near) ?? middle(far));
+    return a && b ? [a, b] : null;
   }
 
-  /** The middle of a mark or a hall, before its ties are known. */
-  middle(id: string, seenFrom?: string): Polar {
-    // The voters are all around: their tie comes straight in from the rim.
-    if (id === WHEEL_VOTERS && seenFrom !== undefined) return { a: this.middle(seenFrom).a, r: RIM };
-    const mark = this.mark(id);
-    if (mark) return { a: mark.a.value, r: mark.r.value };
-    const cell = this.cells.get(id);
-    return cell ? { a: (cell.a0.value + cell.a1.value) / 2, r: (cell.r0.value + cell.r1.value) / 2 } : { a: 0, r: RIM };
+  /** The middle line of a ribbon in this frame, in wheel units. */
+  lineOf(band: Band): Point[] {
+    const ends = this.ends(band.ribbon);
+    return ends ? wayPoints(band.way, ...ends, (id) => this.cells.get(id)?.a0.value ?? 0) : [];
   }
 
   step(dt: number, now: number): boolean {
@@ -328,6 +407,7 @@ export class WheelState {
       go(cell.a1, OMEGA.layout, 0.0001);
       go(cell.r0, OMEGA.layout, 0.02);
       go(cell.r1, OMEGA.layout, 0.02);
+      go(cell.name, OMEGA.layout, 0.0002);
       go(cell.hover, OMEGA.hover);
       go(cell.pick, OMEGA.light);
       go(cell.light, OMEGA.light);
@@ -340,6 +420,7 @@ export class WheelState {
       go(title.a0, OMEGA.layout, 0.0001);
       go(title.a1, OMEGA.layout, 0.0001);
       go(title.r, OMEGA.layout, 0.02);
+      go(title.yields, OMEGA.light);
       if (now < title.wake) moving = true;
       else go(title.show, OMEGA.layout);
       if (title.gone && title.show.value < 0.004) this.titles.delete(id);
@@ -347,22 +428,44 @@ export class WheelState {
 
     // A body lights up when the tie reaches it.
     let rim = 0;
-    const reached = new Set<string>();
-    for (const tie of this.ties.values()) {
-      const before = tie.tie.after ? this.ties.get(tie.tie.after) : undefined;
+    const reached = this.reached(now);
+    if (reached === null) moving = true;
+    for (const band of this.bands.values()) {
+      const before = band.ribbon.after === null ? undefined : this.bands.get(band.ribbon.after);
       // A step of a route starts where the step before it arrives.
-      if (now < tie.wake || (before && !tie.gone && before.grow.value < 0.75)) moving = true;
-      else go(tie.grow, tie.gone ? OMEGA.tieBack : OMEGA.tie);
-      go(tie.light, OMEGA.hover);
-      go(tie.doubt, OMEGA.layout);
-      if (tie.gone && tie.grow.value < 0.01) this.ties.delete(tie.key);
-      if (tie.gone || tie.grow.value < 0.6 || tie.light.target < 0.3) continue;
-      reached.add(tie.tie.far);
-      if (tie.tie.far !== WHEEL_VOTERS) continue;
+      if (before && !band.gone && before.grow.value < 0.75) moving = true;
+      else go(band.grow, band.gone ? OMEGA.tieBack : OMEGA.tie);
+      go(band.light, OMEGA.hover);
+      go(band.doubt, OMEGA.layout);
+      if (band.gone && band.grow.value < 0.01) this.bands.delete(band.key);
+      const { near, far } = band.ribbon;
+      if (band.gone || band.light.target === 0 || (near !== WHEEL_VOTERS && far !== WHEEL_VOTERS)) continue;
+      if (far === WHEEL_VOTERS && band.grow.value < 0.6) continue;
+      const line = this.lineOf(band);
+      const at = far === WHEEL_VOTERS ? line[line.length - 1] : line[0];
+      if (!at) continue;
+      const angle = Math.atan2(at.y, at.x);
+      if (this.rim.value < 0.05) place(this.rimAngle, angle);
+      // To another side of the wheel the light goes out and comes on again; it does not run around.
+      if (Math.abs(turnTo(this.rimAngle.value, angle)) > 0.4) {
+        moving = true;
+        continue;
+      }
       rim = 1;
-      const angle = this.middle(tie.tie.near).a;
-      if (this.rim.value < 0.02) place(this.rimAngle, angle);
       this.rimAngle.target = this.rimAngle.value + turnTo(this.rimAngle.value, angle);
+    }
+    for (const [key, branch] of this.branches) {
+      go(branch.grow, branch.gone ? OMEGA.hover : OMEGA.light);
+      if (branch.gone && branch.grow.value < 0.01) this.branches.delete(key);
+    }
+    const cells = new Set<string>();
+    for (const id of reached ?? this.lastReached) {
+      const mark = this.mark(id);
+      cells.add(mark ? (mark.kind === "body" ? mark.scene.cell : mark.scene.hall) : id);
+    }
+    for (const cell of this.cells.values()) {
+      cell.reach.target = cells.has(cell.id) ? 1 : 0;
+      go(cell.reach, OMEGA.light);
     }
     this.rim.target = rim;
     go(this.rim, OMEGA.light);
@@ -378,7 +481,7 @@ export class WheelState {
         go(mark.hover, OMEGA.hover);
         go(mark.pick, OMEGA.light);
         const held = mark.light.target;
-        if (reached.has(mark.id)) mark.light.target = LIGHT.lit;
+        if (this.lastReached.has(mark.id)) mark.light.target = LIGHT.lit;
         go(mark.light, OMEGA.light);
         mark.light.target = held;
         if (mark.kind === "seat") go(mark.tint, OMEGA.light);
@@ -393,25 +496,56 @@ export class WheelState {
     return moving;
   }
 
+  private lastReached: ReadonlySet<string> = new Set();
+  /** The far ends the light has come to; null while more is on its way. */
+  private reached(now: number): ReadonlySet<string> | null {
+    const out = new Set<string>();
+    let waiting = false;
+    const arrived = new Set<string>();
+    for (const band of this.bands.values()) if (!band.gone && band.grow.value > 0.6) for (const tie of band.ribbon.ties) arrived.add(tie.key);
+    const drawn = new Set(this.focus.ribbons.flatMap((ribbon) => ribbon.ties.map((tie) => tie.key)));
+    for (const tie of this.focus.ties) {
+      if (this.only !== null && !this.only.has(tie.key)) continue;
+      let there = arrived.has(tie.key);
+      if (!drawn.has(tie.key)) {
+        // Inside a family nothing is drawn: the light itself runs outward from the pick.
+        const a = this.mark(tie.near);
+        const b = this.mark(tie.far);
+        const way = a && b ? Math.hypot(a.r.value - b.r.value, turnTo(a.a.value, b.a.value) * b.r.value) : 0;
+        there = now - this.focusAt > 60 + way * SPREAD_MS;
+        if (!there) waiting = true;
+      }
+      if (there) out.add(tie.far);
+    }
+    this.lastReached = out;
+    return waiting ? null : out;
+  }
+
   /** Everything on its place at once, for a reader who asked for less motion. */
   settle(): void {
     const end = (...states: Track[]) => states.forEach((state) => place(state, state.target));
-    const reached = new Set([...this.ties.values()].filter((tie) => !tie.gone).map((tie) => tie.tie.far));
+    this.focusAt = -Infinity;
+    for (const band of [...this.bands.values()]) {
+      if (band.gone) this.bands.delete(band.key);
+      end(band.grow, band.light, band.doubt);
+    }
+    for (const [key, branch] of [...this.branches]) {
+      if (branch.gone) this.branches.delete(key);
+      end(branch.grow);
+    }
+    const reached = this.reached(0) ?? this.lastReached;
+    const reachedCells = new Set([...reached].map((id) => this.scene?.body.get(id)?.cell ?? id.split("#")[0]));
     for (const cell of [...this.cells.values()]) {
       if (cell.gone) this.cells.delete(cell.id);
-      end(cell.a0, cell.a1, cell.r0, cell.r1, cell.show, cell.hover, cell.pick, cell.light);
+      end(cell.a0, cell.a1, cell.r0, cell.r1, cell.show, cell.hover, cell.pick, cell.light, cell.name);
       place(cell.lens, 0);
+      place(cell.reach, reachedCells.has(cell.id) ? 1 : 0);
       cell.wake = 0;
     }
     for (const [id, title] of [...this.titles]) {
       if (title.gone) this.titles.delete(id);
-      end(title.a0, title.a1, title.r, title.show);
+      end(title.a0, title.a1, title.r, title.show, title.yields);
       title.wake = 0;
-    }
-    for (const tie of [...this.ties.values()]) {
-      if (tie.gone) this.ties.delete(tie.key);
-      end(tie.grow, tie.light, tie.doubt);
-      tie.wake = 0;
     }
     for (const mark of [...this.bodies.values(), ...this.seats.values()]) {
       if (mark.gone) (mark.kind === "body" ? this.bodies : this.seats).delete(mark.id);
@@ -423,8 +557,10 @@ export class WheelState {
     }
     place(this.dim, this.dim.target);
     place(this.past, this.past.target);
-    const voters = this.focus.ties.find((tie) => tie.far === WHEEL_VOTERS);
+    const voters = [...this.bands.values()].find(({ ribbon }) => ribbon.near === WHEEL_VOTERS || ribbon.far === WHEEL_VOTERS);
     place(this.rim, voters ? 1 : 0);
-    if (voters) place(this.rimAngle, this.middle(voters.near).a);
+    const line = voters ? this.lineOf(voters) : [];
+    const at = voters?.ribbon.near === WHEEL_VOTERS ? line[0] : line[line.length - 1];
+    if (at) place(this.rimAngle, Math.atan2(at.y, at.x));
   }
 }

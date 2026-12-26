@@ -1,12 +1,13 @@
 import type { GlyphClass } from "@/lib/graph";
 import { WHEEL_GUTTER, WHEEL_RINGS, type WheelCell } from "@/lib/wheel";
-import { firstPart, pointOn, tieCurve, trimmed, type Curve } from "@/lib/wheel-curve";
-import { TITLE_BAND, turnTo } from "@/lib/wheel-scene";
+import type { Point } from "@/lib/wheel-lanes";
+import { TITLE_BAND, TITLE_INSET, turnTo } from "@/lib/wheel-scene";
 import { glyphPath } from "./glyph";
-import { mixed, parseColor, rgb, rgba, type Rgb, type WheelPalette } from "./wheel-palette";
-import { RIM, type Body, type Mark, type Seat, type Tie, type WheelState } from "./wheel-state";
+import { graded, mixed, parseColor, rgb, rgba, type Rgb, type WheelPalette } from "./wheel-palette";
+import { RIM, type Band, type Body, type Mark, type Seat, type WheelState } from "./wheel-state";
+import { WHEEL_VOTERS } from "@/lib/wheel";
 import { WHEEL_LINK_STYLE } from "./wheel-styles";
-import { arcText, textWidth } from "./wheel-text";
+import { arcText, readsAt, textWidth } from "./wheel-text";
 
 /** The view one frame is drawn in: the core's place and the scale, in CSS pixels. */
 export type Frame = { ctx: CanvasRenderingContext2D; ratio: number; width: number; height: number; x: number; y: number; s: number; palette: WheelPalette };
@@ -29,7 +30,7 @@ const lerp = (a: number, b: number, t: number) => a + (b - a) * t;
  * radius they start on, so the gutter between two segments is as wide at the
  * rim as near the core. False when there is no room left between the sides.
  */
-function tracePlate(ctx: CanvasRenderingContext2D, x: number, y: number, r0: number, r1: number, a0: number, a1: number, round: number, before: number, after: number): boolean {
+function tracePlate(ctx: CanvasPath, x: number, y: number, r0: number, r1: number, a0: number, a1: number, round: number, before: number, after: number): boolean {
   const shift = (inset: number, r: number) => Math.asin(Math.min(0.95, inset / r));
   const o0 = a0 + shift(before, r1);
   const o1 = a1 - shift(after, r1);
@@ -45,7 +46,6 @@ function tracePlate(ctx: CanvasRenderingContext2D, x: number, y: number, r0: num
   const s1 = a1 - shift(after, r1 - corner);
   const t0 = a0 + shift(before, r0 + corner);
   const t1 = a1 - shift(after, r0 + corner);
-  ctx.beginPath();
   ctx.moveTo(px(r1 - corner, s0), py(r1 - corner, s0));
   ctx.quadraticCurveTo(px(r1, o0), py(r1, o0), px(r1, o0 + outer), py(r1, o0 + outer));
   ctx.arc(x, y, r1, o0 + outer, Math.max(o0 + outer, o1 - outer));
@@ -58,61 +58,109 @@ function tracePlate(ctx: CanvasRenderingContext2D, x: number, y: number, r0: num
   return true;
 }
 
-function paintPlates({ ctx, x, y, s, palette }: Frame, state: WheelState): void {
-  const { dark } = palette;
-  // A group's extent follows from its cells, so it opens and closes with them.
-  const groups = new Map<string, { a0: number; a1: number; r0: number; r1: number; show: number; hover: number; pick: number; branch: WheelCell["branch"]; parts: number }>();
+type PlateShape = readonly [r0: number, r1: number, a0: number, a1: number, round: number, before: number, after: number];
+type Plates = {
+  groups: { shape: PlateShape; branch: WheelCell["branch"]; show: number; pick: number; hover: number }[];
+  cells: Map<string, PlateShape>;
+};
+
+/** Where every plate is in this frame. A group's extent follows from its cells, so it opens and closes with them. */
+function platesOf({ s }: Frame, state: WheelState): Plates {
+  const spans = new Map<string, { a0: number; a1: number; r0: number; r1: number; show: number; pick: number; hover: number; branch: WheelCell["branch"]; parts: number }>();
   for (const cell of state.cells.values()) {
-    const known = groups.get(cell.scene.group);
-    const a0 = cell.a0.value;
-    const a1 = cell.a1.value;
-    if (!known) {
-      groups.set(cell.scene.group, { a0, a1, r0: cell.r0.value, r1: cell.r1.value, show: cell.show.value, hover: cell.hover.value, pick: cell.pick.value, branch: cell.scene.branch, parts: 1 });
-      continue;
+    const known = spans.get(cell.scene.group);
+    const own = { a0: cell.a0.value, a1: cell.a1.value, r0: cell.r0.value, r1: cell.r1.value, show: cell.show.value, pick: cell.pick.value, hover: cell.hover.value };
+    if (!known) spans.set(cell.scene.group, { ...own, branch: cell.scene.branch, parts: 1 });
+    else {
+      known.a0 = Math.min(known.a0, own.a0);
+      known.a1 = Math.max(known.a1, own.a1);
+      known.r0 = Math.min(known.r0, own.r0);
+      known.r1 = Math.max(known.r1, own.r1);
+      known.show = Math.max(known.show, own.show);
+      known.pick = Math.min(known.pick, own.pick);
+      known.hover = Math.max(known.hover, own.hover);
+      known.parts += 1;
     }
-    known.a0 = Math.min(known.a0, a0);
-    known.a1 = Math.max(known.a1, a1);
-    known.r0 = Math.min(known.r0, cell.r0.value);
-    known.r1 = Math.max(known.r1, cell.r1.value);
-    known.show = Math.max(known.show, cell.show.value);
-    known.hover = Math.max(known.hover, cell.hover.value);
-    known.pick = Math.min(known.pick, cell.pick.value);
-    known.parts += 1;
   }
-  for (const group of groups.values()) {
-    if (group.parts === 1) continue;
-    const color = palette.branch[group.branch];
-    if (!tracePlate(ctx, x, y, group.r0 * s, group.r1 * s, group.a0, group.a1, 9 * s, HALF_GUTTER * s, HALF_GUTTER * s)) continue;
-    ctx.globalAlpha = group.show;
-    ctx.fillStyle = rgba(color, dark ? 0.07 : 0.09);
-    ctx.fill();
+  const gutter = HALF_GUTTER * s;
+  const cells = new Map<string, PlateShape>();
+  for (const cell of state.cells.values()) {
+    const group = spans.get(cell.scene.group)!;
+    const before = cell.a0.value - group.a0 < 1e-4 ? gutter : PART_GAP * s;
+    const after = group.a1 - cell.a1.value < 1e-4 ? gutter : PART_GAP * s;
+    cells.set(cell.id, [cell.r0.value * s, cell.r1.value * s, cell.a0.value, cell.a1.value, (group.parts > 1 ? 6 : 9) * s, before, after]);
   }
+  return {
+    groups: [...spans.values()].map(({ r0, r1, a0, a1, branch, show, pick, hover }) => ({ shape: [r0 * s, r1 * s, a0, a1, 9 * s, gutter, gutter], branch, show, pick, hover })),
+    cells,
+  };
+}
+
+function plate({ ctx, x, y }: Frame, shape: PlateShape, dy = 0): boolean {
+  ctx.beginPath();
+  return tracePlate(ctx, x, y + dy, ...shape);
+}
+
+/**
+ * The plates are opaque: a tie that has to cross a ring goes under it. Each is
+ * graded from its inner to its outer edge, from the lighter to the deeper end
+ * of its own hue, and lies a little above the ground.
+ */
+function paintPlates(frame: Frame, state: WheelState, plates: Plates, between: () => void): void {
+  const { ctx, x, y, palette } = frame;
+  const { dark, ground } = palette;
+  for (const { shape, branch, show } of plates.groups) {
+    ctx.globalAlpha = show * (dark ? 0.55 : 0.16);
+    ctx.fillStyle = dark ? "rgb(0 0 0)" : rgb(mixed(palette.branch[branch], [40, 30, 20], 0.5));
+    if (plate(frame, shape, dark ? 2.5 : 2)) ctx.fill();
+    ctx.globalAlpha = show;
+    ctx.fillStyle = rgb(mixed(ground, palette.branch[branch], dark ? 0.1 : 0.14));
+    if (plate(frame, shape)) ctx.fill();
+  }
+  // The ties run above the ground of a group and under its plates.
+  between();
   for (const cell of state.cells.values()) {
     const show = cell.show.value;
-    const group = groups.get(cell.scene.group)!;
-    if (show < 0.01) continue;
+    const shape = plates.cells.get(cell.id)!;
+    if (show < 0.01 || !plate(frame, shape)) continue;
     const color = palette.branch[cell.scene.branch];
-    const before = cell.a0.value - group.a0 < 1e-4 ? HALF_GUTTER : PART_GAP;
-    const after = group.a1 - cell.a1.value < 1e-4 ? HALF_GUTTER : PART_GAP;
-    const r0 = cell.r0.value * s;
-    const r1 = cell.r1.value * s;
-    if (!tracePlate(ctx, x, y, r0, r1, cell.a0.value, cell.a1.value, (group.parts > 1 ? 6 : 9) * s, before * s, after * s)) continue;
+    const pick = Math.max(cell.pick.value, cell.reach.value * 0.55);
     const hover = cell.hover.value;
-    const pick = cell.pick.value;
-    const back = 1 - cell.light.value;
-    // Lit from its inner edge, the same in every ring: depth, and no ring louder than another.
-    const base = (dark ? 0.13 : 0.15) + hover * 0.09 + pick * 0.13 - back * 0.035 * (1 - pick);
+    const back = (1 - cell.light.value) * (1 - pick);
+    const [r0, r1] = shape;
+    const near = (dark ? 0.4 : 0.36) + hover * 0.12 + pick * 0.24 - back * (dark ? 0.2 : 0.17);
+    const far = (dark ? 0.15 : 0.13) + hover * 0.08 + pick * 0.16 - back * (dark ? 0.06 : 0.05);
     const light = ctx.createRadialGradient(x, y, r0, x, y, r1);
-    light.addColorStop(0, rgba(color, base * 1.45));
-    light.addColorStop(1, rgba(color, base * 0.62));
+    light.addColorStop(0, rgb(mixed(ground, graded(color, dark ? 10 : 8, dark ? 0.02 : 0), near)));
+    light.addColorStop(0.45, rgb(mixed(ground, color, (near + far) / 2 - 0.02)));
+    light.addColorStop(1, rgb(mixed(ground, graded(color, dark ? -16 : -12, dark ? -0.08 : 0), far)));
     ctx.globalAlpha = show;
     ctx.fillStyle = light;
     ctx.fill();
-    const edge = clamp01((dark ? 0.2 : 0.28) + hover * 0.35 + pick * 0.65 - back * 0.08);
-    ctx.strokeStyle = rgba(color, edge);
-    ctx.lineWidth = 1 + pick * 0.8;
+    const edge = ctx.createRadialGradient(x, y, r0, x, y, r1);
+    const strength = clamp01((dark ? 0.62 : 0.55) + hover * 0.3 + pick * 0.4 - back * 0.4);
+    edge.addColorStop(0, rgba(graded(color, 10, dark ? 0.22 : 0), strength));
+    edge.addColorStop(1, rgba(graded(color, -14, 0), strength * (0.32 + pick * 0.6)));
+    ctx.strokeStyle = edge;
+    ctx.lineWidth = 1 + cell.pick.value * 0.8;
     ctx.stroke();
   }
+  ctx.globalAlpha = 1;
+}
+
+/** One light over everything that lies on the ground, from the upper left. */
+function paintLight({ ctx, x, y, s, ratio, width, height, palette }: Frame, show: number): void {
+  const r = RIM * s;
+  const light = ctx.createLinearGradient(x - r * 0.7, y - r * 0.8, x + r * 0.7, y + r * 0.8);
+  light.addColorStop(0, palette.dark ? "rgb(255 244 224 / 0.085)" : "rgb(255 255 255 / 0.3)");
+  light.addColorStop(0.5, palette.dark ? "rgb(255 244 224 / 0)" : "rgb(255 255 255 / 0)");
+  light.addColorStop(1, palette.dark ? "rgb(4 4 16 / 0.3)" : "rgb(70 50 20 / 0.07)");
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  ctx.globalAlpha = show;
+  ctx.globalCompositeOperation = "source-atop";
+  ctx.fillStyle = light;
+  ctx.fillRect(0, 0, width, height);
+  ctx.globalCompositeOperation = "source-over";
   ctx.globalAlpha = 1;
 }
 
@@ -121,8 +169,12 @@ function paintRim({ ctx, x, y, s, palette }: Frame, state: WheelState, show: num
   ctx.lineCap = "round";
   ctx.beginPath();
   ctx.arc(x, y, RIM * s, 0, Math.PI * 2);
-  ctx.strokeStyle = rgba(palette.voters, 0.55 - 0.2 * state.dim.value * (1 - state.rim.value));
-  ctx.lineWidth = 1.2;
+  const strength = (palette.dark ? 0.8 : 0.85) - 0.3 * state.dim.value * (1 - state.rim.value);
+  const around = ctx.createLinearGradient(x - RIM * s, y - RIM * s, x + RIM * s, y + RIM * s);
+  around.addColorStop(0, rgba(graded(palette.voters, 14, 0.15), strength));
+  around.addColorStop(1, rgba(graded(palette.voters, -14, -0.2), strength * 0.7));
+  ctx.strokeStyle = around;
+  ctx.lineWidth = 1.6;
   ctx.stroke();
   if (state.rim.value > 0.01) {
     // The voters elect this body: the rim lights up where their tie leaves it.
@@ -144,10 +196,26 @@ function glyphOf(glyph: GlyphClass): Path2D {
   return path;
 }
 
+/** Gradients in the glyph's own space, lit from above: one per colour, used by every shape of that colour. */
+const faces = new Map<string, CanvasGradient>();
+function face(ctx: CanvasRenderingContext2D, color: Rgb, lift: number, dark: boolean): CanvasGradient {
+  const step = Math.round(lift * 8) / 8;
+  const key = `${color.join()}|${step}|${dark}`;
+  let found = faces.get(key);
+  if (!found) {
+    if (faces.size > 400) faces.clear();
+    found = ctx.createLinearGradient(0, -GLYPH_SCALE, 0, GLYPH_SCALE);
+    found.addColorStop(0, rgb(graded(color, 10, (dark ? 0.24 : 0.16) + step * (dark ? 0.35 : 0.1))));
+    found.addColorStop(1, rgb(graded(color, -12, (dark ? -0.2 : -0.18) + step * (dark ? 0.25 : -0.1))));
+    faces.set(key, found);
+  }
+  return found;
+}
+
 /** How strongly a body shows at rest, by rank, in each theme. */
 const REST = { dark: [0.55, 0.8, 1], light: [0.6, 0.85, 1] } as const;
 
-function paintBody({ ctx, ratio, palette }: Frame, body: Body, past: number): void {
+function paintBody({ ctx, ratio, palette }: Frame, body: Body, past: number, depth: number): void {
   const show = clamp01(body.show.value);
   const light = body.light.value;
   const { rank, branch } = body.scene;
@@ -159,8 +227,10 @@ function paintBody({ ctx, ratio, palette }: Frame, body: Body, past: number): vo
   const alpha = Math.max(strength, body.hover.value) * show;
   const size = body.ps;
   if (alpha < 0.01 || size < 0.2) return;
-  const color = palette.branch[branch];
-  const lift = Math.max(clamp01(light - 1) * 0.35, body.hover.value * 0.5, body.pick.value * 0.6);
+  const lift = Math.max(clamp01(light - 1) * 0.6, body.hover.value * 0.7, body.pick.value * 0.8);
+  // Across its cell a group of bodies runs from the lighter to the deeper end of its hue.
+  const own = palette.branch[branch];
+  const color = rank === 0 && depth !== 0 ? graded(own, depth * -16, depth * -0.12) : own;
   // Small shapes are solid; larger ones open up into an outline with a tinted face.
   const open = smooth(5, 13, size) * (1 - past) * (1 - Math.max(body.pick.value, clamp01(light - 1) * 0.7, body.hover.value * 0.6));
   const k = (size / GLYPH_SCALE) * ratio;
@@ -173,7 +243,7 @@ function paintBody({ ctx, ratio, palette }: Frame, body: Body, past: number): vo
   const { glyph } = body.scene;
   if (open < 0.02 && hollow < 0.02 && (glyph === "dot" || glyph === "small-dot" || glyph === "capsule")) {
     // The many small ones, drawn with shapes a browser needs no outline for: it would build one anew at every scale.
-    ctx.fillStyle = ctx.strokeStyle = rgb(mixed(color, palette.dark ? [255, 255, 255] : [0, 0, 0], lift * 0.35));
+    ctx.fillStyle = ctx.strokeStyle = size > 3 ? face(ctx, color, lift, palette.dark) : rgb(graded(color, 0, lift * (palette.dark ? 0.3 : -0.12)));
     ctx.beginPath();
     if (glyph === "capsule") {
       ctx.lineCap = "round";
@@ -193,8 +263,10 @@ function paintBody({ ctx, ratio, palette }: Frame, body: Body, past: number): vo
     ctx.fillStyle = rgb(palette.ground);
     ctx.fill(path);
   }
-  ctx.fillStyle = rgba(mixed(color, palette.dark ? [255, 255, 255] : [0, 0, 0], lift * 0.35), (1 - open * 0.62) * (1 - hollow));
+  ctx.globalAlpha = alpha * (1 - open * 0.45) * (1 - hollow);
+  ctx.fillStyle = face(ctx, color, lift, palette.dark);
   ctx.fill(path);
+  ctx.globalAlpha = alpha;
   const line = Math.max(1.3 * open, Math.min(1.3, Math.max(0.7, size * 0.24)) * hollow);
   if (line > 0.03) {
     ctx.strokeStyle = rgb(color);
@@ -210,12 +282,13 @@ function seatColor(value: string | null, seat: Seat, palette: WheelPalette): Rgb
   if (value === null) return palette.muted;
   let color = parsed.get(value);
   if (color === undefined) parsed.set(value, (color = parseColor(value)));
-  // A party colour too close to the ground gets some light, so its seats can be seen.
-  if (!color) return palette.muted;
+  return color ?? palette.muted;
+}
+
+/** A party's colour is drawn as it is on record; one that would sink into the plate gets a fine edge instead. */
+function needsEdge(color: Rgb, dark: boolean): boolean {
   const bright = color[0] * 0.3 + color[1] * 0.59 + color[2] * 0.11;
-  if (palette.dark && bright < 70) return mixed(color, [255, 255, 255], ((70 - bright) / 70) * 0.45);
-  if (!palette.dark && bright > 200) return mixed(color, [0, 0, 0], ((bright - 200) / 55) * 0.3);
-  return color;
+  return dark ? bright < 62 : bright > 205;
 }
 
 function paintSeat({ ctx, ratio, palette }: Frame, seat: Seat): void {
@@ -239,6 +312,11 @@ function paintSeat({ ctx, ratio, palette }: Frame, seat: Seat): void {
   if (hollow > 0.99) return;
   ctx.fillStyle = rgba(color, 1 - hollow);
   ctx.fill();
+  if (!seat.scene.chair && hollow < 0.5 && size > 1 && needsEdge(color, palette.dark)) {
+    ctx.strokeStyle = rgba(palette.ink, 0.27);
+    ctx.lineWidth = Math.min(0.8, size * 0.22);
+    ctx.stroke();
+  }
   if (seat.scene.chair && size > 1.5) {
     ctx.strokeStyle = rgb(palette.ink);
     ctx.lineWidth = Math.max(0.7, size * 0.22);
@@ -267,92 +345,219 @@ function paintHalo({ ctx, ratio, palette }: Frame, mark: Mark): void {
   ctx.stroke();
 }
 
-/** The curve of a tie as things stand now, in wheel units, from the end it grows from. */
-export function curveOf(state: WheelState, { tie }: Tie): { curve: Curve; branch: [WheelCell["branch"] | null, WheelCell["branch"] | null] } | null {
-  const near = state.end(tie.near, state.middle(tie.far, tie.near));
-  const far = near && state.end(tie.far, near);
-  if (!near || !far) return null;
-  const cell = state.cells.get(state.bodies.get(tie.far)?.scene.cell ?? "");
-  const same = cell !== undefined && cell.id === state.bodies.get(tie.near)?.scene.cell;
-  const curve = tieCurve(near, far, WHEEL_RINGS.core, tie.gathered && cell && !same ? (cell.a0.value + cell.a1.value) / 2 : null, same ? Math.min(near.r, far.r) : undefined);
-  return { curve: trimmed(curve, near.size, far.size), branch: [near.branch, far.branch] };
+/** The part of a line up to `grown` of its length, cut back by `start` and `end` pixels where it meets a shape. */
+function stretch(line: readonly Point[], grown: number, start: number, end: number): Point[] {
+  const at = [0];
+  for (let index = 1; index < line.length; index += 1) at.push(at[index - 1] + Math.hypot(line[index].x - line[index - 1].x, line[index].y - line[index - 1].y));
+  const whole = at[at.length - 1];
+  const fit = Math.min(1, (whole * 0.7) / Math.max(0.001, start + end));
+  const low = start * fit;
+  const high = low + (whole - (start + end) * fit) * grown;
+  const point = (distance: number): Point => {
+    let index = 1;
+    while (index < at.length - 1 && at[index] < distance) index += 1;
+    const t = clamp01((distance - at[index - 1]) / (at[index] - at[index - 1] || 1));
+    return { x: lerp(line[index - 1].x, line[index].x, t), y: lerp(line[index - 1].y, line[index].y, t) };
+  };
+  return [point(low), ...line.filter((_, index) => at[index] > low && at[index] < high), point(high)];
 }
 
-const SAMPLES = 22;
-
-function paintTie(frame: Frame, state: WheelState, tie: Tie, many: number): void {
-  const { ctx, x, y, s, ratio, palette } = frame;
-  const grown = clamp01(tie.grow.value);
-  tie.line = [];
-  if (grown < 0.005) return;
-  const found = curveOf(state, tie);
-  if (!found) return;
-  const { curve, branch } = found;
-  const part = grown > 0.997 ? curve : firstPart(curve, grown);
-  const px = (point: { x: number; y: number }) => ({ x: x + point.x * s, y: y + point.y * s });
-  const [p0, p1, p2, p3] = part.map(px);
-  for (let index = 0; index <= SAMPLES; index += 1) tie.line.push(px(pointOn(part, index / SAMPLES)));
-  const style = WHEEL_LINK_STYLE[tie.tie.type];
-  const colors = branch.map((entry) => (entry === null ? palette.voters : palette.branch[entry])) as [Rgb, Rgb];
-  const light = tie.light.value;
-  // Inside its own family a tie is short and says the obvious: it stays quiet.
-  const groupOf = (id: string) => state.cells.get(state.bodies.get(id)?.scene.cell ?? id)?.scene.group;
-  const near = tie.tie.gathered && groupOf(tie.tie.near) === groupOf(tie.tie.far);
-  // Many ties at once are each quieter, so a fan reads as one shape.
-  const alpha = (light > 1 ? lerp(many, 1, light - 1) : many * lerp(0.05, 1, light)) * Math.min(1, grown * 4) * (near && light <= 1 ? 0.7 : 1) * lerp(1, 0.4, tie.doubt.value);
-  const whole = [px(curve[0]), px(curve[3])];
-  const ink = ctx.createLinearGradient(whole[0].x, whole[0].y, whole[1].x + 0.01, whole[1].y);
-  const lift = Math.max(0, light - 1) * 0.35;
-  const toward: Rgb = palette.dark ? [255, 255, 255] : [0, 0, 0];
-  ink.addColorStop(0, rgb(mixed(colors[0], toward, lift)));
-  ink.addColorStop(1, rgb(mixed(colors[1], toward, lift)));
-  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-  ctx.globalAlpha = alpha;
-  ctx.strokeStyle = ink;
-  ctx.lineCap = "round";
-  ctx.lineWidth = (near ? 1 : 1.5) + Math.max(0, light - 1) * 1.3;
-  ctx.setLineDash(style.dash ? style.dash.split(" ").map((length) => Number(length) * 1.2) : []);
+/** A band along `line`, `wide` pixels at its first point and `thin` at its last. */
+function traceRibbon(ctx: CanvasRenderingContext2D, line: readonly Point[], wide: number, thin: number): void {
+  const left: Point[] = [];
+  const right: Point[] = [];
+  line.forEach((point, index) => {
+    const a = line[Math.max(0, index - 1)];
+    const b = line[Math.min(line.length - 1, index + 1)];
+    const length = Math.hypot(b.x - a.x, b.y - a.y) || 1;
+    const half = lerp(wide, thin, index / (line.length - 1)) / 2;
+    const nx = (-(b.y - a.y) / length) * half;
+    const ny = ((b.x - a.x) / length) * half;
+    left.push({ x: point.x + nx, y: point.y + ny });
+    right.push({ x: point.x - nx, y: point.y - ny });
+  });
   ctx.beginPath();
-  ctx.moveTo(p0.x, p0.y);
-  ctx.bezierCurveTo(p1.x, p1.y, p2.x, p2.y, p3.x, p3.y);
-  ctx.stroke();
-  ctx.setLineDash([]);
-  if (!style.arrow) return;
-  // The head sits at the end the tie points to: with the start of a tie that comes in, with the arrival of one that goes out.
-  const incoming = tie.tie.to === tie.tie.near;
-  const span = Math.hypot(whole[1].x - whole[0].x, whole[1].y - whole[0].y);
-  const size = Math.min(5.5, 2 + span * 0.05) * (incoming ? smooth(0, 0.25, grown) : smooth(0.7, 1, grown)) * (many < 0.5 ? 0.8 : 1);
-  if (size < 0.5) return;
-  const tip = incoming ? p0 : p3;
-  const back = incoming ? p1 : p2;
-  const length = Math.hypot(tip.x - back.x, tip.y - back.y) || 1;
-  const ux = (tip.x - back.x) / length;
-  const uy = (tip.y - back.y) / length;
-  const color = mixed(incoming ? colors[0] : colors[1], toward, lift);
-  for (const shift of style.arrow === "double" ? [0, size * 0.75] : [0]) {
-    const tx = tip.x - ux * shift;
-    const ty = tip.y - uy * shift;
-    ctx.beginPath();
-    ctx.moveTo(tx, ty);
-    ctx.lineTo(tx - ux * size - uy * size * 0.55, ty - uy * size + ux * size * 0.55);
-    ctx.lineTo(tx - ux * size + uy * size * 0.55, ty - uy * size - ux * size * 0.55);
-    ctx.closePath();
-    ctx.fillStyle = style.arrow === "open" ? rgb(palette.ground) : rgb(color);
+  left.forEach((point, index) => (index === 0 ? ctx.moveTo(point.x, point.y) : ctx.lineTo(point.x, point.y)));
+  right.reverse().forEach((point) => ctx.lineTo(point.x, point.y));
+  ctx.closePath();
+}
+
+type Strand = { band: Band; line: Point[]; wide: number; thin: number; ink: CanvasGradient; alpha: number; colors: [Rgb, Rgb]; far: string; near: string };
+
+/** Every ribbon of this frame, the broadest first, so that ribbons that share a lane lie in each other. */
+function strandsOf(frame: Frame, state: WheelState): Strand[] {
+  const { ctx, x, y, s, palette } = frame;
+  const out: Strand[] = [];
+  const branchOf = (id: string) => (id === WHEEL_VOTERS ? null : (state.mark(id)?.scene.branch ?? state.cells.get(id)?.scene.branch ?? null));
+  // Narrower on a small wheel, never thinner than reads.
+  const scale = Math.min(1.25, Math.max(0.72, s / 0.62));
+  for (const band of state.bands.values()) {
+    band.line = [];
+    const grown = clamp01(band.grow.value);
+    if (grown < 0.005) continue;
+    const whole = state.lineOf(band).map((point) => ({ x: x + point.x * s, y: y + point.y * s }));
+    if (whole.length < 2) continue;
+    const { ribbon } = band;
+    const clear = (id: string) => {
+      const mark = state.mark(id);
+      return mark ? mark.ps + 3.5 + mark.pick.value * 2 : 0;
+    };
+    const line = stretch(whole, grown, clear(ribbon.near), clear(ribbon.far));
+    band.line = line;
+    const count = ribbon.ties.length;
+    const wide = (3.1 + Math.min(3.6, Math.sqrt(count - 1) * 0.8)) * scale;
+    const thin = (count > 1 ? 2 : 1.3) * scale;
+    // Broad where it comes from, fine where it goes.
+    const [first, last] = ribbon.outgoing ? [wide, thin] : [thin, wide];
+    const light = band.light.value;
+    const lift = Math.max(0, light - 1) * (palette.dark ? 0.3 : -0.15);
+    const colors = [branchOf(ribbon.near), branchOf(ribbon.far)].map((branch) => graded(branch === null ? palette.voters : palette.branch[branch], 0, 0.12 + lift)) as [Rgb, Rgb];
+    const ink = ctx.createLinearGradient(whole[0].x, whole[0].y, whole[whole.length - 1].x + 0.01, whole[whole.length - 1].y);
+    ink.addColorStop(0.1, rgb(colors[0]));
+    ink.addColorStop(0.9, rgb(colors[1]));
+    const alpha = (light > 1 ? 1 : lerp(0, 0.95, light)) * Math.min(1, grown * 5) * lerp(1, 0.4, band.doubt.value);
+    if (alpha < 0.01) continue;
+    out.push({ band, line, wide: first, thin: lerp(first, last, grown), ink, alpha, colors, far: ribbon.far, near: ribbon.near });
+  }
+  return out.sort((a, b) => a.band.light.value - b.band.light.value || Math.max(b.wide, b.thin) - Math.max(a.wide, a.thin));
+}
+
+/** The ribbons in the lanes. Drawn before the plates, so what is on a plate is never crossed. */
+function paintStrands({ ctx, ratio }: Frame, strands: readonly Strand[]): void {
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  for (const { line, wide, thin, ink, alpha } of strands) {
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = ink;
+    traceRibbon(ctx, line, wide, thin);
     ctx.fill();
-    ctx.strokeStyle = rgb(color);
-    ctx.lineWidth = 1.1;
+  }
+  ctx.globalAlpha = 1;
+}
+
+/** What of a tie lies on the plates it belongs to: its last stretch to a body, under the names and shapes there. */
+function paintOnPlates(frame: Frame, state: WheelState, plates: Plates, strands: readonly Strand[]): void {
+  const { ctx, x, y, ratio } = frame;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  const cellOf = (id: string) => {
+    const mark = state.mark(id);
+    return mark ? (mark.kind === "body" ? mark.scene.cell : mark.scene.hall) : null;
+  };
+  for (const strand of strands) {
+    const { line, wide, thin, ink, alpha, near, far } = strand;
+    const own = [cellOf(near), cellOf(far)].flatMap((id) => (id ? [plates.cells.get(id)] : [])).filter((shape) => shape !== undefined);
+    if (own.length > 0) {
+      ctx.save();
+      ctx.beginPath();
+      for (const shape of own) tracePlate(ctx, x, y, ...shape);
+      ctx.clip();
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = ink;
+      traceRibbon(ctx, line, wide, thin);
+      ctx.fill();
+      ctx.restore();
+    }
+  }
+  ctx.globalAlpha = 1;
+}
+
+/** The ends of the ties: the mark at the body a tie points to, and the edge that lights up along several bodies. */
+function paintEnds(frame: Frame, state: WheelState, strands: readonly Strand[]): void {
+  const { ctx, x, y, s, ratio, palette } = frame;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  for (const { band, line, alpha, colors, far } of strands) {
+    const grown = clamp01(band.grow.value);
+    const { ribbon } = band;
+    const cell = state.cells.get(far);
+    const tail = line[line.length - 1];
+    if (cell && ribbon.ties.length > 1) {
+      // The edge of the far plate lights up along the bodies that are meant.
+      const open = smooth(0.7, 1, grown);
+      const mid = Math.atan2(tail.y - y, tail.x - x);
+      const r = Math.hypot(tail.x - x, tail.y - y);
+      let low = 0;
+      let high = 0;
+      for (const tie of ribbon.ties) {
+        const mark = state.mark(tie.far);
+        if (!mark) continue;
+        const turn = turnTo(mid, mark.a.value);
+        low = Math.min(low, turn - (mark.size.value * s) / r);
+        high = Math.max(high, turn + (mark.size.value * s) / r);
+      }
+      if (open > 0.01) {
+        ctx.globalAlpha = alpha;
+        ctx.strokeStyle = rgb(colors[1]);
+        ctx.lineCap = "round";
+        ctx.lineWidth = 2.4;
+        ctx.beginPath();
+        ctx.arc(x, y, r, mid + low * open, mid + high * open);
+        ctx.stroke();
+      }
+    }
+    const { end } = WHEEL_LINK_STYLE[ribbon.type];
+    const toward = ribbon.outgoing ? line : [...line].reverse();
+    const size = 7 * Math.min(1.15, Math.max(0.8, s / 0.62)) * (ribbon.outgoing ? smooth(0.7, 1, grown) : smooth(0, 0.25, grown));
+    if (size < 0.5) continue;
+    const tip = toward[toward.length - 1];
+    let back = toward[toward.length - 2] ?? tip;
+    for (let index = toward.length - 2; index >= 0 && Math.hypot(tip.x - back.x, tip.y - back.y) < size; index -= 1) back = toward[index];
+    const length = Math.hypot(tip.x - back.x, tip.y - back.y) || 1;
+    const ux = (tip.x - back.x) / length;
+    const uy = (tip.y - back.y) / length;
+    const color = rgb(ribbon.outgoing ? colors[1] : colors[0]);
+    ctx.globalAlpha = alpha;
+    ctx.lineWidth = 1.4;
+    ctx.lineJoin = "round";
+    ctx.strokeStyle = color;
+    if (end === "dot" || end === "ring") {
+      ctx.beginPath();
+      ctx.arc(tip.x - ux * size * 0.35, tip.y - uy * size * 0.35, size * 0.42, 0, Math.PI * 2);
+      ctx.fillStyle = end === "ring" ? rgb(palette.ground) : color;
+      ctx.fill();
+      ctx.stroke();
+      continue;
+    }
+    for (const shift of end === "double" ? [0, size * 0.7] : [0]) {
+      const tx = tip.x - ux * shift;
+      const ty = tip.y - uy * shift;
+      ctx.beginPath();
+      ctx.moveTo(tx, ty);
+      ctx.lineTo(tx - ux * size - uy * size * 0.58, ty - uy * size + ux * size * 0.58);
+      ctx.lineTo(tx - ux * size + uy * size * 0.58, ty - uy * size - ux * size * 0.58);
+      ctx.closePath();
+      ctx.fillStyle = end === "open" ? rgb(palette.ground) : color;
+      ctx.fill();
+      ctx.stroke();
+    }
+  }
+  // Only the tie that is pointed at shows its last stretch to one body of many.
+  for (const { tie, grow } of state.branches.values()) {
+    const mark = state.mark(tie.far);
+    if (!mark || grow.value < 0.01) continue;
+    const strand = strands.find(({ band }) => band.ribbon.ties.some((entry) => entry.key === tie.key));
+    const pick = state.mark(tie.near);
+    const from = strand ? strand.line[strand.line.length - 1] : pick ? { x: pick.px, y: pick.py } : null;
+    if (!from) continue;
+    const line = stretch([from, { x: mark.px, y: mark.py }], clamp01(grow.value), strand ? 0 : (pick?.ps ?? 0) + 5, mark.ps + 3);
+    ctx.globalAlpha = clamp01(grow.value);
+    ctx.strokeStyle = rgb(graded(palette.branch[mark.scene.branch], 0, palette.dark ? 0.35 : -0.2));
+    ctx.lineWidth = 2;
+    ctx.lineCap = "round";
+    ctx.beginPath();
+    ctx.moveTo(line[0].x, line[0].y);
+    ctx.lineTo(line[1].x, line[1].y);
     ctx.stroke();
   }
+  ctx.globalAlpha = 1;
 }
 
 /** Curved names: on screen at one size, and there only while their lane has the room. They fade with it, they never pop. */
 function paintTitles(frame: Frame, state: WheelState): void {
   const { ctx, x, y, s, ratio, palette } = frame;
   state.readable.clear();
-  const draw = (id: string, text: string, count: number | null, { a0, a1, r, lane }: { a0: number; a1: number; r: number; lane: number }, base: number, weight: number, color: Rgb, alpha: number, spacing: number) => {
+  const draw = (id: string, text: string, count: number | null, { a0, a1, r, lane }: { a0: number; a1: number; r: number; lane: number }, base: number, weight: number, color: Rgb, alpha: number, spacing: number, aside = 0) => {
     const width = textWidth(ctx, text, weight, palette.font);
     const letters = [...text].length - 1;
-    const length = (a1 - a0) * r * s - 10;
+    const length = (a1 - a0 - 2 * Math.abs(aside)) * r * s - 10;
     // The smallest size that still reads, up to the size asked for, in the room there is.
     const size = Math.round(Math.min(base, (lane * s) / 1.05, (length - letters * spacing) / width) * 4) / 4;
     const least = Math.min(base, 8.6);
@@ -360,28 +565,29 @@ function paintTitles(frame: Frame, state: WheelState): void {
     if (size >= least) state.readable.add(id);
     if (fits < 0.01) return;
     ctx.globalAlpha = fits;
-    const mid = (a0 + a1) / 2;
+    const mid = (a0 + a1) / 2 + aside;
     const at = { x, y, r: r * s, weight, family: palette.font, size, color: rgb(color) };
     if (count === null) return arcText(ctx, ratio, text, { ...at, mid, spacing });
     // The number joins in when there is room for it, and the name makes way.
     const tail = ` ${count}`;
     const extra = textWidth(ctx, tail, 500, palette.font) * size;
     const more = smooth(1, 1.03, length / (width * size + extra));
-    const way = Math.sin(mid) > 0.12 ? -1 : 1;
-    arcText(ctx, ratio, text, { ...at, mid: mid - (way * extra * more) / 2 / (r * s), spacing });
+    // The number reads the way its name does, also where the two lie on either side of the turning point.
+    const way = readsAt(mid);
+    arcText(ctx, ratio, text, { ...at, way, mid: mid - (way * extra * more) / 2 / (r * s), spacing });
     if (more < 0.02) return;
     ctx.globalAlpha = fits * more * 0.65;
-    arcText(ctx, ratio, tail, { ...at, weight: 500, mid: mid + (way * (width * size + extra * (1 - more))) / 2 / (r * s) });
+    arcText(ctx, ratio, tail, { ...at, way, weight: 500, mid: mid + (way * (width * size + extra * (1 - more))) / 2 / (r * s) });
   };
   for (const title of state.titles.values()) {
     const { scene } = title;
     const wedge = scene.branch === null;
-    const color = scene.branch === null ? palette.muted : mixed(palette.branch[scene.branch], palette.ink, 0.25);
+    const color = scene.branch === null ? palette.muted : mixed(palette.branch[scene.branch], palette.muted, 0.55);
     const back = scene.branch === null ? 0.25 : 0.5;
-    draw(scene.id, scene.text, null, { a0: title.a0.value, a1: title.a1.value, r: title.r.value, lane: scene.lane }, wedge ? 12 : 10.5, wedge ? 650 : 600, color, title.show.value * (1 - back * state.dim.value), wedge ? 0.3 : 0.1);
+    draw(scene.id, scene.text, null, { a0: title.a0.value, a1: title.a1.value, r: title.r.value, lane: scene.lane }, wedge ? 12 : 9.75, wedge ? 650 : 600, color, title.show.value * (1 - back * state.dim.value) * (1 - title.yields.value), wedge ? 0.3 : 0.1);
   }
   const reached = new Set<string>();
-  for (const tie of state.ties.values()) if (!tie.gone) reached.add(state.bodies.get(tie.tie.far)?.scene.cell ?? tie.tie.far);
+  for (const cell of state.cells.values()) if (cell.reach.target > 0) reached.add(cell.id);
   for (const cell of state.cells.values()) {
     if (!cell.scene.named) continue;
     const back = 1 - cell.light.value;
@@ -391,12 +597,13 @@ function paintTitles(frame: Frame, state: WheelState): void {
       cell.id,
       cell.scene.title,
       cell.scene.count,
-      { a0: cell.a0.value, a1: cell.a1.value, r: cell.r1.value - TITLE_BAND / 2 - 1, lane: TITLE_BAND },
+      { a0: cell.a0.value, a1: cell.a1.value, r: cell.r1.value - TITLE_INSET, lane: TITLE_BAND },
       10.5,
       650,
       color,
       cell.show.value * lerp(1, 0.5, back * (1 - lit)),
       0,
+      cell.name.value,
     );
   }
   ctx.globalAlpha = 1;
@@ -408,7 +615,7 @@ function paintRimText(frame: Frame, text: string, show: number): void {
   for (const mid of [-Math.PI / 2, Math.PI / 2]) {
     const at = { x, y, r: RIM * s, mid, size, weight: 700, family: palette.font, spacing: 0.4 };
     ctx.globalAlpha = show;
-    arcText(ctx, ratio, text, { ...at, color: rgb(palette.ground), halo: 9 });
+    arcText(ctx, ratio, text, { ...at, color: rgb(palette.ground), halo: 8 });
     arcText(ctx, ratio, text, { ...at, color: rgb(mixed(palette.voters, palette.ink, 0.45)) });
   }
   ctx.globalAlpha = 1;
@@ -444,6 +651,31 @@ function paintCore({ ctx, x, y, s, ratio, palette }: Frame, text: CoreText, show
   ctx.font = `450 ${size * 0.78}px ${palette.font}`;
   ctx.fillText(text.sub, x, y + size * 0.62);
   ctx.globalAlpha = 1;
+}
+
+/** Where a body is across its cell, from -0.5 at the inner edge to 0.5 at the outer, in steps. */
+function depthOf(state: WheelState, { scene, r }: Body): number {
+  const cell = state.cells.get(scene.cell);
+  if (!cell) return 0;
+  const t = (r.value - cell.r0.value) / (cell.r1.value - cell.r0.value || 1);
+  return Math.round(clamp01(t) * 8) / 8 - 0.5;
+}
+
+/** A soft light behind a body the pick is tied to, so the far ends are the first thing seen. */
+function paintGlow({ ctx, ratio, palette }: Frame, mark: Mark, few: number): void {
+  const lit = clamp01(mark.light.value - 1) * (1 - mark.pick.value) * few;
+  if (lit < 0.02 || mark.ps < 0.5) return;
+  const color = mark.kind === "seat" ? seatColor(mark.scene.color, mark, palette) : palette.branch[mark.scene.branch];
+  const r = mark.ps + 9;
+  const glow = ctx.createRadialGradient(mark.px, mark.py, mark.ps * 0.5, mark.px, mark.py, r);
+  glow.addColorStop(0, rgba(color, 0.7));
+  glow.addColorStop(1, rgba(color, 0));
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  ctx.globalAlpha = lit * (palette.dark ? 1 : 0.45);
+  ctx.fillStyle = glow;
+  ctx.beginPath();
+  ctx.arc(mark.px, mark.py, r, 0, Math.PI * 2);
+  ctx.fill();
 }
 
 /** The magnifier: how far it reaches, and how much it opens the smallest shapes, in CSS pixels. */
@@ -488,13 +720,9 @@ export function paintWheel(frame: Frame, state: WheelState, text: CoreText, show
   ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
   ctx.clearRect(0, 0, width, height);
   paintRim(frame, state, show);
-  paintRimText(frame, text.voters, show);
-  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-  paintPlates(frame, state);
-  paintTitles(frame, state);
-
-  // Where every mark is in this frame; off-screen ones keep their place but are not drawn.
+  const plates = platesOf(frame, state);
   const front: Mark[] = [];
+  // Where every mark is in this frame; off-screen ones keep their place but are not drawn.
   const visible = (mark: Mark) => mark.px > -30 && mark.py > -30 && mark.px < width + 30 && mark.py < height + 30;
   for (const map of [state.bodies, state.seats] as const) {
     for (const mark of map.values()) {
@@ -503,21 +731,30 @@ export function paintWheel(frame: Frame, state: WheelState, text: CoreText, show
       mark.py = mark.by = y + Math.sin(mark.a.value) * r;
       const chair = mark.kind === "seat" && mark.scene.chair ? 1.12 : 1;
       mark.ps = mark.size.value * s * chair * clamp01(mark.show.value) * (1 + 0.22 * mark.hover.value + 0.25 * mark.pick.value);
+      if (visible(mark)) magnify(mark, state, frame);
+    }
+  }
+  const strands = strandsOf(frame, state);
+  paintPlates(frame, state, plates, () => paintStrands(frame, strands));
+  paintLight(frame, show);
+  paintOnPlates(frame, state, plates, strands);
+  paintRimText(frame, text.voters, show);
+  paintTitles(frame, state);
+
+  for (const map of [state.bodies, state.seats] as const) {
+    for (const mark of map.values()) {
       if (!visible(mark)) continue;
-      magnify(mark, state, frame);
       if (mark.light.value > 1.02 || mark.pick.value > 0.02 || mark.hover.value > 0.02) front.push(mark);
-      else if (mark.kind === "body") paintBody(frame, mark, state.past.value);
+      else if (mark.kind === "body") paintBody(frame, mark, state.past.value, depthOf(state, mark));
       else paintSeat(frame, mark);
     }
   }
-  let count = 0;
-  for (const tie of state.ties.values()) if (!tie.gone) count += 1;
-  const many = lerp(0.95, 0.42, smooth(8, 45, count));
-  const ties = [...state.ties.values()].sort((a, b) => a.light.value - b.light.value);
-  for (const tie of ties) paintTie(frame, state, tie, many);
+  paintEnds(frame, state, strands);
+  const few = 1 - smooth(12, 60, state.focus.ties.length);
+  for (const mark of front) paintGlow(frame, mark, few);
   for (const mark of front) {
     paintHalo(frame, mark);
-    if (mark.kind === "body") paintBody(frame, mark, state.past.value);
+    if (mark.kind === "body") paintBody(frame, mark, state.past.value, depthOf(state, mark));
     else paintSeat(frame, mark);
   }
   paintCore(frame, text, show);

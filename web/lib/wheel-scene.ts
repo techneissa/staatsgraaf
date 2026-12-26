@@ -63,6 +63,8 @@ export type SceneCell = {
   a1: number;
   /** Named along its outer edge; a cell that is a whole group is named by the group. */
   named: boolean;
+  /** How far the name stands from the middle of the cell, to make room for the name of its group. */
+  nameAt: number;
   hall: boolean;
   /** The head of the family, whose bodies come out of it and go back into it. */
   head: string | null;
@@ -104,6 +106,44 @@ function inside(cell: WheelCell, headBand: number): WheelCell {
   return { ...cell, r0, a0: cell.a0 + shift, a1: cell.a1 - shift };
 }
 
+/** The place a name's middle line has inside the outer edge of its cell. */
+export const TITLE_INSET = TITLE_BAND / 2 + 1.5;
+/** Room one letter takes along its circle, in wheel units, on a wheel of the size of its column: in a cell's name and in a group's. */
+const LETTER = 9;
+const GROUP_LETTER = 8.2;
+
+/**
+ * Where on its arc a group's name stands: where it is least beside the names
+ * of the cells next to its lane, and else near the middle.
+ */
+function freeArc(group: { a0: number; a1: number }, title: string, r: number, cells: SceneCell[]): { a0: number; a1: number } {
+  const half = (title.length * GROUP_LETTER) / r / 2 + 0.015;
+  const mid = (group.a0 + group.a1) / 2;
+  if (half * 2 >= group.a1 - group.a0) return { a0: group.a0, a1: group.a1 };
+  const names = cells
+    .filter((cell) => cell.named && Math.abs(cell.r1 - TITLE_INSET - r) < 26)
+    .flatMap((cell) => {
+      const at = cell.r1 - TITLE_INSET;
+      const text = `${cell.title} ${cell.count ?? ""}`;
+      const own = (text.length * LETTER) / at / 2;
+      // A cell too small for its name shows none.
+      return (cell.title.length * LETTER * 0.85) / at > cell.a1 - cell.a0 ? [] : [{ cell, a: (cell.a0 + cell.a1) / 2, half: own, spare: Math.max(0, (cell.a1 - cell.a0) / 2 - own - 0.045) }];
+    });
+  let best = { a: mid, cost: Infinity };
+  for (let a = group.a0 + half; a <= group.a1 - half; a += 0.01) {
+    let cost = Math.abs(a - mid) * 0.02;
+    for (const name of names) cost += Math.max(0, half + name.half + 0.02 - name.spare - Math.abs(turnTo(name.a, a)));
+    if (cost < best.cost) best = { a, cost };
+  }
+  // A name beside it steps aside in its own cell, as far as there is room.
+  for (const { cell, a, half: own, spare } of names) {
+    const turn = turnTo(best.a, a);
+    const short = half + own + 0.02 - Math.abs(turn);
+    if (short > 0) cell.nameAt = Math.sign(turn || 1) * Math.min(spare, short);
+  }
+  return { a0: best.a - half, a1: best.a + half };
+}
+
 export function buildScene(
   model: WheelModel,
   bundle: Pick<GraphBundle, "chamberShapes" | "asOf">,
@@ -138,6 +178,7 @@ export function buildScene(
       a0: cell.a0,
       a1: cell.a1,
       named,
+      nameAt: 0,
       hall: shape !== null,
       head: cell.head?.id ?? null,
     });
@@ -208,9 +249,8 @@ export function buildScene(
     // One name for one thing: a wedge that is one group carries its name, and so does a cell that is named inside.
     const alone = group.cells.length === 1 && (group.r1 < lanes.inner.r || model.wedges.some((wedge) => wedge.a0 === group.a0 && wedge.a1 === group.a1 && group.r1 - group.r0 > lanes.wedge.r / 2));
     if (alone || model.cells.some((cell) => cell.group === group.id && group.cells.length > 1 && cell.title === group.title)) continue;
-    // Where a cell inside the lane has its own name at its middle, the group's name takes the first half of the arc.
-    const beside = group.label === "inner" && group.r0 > lanes.inner.r;
-    titles.push({ id: `group:${group.id}`, text: group.title, branch: group.branch, a0: group.a0, a1: beside ? (group.a0 + group.a1) / 2 : group.a1, ...(group.label === "inner" ? lanes.inner : lanes.outer) });
+    const lane = group.label === "inner" ? lanes.inner : lanes.outer;
+    titles.push({ id: `group:${group.id}`, text: group.title, branch: group.branch, ...freeArc(group, group.title, lane.r, cells), ...lane });
   }
 
   return { past: bundle.asOf !== undefined, bodies, seats, cells, titles, spots, drawn, body: new Map(bodies.map((body) => [body.id, body])), cell: new Map(cells.map((cell) => [cell.id, cell])) };

@@ -23,12 +23,32 @@ export type FocusTie = {
   other: string;
   own: string;
   outgoing: boolean;
-  /** Many ties of this kind run to the same cell: they go there as one stream. */
+  /** One of several ties of this kind to the same cell: they are one ribbon, and lit shapes. */
   gathered: boolean;
   /** On a past date: nothing dated says that it held. */
   unknown?: boolean;
   /** It grows once this tie has arrived: the steps of a route. */
   after?: string | null;
+};
+
+/**
+ * What is drawn for the ties: one ribbon for a single tie, or for all ties of
+ * one kind to one cell. Several ties inside the pick's own cell have none: the
+ * bodies stand beside each other and light up.
+ */
+export type Ribbon = {
+  key: string;
+  type: WheelLinkType;
+  /** It points away from `near`. */
+  outgoing: boolean;
+  near: string;
+  /** The body at the other end, or the cell the bodies are in. */
+  far: string;
+  /** Both ends lie in one cell: a short line there. */
+  inside: boolean;
+  ties: FocusTie[];
+  unknown: boolean;
+  after: string | null;
 };
 
 export type WheelFocus = {
@@ -39,6 +59,7 @@ export type WheelFocus = {
   /** What `self` picks: a body or person id. */
   id: string | null;
   ties: FocusTie[];
+  ribbons: Ribbon[];
   /** Cells the pick stands for as a whole (a sector, a family). */
   cells: ReadonlySet<string>;
   /** The open family: its bodies stay as they are. */
@@ -49,10 +70,10 @@ export type WheelFocus = {
   dim: boolean;
 };
 
-export const NO_FOCUS: WheelFocus = { self: null, id: null, ties: [], cells: new Set(), family: null, bright: new Map(), dim: false };
+export const NO_FOCUS: WheelFocus = { self: null, id: null, ties: [], ribbons: [], cells: new Set(), family: null, bright: new Map(), dim: false };
 
-/** This many ties of one kind into one cell run together. */
-const GATHER = 5;
+/** This many ties of one kind into one cell are one ribbon. */
+const GATHER = 2;
 
 /** The place a person is drawn from: the hall they were picked in, else their own seat, else their first place. */
 export function spotOf(scene: WheelScene, person: string, hall: string | null): SceneSeat | null {
@@ -63,6 +84,24 @@ export function spotOf(scene: WheelScene, person: string, hall: string | null): 
 
 export function tieKey(a: string, b: string, type: string): string {
   return a < b ? `${a}|${b}|${type}` : `${b}|${a}|${type}`;
+}
+
+const cellOf = (scene: WheelScene, id: string) => scene.body.get(id)?.cell ?? (id.includes("#") ? id.slice(0, id.indexOf("#")) : id);
+
+export function ribbonsOf(scene: WheelScene, ties: readonly FocusTie[]): Ribbon[] {
+  const ribbons = new Map<string, Ribbon>();
+  for (const tie of ties) {
+    const cell = cellOf(scene, tie.far);
+    const inside = cell === cellOf(scene, tie.near);
+    if (tie.gathered && inside) continue;
+    const key = tie.gathered ? `${tie.near}|${cell}|${tie.type}|${tie.outgoing}` : tie.key;
+    const known = ribbons.get(key);
+    if (known) {
+      known.ties.push(tie);
+      known.unknown &&= Boolean(tie.unknown);
+    } else ribbons.set(key, { key, type: tie.type, outgoing: tie.outgoing, near: tie.near, far: tie.gathered ? cell : tie.far, inside, ties: [tie], unknown: Boolean(tie.unknown), after: tie.after ?? null });
+  }
+  return [...ribbons.values()];
 }
 
 export function buildFocus({
@@ -111,7 +150,7 @@ export function buildFocus({
     const spot = drawn.has(link.other) || link.other === WHEEL_VOTERS ? null : spotOf(scene, link.other, null);
     const far = spot ? spot.id : link.other;
     if (!spot && link.other !== WHEEL_VOTERS && !drawn.has(link.other)) return [];
-    const group = `${spot?.hall ?? scene.body.get(far)?.cell ?? far}|${link.type}|${link.outgoing}`;
+    const group = `${cellOf(scene, far)}|${link.type}|${link.outgoing}`;
     perCell.set(group, (perCell.get(group) ?? 0) + 1);
     return [{ link, far, group }];
   });
@@ -130,7 +169,9 @@ export function buildFocus({
   }));
 
   const cells = new Set<string>();
-  for (const cell of scene.cells) if (picked && (cell.pick?.id === picked || cell.id === picked)) cells.add(cell.id);
+  // A picked chamber is its hall; the commissies beneath it light up as what they are, its ties.
+  if (picked && scene.cell.has(picked)) cells.add(picked);
+  else for (const cell of scene.cells) if (picked && cell.pick?.id === picked) cells.add(cell.id);
 
   const bright = new Map<string, Set<string>>();
   const block =
@@ -149,5 +190,5 @@ export function buildFocus({
     }
   }
 
-  return { self, id, ties, cells, family: family && model.familyOf[family] ? family : null, bright, dim: self !== null };
+  return { self, id, ties, ribbons: ribbonsOf(scene, ties), cells, family: family && model.familyOf[family] ? family : null, bright, dim: self !== null };
 }

@@ -71,6 +71,9 @@ function stripOf(ctx: CanvasRenderingContext2D, ratio: number, letters: readonly
   return strip;
 }
 
+/** Which way text at an angle runs so that it reads upright: clockwise in the upper half, back in the lower. */
+export const readsAt = (mid: number): 1 | -1 => (Math.sin(mid) > 0.12 ? -1 : 1);
+
 /**
  * `text` along a circle, centred on the angle `mid`, its middle line on
  * radius `r` (all in CSS pixels). In the lower half it runs the other way, so
@@ -81,9 +84,8 @@ export function arcText(
   ctx: CanvasRenderingContext2D,
   ratio: number,
   text: string,
-  { x, y, r, mid, size, weight, family, color, spacing = 0, halo = 0 }: { x: number; y: number; r: number; mid: number; size: number; weight: number; family: string; color: string; spacing?: number; halo?: number },
+  { x, y, r, mid, size, weight, family, color, spacing = 0, halo = 0, way = readsAt(mid) }: { x: number; y: number; r: number; mid: number; size: number; weight: number; family: string; color: string; spacing?: number; halo?: number; way?: 1 | -1 },
 ): void {
-  const way = Math.sin(mid) > 0.12 ? -1 : 1;
   const letters = [...text];
   const total = textWidth(ctx, text, weight, family) * size + spacing * (letters.length - 1);
   const { image, slots, scale } = stripOf(ctx, ratio, letters, size, weight, family, color, halo);
