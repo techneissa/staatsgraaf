@@ -47,6 +47,14 @@ export function validAsOf(value: string | null | undefined, today: string): valu
   return typeof value === "string" && isCalendarDay(value) && value >= EARLIEST_AS_OF && value <= today;
 }
 
+/**
+ * The "as of" date a picked or shared value stands for: a past day, or null.
+ * Today is the same as no date, so it shows no date state and leaves the link.
+ */
+export function asOfFrom(value: string | null | undefined, today: string): string | null {
+  return validAsOf(value, today) && value < today ? value : null;
+}
+
 /** The URL form of a selection, or null for one that has no stable name. */
 export function serializeSelection(selection: Selection | null): string | null {
   if (selection === null) return null;
@@ -114,8 +122,8 @@ export function parseCanvasUrl(search: string, knownLayers: readonly string[], t
     // Every layer off is not a view; an unknown-only list is a typo. Both are ignored.
     if (named.length > 0 && shown.length > 0) result.shownLayers = shown;
   }
-  const date = params.get(URL_PARAMS.date);
-  if (validAsOf(date, today)) result.asOf = date;
+  const date = asOfFrom(params.get(URL_PARAMS.date), today);
+  if (date !== null) result.asOf = date;
   const sel = parseSelection(params.get(URL_PARAMS.sel));
   if (sel) result.sel = sel;
   return result;
@@ -139,7 +147,8 @@ export function applyCanvasState(search: string, state: CanvasUrlState, knownLay
 }
 
 function queryOf(params: URLSearchParams): string {
-  const text = params.toString().replace(/%3A/gi, ":").replace(/%2C/gi, ",").replace(/%23/g, "#");
+  // ":" and "," read better unescaped. "#" stays escaped: unescaped, it cuts off everything after it, the date included.
+  const text = params.toString().replace(/%3A/gi, ":").replace(/%2C/gi, ",");
   return text === "" ? "" : `?${text}`;
 }
 

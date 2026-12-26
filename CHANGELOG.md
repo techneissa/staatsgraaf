@@ -4,6 +4,16 @@ All notable changes to Staatsgraaf are recorded here. The format follows Keep a 
 
 ## [Unreleased]
 
+### Changed (26-12-2026, the "as of" date)
+
+- Picking a past date shows that day as the dataset knows it, in the graph, the Connections view and the details panel: the cabinet, the fracties in both Kamers, office holders and Kamer members on record, and which bodies existed. Bodies keep their place on the wheel.
+- What has no date is not presented as known. On a past date a body on record is drawn solid; one without a founding date is a pale open shape, and a tie without a start date is faint. A seat whose member is not on record stays empty in the colour of the last election's fractie, and is not called vacant. When a fractie split and the data cannot say which seats it changed, the other empty seats are of an unknown fractie.
+- While a past date is shown, one short line under the date button names the cabinet of that day and goes back to today; what the shapes and empty seats mean is behind an (i), as is the same note in the details panel.
+- On a narrow phone the Graph and Connections buttons show their icons and the Legend button an icon, so the date button fits on the same row.
+- The date control offers a free date, the cabinets since 1945 and the Tweede Kamer elections, works by keyboard and on a phone, and goes back to today in one step. Today's date counts as no date, and the note in the corner of the graph is gone.
+- A shared link with a picked fractie no longer loses everything after the fractie, the date included.
+- The past-date records (`history.json`) load only when a date is picked.
+
 ### Fixed (26-12-2026, outdated names)
 
 - Ministry names in ten descriptions follow the departments of 23-02-2026 and earlier renames. Dienst Terugkeer en Vertrek: Asiel en Migratie, now Justitie en Veiligheid. Staatstoezicht op de Mijnen and COVA: Klimaat en Groene Groei, now Economische Zaken en Klimaat. DICTU, RVO, RDI and NFIA: Economische Zaken, now Economische Zaken en Klimaat. Stichting Halt: Veiligheid en Justitie, now Justitie en Veiligheid. Rendac and NAK: Landbouw, Natuur en Voedselkwaliteit, now Landbouw, Visserij, Voedselzekerheid en Natuur. Source: Register van Overheidsorganisaties, 25-12-2026.

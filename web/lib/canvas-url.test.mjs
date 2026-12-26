@@ -102,3 +102,15 @@ test("a layer left off is the short form, a few left on is the long one", () => 
   assert.equal(parseCanvasUrl("?layer=-a,-b,-c,-d,-e", many, today).shownLayers, undefined);
   assert.equal(applyCanvasState("", { view: "graph", shownLayers: ["a", "b", "c", "d"], asOf: null, sel: null }, many), "?layer=-e");
 });
+
+test("today's date is no date, also from a shared link", () => {
+  assert.equal(parseCanvasUrl("?date=2026-09-24", [], "2026-09-24").asOf, undefined);
+  assert.equal(parseCanvasUrl("?date=2026-09-23", [], "2026-09-24").asOf, "2026-09-23");
+});
+
+test("a shared link with a picked fractie keeps the date", () => {
+  const sel = { kind: "fractie", chamberId: "org:tweede-kamer", index: 2, surface: "graph" };
+  const search = applyCanvasState("", { view: "graph", shownLayers: null, asOf: "2025-10-01", sel }, []);
+  const read = parseCanvasUrl(new URL(`https://example.org/${search}`).search, [], "2026-09-24");
+  assert.deepEqual([read.sel, read.asOf], [sel, "2025-10-01"]);
+});

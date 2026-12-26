@@ -95,6 +95,19 @@ export const PANELS_DICT = {
   positions: { nl: "Posities", en: "Positions" },
   changes: { nl: "Recente wijzigingen", en: "Recent Changes" },
 
+  // A pick on a past date.
+  onDate: { nl: "Stand op {date}", en: "As of {date}" },
+  onDateTip: { nl: "Over de namen op deze datum", en: "About the names on this date" },
+  onDateAbsent: { nl: "Bestond op deze dag niet.", en: "Did not exist on this day." },
+  onDateUnknown: { nl: "Oprichtingsdatum niet vastgelegd.", en: "No founding date on record." },
+  onDateHolders: {
+    nl: "Alleen wat voor deze dag vastligt: een ontbrekende naam is geen vacature.",
+    en: "Only what is on record for this day: a missing name is not a vacancy.",
+  },
+  onDateUndated1: { nl: "1 huidig ambt heeft geen begindatum en ontbreekt.", en: "1 current post has no start date and is left out." },
+  onDateUndated: { nl: "{n} huidige ambten hebben geen begindatum en ontbreken.", en: "{n} current posts have no start date and are left out." },
+  relationUndated: { nl: "zonder datum", en: "no date" },
+
   // Default view.
   defaultInTheNews: { nl: "Meest in het nieuws", en: "Most in the news" },
   defaultInTheNewsWindow: { nl: "Laatste {n} dagen", en: "Last {n} days" },
