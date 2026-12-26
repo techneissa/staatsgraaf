@@ -354,10 +354,9 @@ function paintTitles(frame: Frame, state: WheelState): void {
     const fits = smooth(least * 0.96, least, size) * alpha;
     if (size >= least) state.readable.add(id);
     if (fits < 0.01) return;
-    ctx.fillStyle = rgb(color);
     ctx.globalAlpha = fits;
     const mid = (a0 + a1) / 2;
-    const at = { x, y, r: r * s, weight, family: palette.font, size };
+    const at = { x, y, r: r * s, weight, family: palette.font, size, color: rgb(color) };
     if (count === null) return arcText(ctx, ratio, text, { ...at, mid, spacing });
     // The number joins in when there is room for it, and the name makes way.
     const tail = ` ${count}`;
@@ -382,7 +381,7 @@ function paintTitles(frame: Frame, state: WheelState): void {
     if (!cell.scene.named) continue;
     const back = 1 - cell.light.value;
     const lit = Math.max(cell.pick.value, cell.hover.value, reached.has(cell.id) ? back : 0);
-    const color = mixed(palette.branch[cell.scene.branch], palette.ink, 0.2 + 0.7 * lit);
+    const color = mixed(palette.branch[cell.scene.branch], palette.ink, 0.2 + 0.7 * (Math.round(lit * 6) / 6));
     draw(
       cell.id,
       cell.scene.title,
@@ -401,14 +400,11 @@ function paintTitles(frame: Frame, state: WheelState): void {
 function paintRimText(frame: Frame, text: string, show: number): void {
   const { ctx, x, y, s, ratio, palette } = frame;
   const size = 11;
-  ctx.lineJoin = "round";
   for (const mid of [-Math.PI / 2, Math.PI / 2]) {
     const at = { x, y, r: RIM * s, mid, size, weight: 700, family: palette.font, spacing: 0.4 };
     ctx.globalAlpha = show;
-    ctx.strokeStyle = rgb(palette.ground);
-    arcText(ctx, ratio, text, { ...at, halo: 9 });
-    ctx.fillStyle = rgb(mixed(palette.voters, palette.ink, 0.45));
-    arcText(ctx, ratio, text, at);
+    arcText(ctx, ratio, text, { ...at, color: rgb(palette.ground), halo: 9 });
+    arcText(ctx, ratio, text, { ...at, color: rgb(mixed(palette.voters, palette.ink, 0.45)) });
   }
   ctx.globalAlpha = 1;
 }
@@ -431,7 +427,7 @@ function paintCore({ ctx, x, y, s, ratio, palette }: Frame, text: CoreText, show
   ctx.strokeStyle = rgba(palette.voters, 0.75);
   ctx.lineWidth = 1.4;
   ctx.stroke();
-  const size = Math.min(17, (r * 1.62) / textWidth(ctx, text.title, 750, palette.font));
+  const size = Math.round(Math.min(17, (r * 1.62) / textWidth(ctx, text.title, 750, palette.font)) * 4) / 4;
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
   const sub = smooth(6.5, 7.5, size);

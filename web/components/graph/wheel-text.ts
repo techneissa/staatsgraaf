@@ -4,7 +4,6 @@
  * the size they are used at (system fonts space small type wider).
  */
 const REFERENCE = 12;
-const TURN_STEP = 0.02;
 const widths = new Map<string, Map<string, number>>();
 
 /** Width of `text` at 1 px of type, from the sum of its letters. */
@@ -29,42 +28,78 @@ function letterWidth(ctx: CanvasRenderingContext2D, letter: string, weight: numb
   return width;
 }
 
+type Strip = { image: HTMLCanvasElement; /** The middle of each letter in the image, and its half width there. */ slots: { x: number; half: number }[]; scale: number };
+const strips = new Map<string, Strip>();
+/** Letters are drawn at twice their size, so they stay sharp when they are turned. */
+const OVERSAMPLE = 2;
+const MAX_STRIPS = 500;
+
+/**
+ * The letters of one text side by side in a picture of their own, drawn once.
+ * A browser draws a letter anew for every angle it is turned to, and in a zoom
+ * every angle is new in every frame; turning a picture costs next to nothing.
+ */
+function stripOf(ctx: CanvasRenderingContext2D, ratio: number, letters: readonly string[], size: number, weight: number, family: string, color: string, halo: number): Strip {
+  const key = `${letters.join("")}|${size}|${weight}|${color}|${halo}|${ratio}|${family}`;
+  const known = strips.get(key);
+  if (known) return known;
+  if (strips.size >= MAX_STRIPS) strips.clear();
+  const scale = ratio * OVERSAMPLE;
+  const air = size * 0.3 + halo;
+  let at = 0;
+  const slots = letters.map((letter) => {
+    const half = letterWidth(ctx, letter, weight, family) * size / 2 + air;
+    at += half * 2;
+    return { x: (at - half) * scale, half: half * scale };
+  });
+  const image = document.createElement("canvas");
+  image.width = Math.ceil(at * scale);
+  image.height = Math.ceil((size * 1.5 + halo * 2) * scale);
+  const pen = image.getContext("2d")!;
+  pen.font = `${weight} ${size * scale}px ${family}`;
+  pen.textAlign = "center";
+  pen.textBaseline = "middle";
+  pen.lineJoin = "round";
+  pen.fillStyle = pen.strokeStyle = color;
+  pen.lineWidth = halo * scale;
+  letters.forEach((letter, index) => {
+    if (halo > 0) pen.strokeText(letter, slots[index].x, image.height / 2);
+    else pen.fillText(letter, slots[index].x, image.height / 2);
+  });
+  const strip = { image, slots, scale };
+  strips.set(key, strip);
+  return strip;
+}
+
 /**
  * `text` along a circle, centred on the angle `mid`, its middle line on
  * radius `r` (all in CSS pixels). In the lower half it runs the other way, so
- * it reads upright. `ratio` is device pixels per CSS pixel.
+ * it reads upright. `ratio` is device pixels per CSS pixel; with a `halo` only
+ * the outline is drawn, that wide.
  */
 export function arcText(
   ctx: CanvasRenderingContext2D,
   ratio: number,
   text: string,
-  { x, y, r, mid, size, weight, family, spacing = 0, halo = 0 }: { x: number; y: number; r: number; mid: number; size: number; weight: number; family: string; spacing?: number; halo?: number },
+  { x, y, r, mid, size, weight, family, color, spacing = 0, halo = 0 }: { x: number; y: number; r: number; mid: number; size: number; weight: number; family: string; color: string; spacing?: number; halo?: number },
 ): void {
-  const lower = Math.sin(mid) > 0.12;
+  const way = Math.sin(mid) > 0.12 ? -1 : 1;
   const letters = [...text];
   const total = textWidth(ctx, text, weight, family) * size + spacing * (letters.length - 1);
-  const way = lower ? -1 : 1;
+  const { image, slots, scale } = stripOf(ctx, ratio, letters, size, weight, family, color, halo);
+  const height = image.height / scale;
   let at = mid - (way * total) / 2 / r;
-  ctx.font = `${weight} ${size}px ${family}`;
-  ctx.textAlign = "center";
-  ctx.textBaseline = "middle";
-  for (const letter of letters) {
+  letters.forEach((letter, index) => {
     const width = letterWidth(ctx, letter, weight, family) * size;
     const a = at + (way * width) / 2 / r;
-    // Turned in steps too small to see: the browser keeps a drawn letter per angle, and every angle new in every
-    // frame of a zoom is what makes text slow.
-    const turned = Math.round(a / TURN_STEP) * TURN_STEP;
-    const cos = Math.cos(turned);
-    const sin = Math.sin(turned);
+    const cos = Math.cos(a);
+    const sin = Math.sin(a);
     // The letter's up points outward in the upper half and inward in the lower half.
-    ctx.setTransform(-sin * way * ratio, cos * way * ratio, -cos * way * ratio, -sin * way * ratio, (x + Math.cos(a) * r) * ratio, (y + Math.sin(a) * r) * ratio);
-    if (halo > 0) {
-      ctx.lineWidth = halo;
-      ctx.strokeText(letter, 0, 0);
-    }
-    if (halo <= 0) ctx.fillText(letter, 0, 0);
+    ctx.setTransform(-sin * way * ratio, cos * way * ratio, -cos * way * ratio, -sin * way * ratio, (x + cos * r) * ratio, (y + sin * r) * ratio);
+    const slot = slots[index];
+    if (letter !== " ") ctx.drawImage(image, slot.x - slot.half, 0, slot.half * 2, image.height, -slot.half / scale, -height / 2, (slot.half * 2) / scale, height);
     at += (way * (width + spacing)) / r;
-  }
+  });
 }
 
 /** `text` in lines of at most `max` ems; a word longer than that keeps its own line. */

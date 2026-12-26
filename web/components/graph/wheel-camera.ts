@@ -126,9 +126,9 @@ export class WheelCamera {
     let moving = follow(this.cx, OMEGA.fit, dt, 0.05);
     moving = follow(this.cy, OMEGA.fit, dt, 0.05) || moving;
     moving = follow(this.fit, OMEGA.fit, dt, 0.0001) || moving;
-    moving = follow(this.k, this.omega, dt, 0.0003) || moving;
-    moving = follow(this.x, this.omega, dt, 0.03) || moving;
-    moving = follow(this.y, this.omega, dt, 0.03) || moving;
+    moving = follow(this.k, this.omega, dt, 0.0005) || moving;
+    moving = follow(this.x, this.omega, dt, 0.15) || moving;
+    moving = follow(this.y, this.omega, dt, 0.15) || moving;
     return moving;
   }
 }
