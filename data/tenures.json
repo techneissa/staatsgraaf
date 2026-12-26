@@ -133,16 +133,35 @@
     "position": "pos:burgemeester-alblasserdam",
     "seat": null,
     "start": "2023-03-30",
-    "end": null,
+    "end": "2026-12-26",
     "acting": false,
     "entryMode": "benoemd-bij-kb",
     "appointedBy": null,
     "predecessor": null,
+    "successor": "tenure:burgemeester-alblasserdam-van-rhee-oud-ammerveld",
+    "endReason": null,
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "tenure:burgemeester-alblasserdam-van-rhee-oud-ammerveld",
+    "person": "person:van-rhee-oud-ammerveld-alblasserdam",
+    "position": "pos:burgemeester-alblasserdam",
+    "seat": null,
+    "start": null,
+    "end": null,
+    "acting": true,
+    "entryMode": "waarnemend",
+    "appointedBy": null,
+    "predecessor": "tenure:burgemeester-alblasserdam",
     "successor": null,
     "endReason": null,
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -641,22 +660,41 @@
     }
   },
   {
+    "id": "tenure:burgemeester-bergeijk-franssen",
+    "person": "person:franssen-bergeijk",
+    "position": "pos:burgemeester-bergeijk",
+    "seat": null,
+    "start": null,
+    "end": null,
+    "acting": false,
+    "entryMode": "benoemd-bij-kb",
+    "appointedBy": null,
+    "predecessor": "tenure:burgemeester-bergeijk-w-j-g-delissen-van-tongerlo",
+    "successor": null,
+    "endReason": null,
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
+    }
+  },
+  {
     "id": "tenure:burgemeester-bergeijk-w-j-g-delissen-van-tongerlo",
     "person": "person:w-j-g-delissen-van-tongerlo",
     "position": "pos:burgemeester-bergeijk",
     "seat": null,
     "start": null,
-    "end": null,
+    "end": "2026-12-26",
     "acting": true,
     "entryMode": "waarnemend",
     "appointedBy": null,
     "predecessor": "tenure:burgemeester-bergeijk",
-    "successor": null,
+    "successor": "tenure:burgemeester-bergeijk-franssen",
     "endReason": null,
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     }
   },
   {
@@ -1577,16 +1615,35 @@
     "position": "pos:burgemeester-doetinchem",
     "seat": null,
     "start": "2017-05-18",
-    "end": null,
+    "end": "2026-12-26",
     "acting": false,
     "entryMode": "benoemd-bij-kb",
     "appointedBy": null,
     "predecessor": null,
+    "successor": "tenure:burgemeester-doetinchem-h-a-g-ronnes",
+    "endReason": null,
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "tenure:burgemeester-doetinchem-h-a-g-ronnes",
+    "person": "person:h-a-g-ronnes",
+    "position": "pos:burgemeester-doetinchem",
+    "seat": null,
+    "start": null,
+    "end": null,
+    "acting": true,
+    "entryMode": "waarnemend",
+    "appointedBy": null,
+    "predecessor": "tenure:burgemeester-doetinchem",
     "successor": null,
     "endReason": null,
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -5168,16 +5225,35 @@
     "position": "pos:burgemeester-roosendaal",
     "seat": null,
     "start": null,
-    "end": null,
+    "end": "2026-12-26",
     "acting": true,
     "entryMode": "waarnemend",
     "appointedBy": null,
     "predecessor": "tenure:burgemeester-roosendaal",
+    "successor": "tenure:burgemeester-roosendaal-m-buijs",
+    "endReason": null,
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "tenure:burgemeester-roosendaal-m-buijs",
+    "person": "person:mark-buijs",
+    "position": "pos:burgemeester-roosendaal",
+    "seat": null,
+    "start": null,
+    "end": null,
+    "acting": false,
+    "entryMode": "benoemd-bij-kb",
+    "appointedBy": null,
+    "predecessor": "tenure:burgemeester-roosendaal-h-j-a-van-merrienboer",
     "successor": null,
     "endReason": null,
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -5309,9 +5385,9 @@
     "successor": null,
     "endReason": null,
     "source": {
-      "source": "src:wiki-burgemeesters",
-      "retrieved": "2026-09-18",
-      "confidence": "medium"
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
     }
   },
   {
@@ -6270,16 +6346,35 @@
     "position": "pos:burgemeester-vlieland",
     "seat": null,
     "start": "2021-05-10",
-    "end": null,
+    "end": "2026-12-26",
     "acting": false,
     "entryMode": "benoemd-bij-kb",
     "appointedBy": null,
     "predecessor": null,
+    "successor": "tenure:burgemeester-vlieland-s-sytsma",
+    "endReason": null,
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "tenure:burgemeester-vlieland-s-sytsma",
+    "person": "person:s-sytsma",
+    "position": "pos:burgemeester-vlieland",
+    "seat": null,
+    "start": null,
+    "end": null,
+    "acting": true,
+    "entryMode": "waarnemend",
+    "appointedBy": null,
+    "predecessor": "tenure:burgemeester-vlieland",
     "successor": null,
     "endReason": null,
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -6707,16 +6802,35 @@
     "position": "pos:burgemeester-weststellingwerf",
     "seat": null,
     "start": "2025-05-07",
-    "end": null,
+    "end": "2026-12-26",
     "acting": true,
     "entryMode": "waarnemend",
     "appointedBy": null,
     "predecessor": null,
+    "successor": "tenure:burgemeester-weststellingwerf-m-schrier",
+    "endReason": null,
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "tenure:burgemeester-weststellingwerf-m-schrier",
+    "person": "person:michiel-schrier",
+    "position": "pos:burgemeester-weststellingwerf",
+    "seat": null,
+    "start": null,
+    "end": null,
+    "acting": false,
+    "entryMode": "benoemd-bij-kb",
+    "appointedBy": null,
+    "predecessor": "tenure:burgemeester-weststellingwerf",
     "successor": null,
     "endReason": null,
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -6935,16 +7049,35 @@
     "position": "pos:burgemeester-zaltbommel",
     "seat": null,
     "start": "2024-08-01",
-    "end": null,
+    "end": "2026-12-26",
     "acting": true,
     "entryMode": "waarnemend",
     "appointedBy": null,
     "predecessor": null,
+    "successor": "tenure:burgemeester-zaltbommel-s-j-f-van-der-graaf",
+    "endReason": null,
+    "source": {
+      "source": "src:koop-medewerkers-gemeenten",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "tenure:burgemeester-zaltbommel-s-j-f-van-der-graaf",
+    "person": "person:stieneke-van-der-graaf",
+    "position": "pos:burgemeester-zaltbommel",
+    "seat": null,
+    "start": null,
+    "end": null,
+    "acting": false,
+    "entryMode": "benoemd-bij-kb",
+    "appointedBy": null,
+    "predecessor": "tenure:burgemeester-zaltbommel",
     "successor": null,
     "endReason": null,
     "source": {
       "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -7614,16 +7747,35 @@
     "position": "pos:dijkgraaf-drents-overijsselse-delta",
     "seat": null,
     "start": "2020-08-01",
-    "end": null,
+    "end": "2026-12-26",
     "acting": false,
     "entryMode": "benoemd-bij-kb",
     "appointedBy": null,
     "predecessor": null,
+    "successor": "tenure:dijkgraaf-drents-overijsselse-delta-martijn-dadema",
+    "endReason": null,
+    "source": {
+      "source": "src:koop-medewerkers-waterschappen",
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
+    }
+  },
+  {
+    "id": "tenure:dijkgraaf-drents-overijsselse-delta-martijn-dadema",
+    "person": "person:martijn-dadema-drents-overijsselse-delta",
+    "position": "pos:dijkgraaf-drents-overijsselse-delta",
+    "seat": null,
+    "start": null,
+    "end": null,
+    "acting": false,
+    "entryMode": "benoemd-bij-kb",
+    "appointedBy": null,
+    "predecessor": "tenure:dijkgraaf-drents-overijsselse-delta",
     "successor": null,
     "endReason": null,
     "source": {
       "source": "src:koop-medewerkers-waterschappen",
-      "retrieved": "2026-10-06",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -8263,22 +8415,41 @@
     }
   },
   {
+    "id": "tenure:fvp-ek-fractievoorzitter-pvdd-drs-n-k-koffeman-20261201",
+    "person": "person:drs-n-k-koffeman",
+    "position": "pos:ek-fractievoorzitter-pvdd",
+    "seat": null,
+    "start": "2026-12-01",
+    "end": null,
+    "acting": false,
+    "entryMode": "gekozen",
+    "appointedBy": null,
+    "predecessor": "tenure:fvp-ek-fractievoorzitter-pvdd-prof-mr-p-nicolai-20251110",
+    "successor": null,
+    "endReason": null,
+    "source": {
+      "source": "src:ek-fractie-partij-voor-de-dieren",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
+    }
+  },
+  {
     "id": "tenure:fvp-ek-fractievoorzitter-pvdd-prof-mr-p-nicolai-20251110",
     "person": "person:prof-mr-p-nicolai",
     "position": "pos:ek-fractievoorzitter-pvdd",
     "seat": null,
     "start": "2025-11-10",
-    "end": null,
+    "end": "2026-11-30",
     "acting": false,
     "entryMode": "gekozen",
     "appointedBy": null,
     "predecessor": null,
-    "successor": null,
+    "successor": "tenure:fvp-ek-fractievoorzitter-pvdd-drs-n-k-koffeman-20261201",
     "endReason": null,
     "source": {
       "source": "src:ek-fractie-partij-voor-de-dieren",
-      "retrieved": "2026-09-25",
-      "confidence": "high"
+      "retrieved": "2026-12-26",
+      "confidence": "medium"
     }
   },
   {
@@ -8681,21 +8852,40 @@
     }
   },
   {
+    "id": "tenure:fvp-fractievoorzitter-fvd-lidewij-guinevere-de-vos-20261201",
+    "person": "person:lidewij-guinevere-de-vos",
+    "position": "pos:fractievoorzitter-fvd",
+    "seat": null,
+    "start": "2026-12-01",
+    "end": null,
+    "acting": false,
+    "entryMode": "gekozen",
+    "appointedBy": null,
+    "predecessor": "tenure:fvp-fractievoorzitter-fvd-roelof-jan-dekker-20260806",
+    "successor": null,
+    "endReason": null,
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
+    }
+  },
+  {
     "id": "tenure:fvp-fractievoorzitter-fvd-roelof-jan-dekker-20260806",
     "person": "person:roelof-jan-dekker",
     "position": "pos:fractievoorzitter-fvd",
     "seat": null,
     "start": "2026-08-06",
-    "end": null,
+    "end": "2026-11-30",
     "acting": false,
     "entryMode": "gekozen",
     "appointedBy": null,
     "predecessor": "tenure:fvp-fractievoorzitter-fvd-lidewij-guinevere-de-vos-20250904",
-    "successor": null,
+    "successor": "tenure:fvp-fractievoorzitter-fvd-lidewij-guinevere-de-vos-20261201",
     "endReason": null,
     "source": {
-      "source": "src:tk-odata-fractiezetelpersoon",
-      "retrieved": "2026-09-18",
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },

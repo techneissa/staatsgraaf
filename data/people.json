@@ -8919,6 +8919,21 @@
     ]
   },
   {
+    "id": "person:franssen-bergeijk",
+    "slug": "franssen-bergeijk",
+    "name": "Franssen",
+    "aliases": [
+      "Dhr. Franssen"
+    ],
+    "sources": [
+      {
+        "source": "src:koop-medewerkers-gemeenten",
+        "retrieved": "2026-12-26",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
     "id": "person:franzel-renkum",
     "slug": "franzel-renkum",
     "name": "Fränzel",
@@ -10017,6 +10032,21 @@
       {
         "source": "src:desc-om-nl-c02e88d4",
         "retrieved": "2026-10-01",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "person:h-a-g-ronnes",
+    "slug": "h-a-g-ronnes",
+    "name": "H.A.G. Ronnes",
+    "aliases": [
+      "Dhr. H.A.G. Ronnes"
+    ],
+    "sources": [
+      {
+        "source": "src:koop-medewerkers-gemeenten",
+        "retrieved": "2026-12-26",
         "confidence": "high"
       }
     ]
@@ -14643,6 +14673,11 @@
         "source": "src:desc-parlement-com-342041ec",
         "retrieved": "2026-10-01",
         "confidence": "high"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-12-26",
+        "confidence": "high"
       }
     ]
   },
@@ -18022,6 +18057,11 @@
         "source": "src:desc-parlement-com-d69db8af",
         "retrieved": "2026-10-01",
         "confidence": "high"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-12-26",
+        "confidence": "high"
       }
     ]
   },
@@ -18357,6 +18397,11 @@
         "source": "src:wikidata-marieke-teunissen",
         "retrieved": "2026-09-18",
         "confidence": "medium"
+      },
+      {
+        "source": "src:koop-medewerkers-gemeenten",
+        "retrieved": "2026-12-26",
+        "confidence": "high"
       }
     ]
   },
@@ -19165,6 +19210,11 @@
         "source": "src:commons-1c178a1a",
         "retrieved": "2026-09-18",
         "confidence": "high"
+      },
+      {
+        "source": "src:koop-medewerkers-gemeenten",
+        "retrieved": "2026-12-26",
+        "confidence": "high"
       }
     ]
   },
@@ -19674,6 +19724,19 @@
         "confidence": "high"
       }
     ]
+  },
+  {
+    "id": "person:martijn-dadema-drents-overijsselse-delta",
+    "slug": "martijn-dadema-drents-overijsselse-delta",
+    "name": "Martijn Dadema",
+    "sources": [
+      {
+        "source": "src:koop-medewerkers-waterschappen",
+        "retrieved": "2026-12-26",
+        "confidence": "high"
+      }
+    ],
+    "aliases": []
   },
   {
     "id": "person:martijn-derks",
@@ -25374,6 +25437,11 @@
         "source": "src:desc-nl-wikipedia-org-e1b8c740",
         "retrieved": "2026-10-01",
         "confidence": "medium"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-12-26",
+        "confidence": "high"
       }
     ]
   },
@@ -25957,6 +26025,21 @@
       {
         "source": "src:koop-medewerkers-gemeenten",
         "retrieved": "2026-10-06",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "person:s-sytsma",
+    "slug": "s-sytsma",
+    "name": "S. Sytsma",
+    "aliases": [
+      "Mw. S. Sytsma"
+    ],
+    "sources": [
+      {
+        "source": "src:koop-medewerkers-gemeenten",
+        "retrieved": "2026-12-26",
         "confidence": "high"
       }
     ]
@@ -27630,6 +27713,11 @@
         "source": "src:desc-nl-wikipedia-org-ee4dbfa4",
         "retrieved": "2026-10-01",
         "confidence": "medium"
+      },
+      {
+        "source": "src:tk-odata-fractiezetelpersonen-expand",
+        "retrieved": "2026-12-26",
+        "confidence": "high"
       }
     ]
   },
@@ -28558,6 +28646,21 @@
       {
         "source": "src:koop-medewerkers-gemeenten",
         "retrieved": "2026-11-05",
+        "confidence": "high"
+      }
+    ]
+  },
+  {
+    "id": "person:van-rhee-oud-ammerveld-alblasserdam",
+    "slug": "van-rhee-oud-ammerveld-alblasserdam",
+    "name": "van Rhee-Oud Ammerveld",
+    "aliases": [
+      "Mw. van Rhee-Oud Ammerveld"
+    ],
+    "sources": [
+      {
+        "source": "src:koop-medewerkers-gemeenten",
+        "retrieved": "2026-12-26",
         "confidence": "high"
       }
     ]

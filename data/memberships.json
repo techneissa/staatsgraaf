@@ -2176,10 +2176,24 @@
     "seatNumber": null,
     "fractie": "Groep Markuszower",
     "start": "2026-01-20",
+    "end": "2026-12-20",
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "membership:tweede-kamer-johanna-margaretha-maria-schilder-20261221",
+    "organization": "org:tweede-kamer",
+    "person": "person:johanna-margaretha-maria-schilder",
+    "seatNumber": null,
+    "fractie": "Groep Keijzer",
+    "start": "2026-12-21",
     "end": null,
     "source": {
-      "source": "src:tk-odata-fractiezetelpersonen",
-      "retrieved": "2026-09-17",
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -2440,12 +2454,12 @@
     "organization": "org:tweede-kamer",
     "person": "person:maria-cornelia-gezina-keijzer",
     "seatNumber": null,
-    "fractie": "Lid Keijzer",
+    "fractie": "Groep Keijzer",
     "start": "2026-02-24",
     "end": null,
     "source": {
-      "source": "src:tk-odata-fractiezetelpersonen",
-      "retrieved": "2026-09-17",
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
@@ -3016,10 +3030,24 @@
     "seatNumber": null,
     "fractie": "Groep Markuszower",
     "start": "2026-01-20",
+    "end": "2026-12-20",
+    "source": {
+      "source": "src:tk-odata-fractiezetelpersoon-gesloten",
+      "retrieved": "2026-12-26",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "membership:tweede-kamer-tamara-ten-hove-20261221",
+    "organization": "org:tweede-kamer",
+    "person": "person:tamara-ten-hove",
+    "seatNumber": null,
+    "fractie": "Groep Keijzer",
+    "start": "2026-12-21",
     "end": null,
     "source": {
-      "source": "src:tk-odata-fractiezetelpersonen",
-      "retrieved": "2026-09-17",
+      "source": "src:tk-odata-fractiezetelpersonen-expand",
+      "retrieved": "2026-12-26",
       "confidence": "high"
     }
   },
