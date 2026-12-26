@@ -25,11 +25,15 @@ export type FocusTie = {
   outgoing: boolean;
   /** Many ties of this kind run to the same cell: they go there as one stream. */
   gathered: boolean;
+  /** It grows once this tie has arrived: the steps of a route. */
+  after?: string | null;
 };
 
 export type WheelFocus = {
   /** The picked body, hall or seat, by scene id. */
   self: string | null;
+  /** The other end of a route. */
+  goal?: string | null;
   /** What `self` picks: a body or person id. */
   id: string | null;
   ties: FocusTie[];

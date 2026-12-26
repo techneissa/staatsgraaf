@@ -4,7 +4,7 @@ import { useCallback, useDeferredValue, useEffect, useLayoutEffect, useMemo, use
 import { useRouter } from "next/navigation";
 import { edgeAlive, type GraphBundle } from "@/lib/graph";
 import { formatDateIn } from "@/lib/format";
-import { ORG_SUBTYPE_LABELS_I18N, WHEEL_TIE_VERBS_I18N } from "@/lib/i18n/dict-graph";
+import { ORG_SUBTYPE_LABELS_I18N, WHEEL_TIE_VERBS_I18N, WHEEL_TIE_VERBS_MANY_I18N } from "@/lib/i18n/dict-graph";
 import { seatIndex } from "@/lib/seats";
 import { buildWheel, WHEEL_LANES, WHEEL_VOTERS } from "@/lib/wheel";
 import { tieFact } from "@/lib/wheel-fact";
@@ -19,10 +19,14 @@ import { GraphList } from "./graph-list";
 import { SeatLoupe } from "./seat-loupe";
 import { attachInput, type Tap } from "./wheel-input";
 import { WheelStage, type Hit } from "./wheel-stage";
+import { kindOf, WheelKinds } from "./wheel-kinds";
+import { WheelRow } from "./wheel-row";
 import { WheelTip, type WheelTipHandle } from "./wheel-tip";
 import { WheelZoom } from "./wheel-zoom";
 
 const NO_BRANCHES: ReadonlySet<string> = new Set();
+/** Provinciale Staten kiezen, and the Staten of a land adviseren. */
+const PLURAL_BODIES: ReadonlySet<string> = new Set(["provinciale-staten", "staten-land"]);
 
 /**
  * The wheel (lib/wheel.ts): the Grondwet in the centre, the national bodies in
@@ -116,8 +120,9 @@ export function GraphWheel({
     const near = tie.type === "elects" && tie.own === selectedPerson ? (scene.seats.find((seat) => seat.id === tie.near)?.hall ?? tie.own) : tie.own;
     const fact = tieFact(bundle, { near, other: tie.other, type: tie.type, outgoing: tie.outgoing }, scene.drawn);
     const name = (id: string) => byId.get(id)?.name ?? nameOf(id);
-    const voters = tie.outgoing ? false : tie.other === WHEEL_VOTERS;
-    const words = `${voters ? t("wheelVoters") : name(fact.from)} ${WHEEL_TIE_VERBS_I18N[voters ? "voters_elect" : tie.type][locale]} ${name(fact.to)}`;
+    const voters = (tie.outgoing ? tie.own : tie.other) === WHEEL_VOTERS;
+    const many = voters || PLURAL_BODIES.has(byId.get(fact.from)?.subtype ?? "");
+    const words = `${voters ? t("wheelVoters") : name(fact.from)} ${(many ? WHEEL_TIE_VERBS_MANY_I18N : WHEEL_TIE_VERBS_I18N)[tie.type][locale]} ${name(fact.to)}`;
     return fact.since ? `${words}, ${t("wheelSince", { date: formatDateIn(fact.since, locale, "short") })}` : words;
   };
 
@@ -161,8 +166,16 @@ export function GraphWheel({
     stageRef.current?.hold(tie?.key ?? null);
   };
   useEffect(() => setHeld(null), [focus]);
+  /** One kind of tie, kept or only pointed at. */
+  const [only, setOnly] = useState<string | null>(null);
+  useEffect(() => setOnly(null), [focus]);
+  const showKind = (kind: string | null) => stageRef.current?.setOnly(kind === null ? null : new Set(focus.ties.filter((tie) => kindOf(tie) === kind).map((tie) => tie.key)));
+  const rowOpen = focus.ties.length > 0;
+  const [rowHeight, setRowHeight] = useState(0);
+  useLayoutEffect(() => stageRef.current?.setRow(rowOpen ? rowHeight : 0), [rowOpen, rowHeight]);
+
   const stepTie = (delta: number) => {
-    const list = focus.ties;
+    const list = only === null ? focus.ties : focus.ties.filter((tie) => kindOf(tie) === only);
     if (list.length === 0) return;
     const at = held ? list.findIndex((tie) => tie.key === held.key) : -1;
     hold(list[at === -1 ? (delta > 0 ? 0 : list.length - 1) : (at + delta + list.length) % list.length]);
@@ -328,7 +341,18 @@ export function GraphWheel({
           onClose={clear}
         />
       ) : null}
-      <WheelZoom zoomed={zoomed} onZoom={(factor) => stageRef.current?.zoomBy(factor)} onFit={() => stageRef.current?.fit()} />
+      <WheelRow open={rowOpen} label={t("wheelRow")} onHeight={setRowHeight}>
+        <WheelKinds
+          ties={focus.ties}
+          only={only}
+          onPeek={(kind) => showKind(kind ?? only)}
+          onOnly={(kind) => {
+            setOnly(kind);
+            showKind(kind);
+          }}
+        />
+      </WheelRow>
+      <WheelZoom zoomed={zoomed} above={rowOpen ? rowHeight : 0} onZoom={(factor) => stageRef.current?.zoomBy(factor)} onFit={() => stageRef.current?.fit()} />
       <GraphList bundle={bundle} selectedId={selectedId} onSelect={(id) => (id ? pickBody(id) : clear())} hiddenBranches={hiddenBranches} />
     </div>
   );

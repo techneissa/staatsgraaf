@@ -294,7 +294,7 @@ function paintTie(frame: Frame, state: WheelState, tie: Tie, many: number): void
   const groupOf = (id: string) => state.cells.get(state.bodies.get(id)?.scene.cell ?? id)?.scene.group;
   const near = tie.tie.gathered && groupOf(tie.tie.near) === groupOf(tie.tie.far);
   // Many ties at once are each quieter, so a fan reads as one shape.
-  const alpha = (light > 1 ? lerp(many, 1, light - 1) : many * lerp(0.1, 1, light)) * Math.min(1, grown * 4) * (near && light <= 1 ? 0.7 : 1);
+  const alpha = (light > 1 ? lerp(many, 1, light - 1) : many * lerp(0.05, 1, light)) * Math.min(1, grown * 4) * (near && light <= 1 ? 0.7 : 1);
   const whole = [px(curve[0]), px(curve[3])];
   const ink = ctx.createLinearGradient(whole[0].x, whole[0].y, whole[1].x + 0.01, whole[1].y);
   const lift = Math.max(0, light - 1) * 0.35;
@@ -351,7 +351,7 @@ function paintTitles(frame: Frame, state: WheelState): void {
     // The smallest size that still reads, up to the size asked for, in the room there is.
     const size = Math.round(Math.min(base, (lane * s) / 1.05, (length - letters * spacing) / width) * 4) / 4;
     const least = Math.min(base, 8.6);
-    const fits = smooth(least * 0.9, least, size) * alpha;
+    const fits = smooth(least * 0.96, least, size) * alpha;
     if (size >= least) state.readable.add(id);
     if (fits < 0.01) return;
     ctx.fillStyle = rgb(color);
@@ -362,7 +362,7 @@ function paintTitles(frame: Frame, state: WheelState): void {
     // The number joins in when there is room for it, and the name makes way.
     const tail = ` ${count}`;
     const extra = textWidth(ctx, tail, 500, palette.font) * size;
-    const more = smooth(1, 1.12, length / (width * size + extra));
+    const more = smooth(1, 1.03, length / (width * size + extra));
     const way = Math.sin(mid) > 0.12 ? -1 : 1;
     arcText(ctx, ratio, text, { ...at, mid: mid - (way * extra * more) / 2 / (r * s), spacing });
     if (more < 0.02) return;

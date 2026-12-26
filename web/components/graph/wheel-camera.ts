@@ -41,11 +41,11 @@ export class WheelCamera {
     return this.k.target > 1.001;
   }
 
-  /** The column has a new box; `moved` is how far its corner went, so the wheel eases from where it was seen. */
-  resize(width: number, height: number, moved: { x: number; y: number }, still: boolean): void {
+  /** The column has a new box of which the lowest `inset` is not the wheel's; `moved` is how far its corner went, so the wheel eases from where it was seen. */
+  resize(width: number, height: number, inset: number, moved: { x: number; y: number }, still: boolean): void {
     this.cx.target = width / 2;
-    this.cy.target = height / 2;
-    this.fit.target = Math.max(0.05, Math.min(width, height) / (2 * this.view));
+    this.cy.target = (height - inset) / 2;
+    this.fit.target = Math.max(0.05, Math.min(width, height - inset) / (2 * this.view));
     if (!this.ready || still) {
       for (const state of [this.cx, this.cy, this.fit]) place(state, state.target);
       this.ready = true;

@@ -87,6 +87,8 @@ export class WheelState {
   readonly readable = new Set<string>();
   /** The tie the pointer or the keyboard is on. */
   followed: string | null = null;
+  /** The ties that count, when the reader asked for one kind; the others are set aside. */
+  only: ReadonlySet<string> | null = null;
 
   setScene(scene: WheelScene, now: number, still: boolean): void {
     const first = this.scene === null;
@@ -239,7 +241,7 @@ export class WheelState {
   aim(): void {
     const { focus } = this;
     for (const body of this.bodies.values()) {
-      const own = body.id === focus.self;
+      const own = body.id === focus.self || body.id === focus.goal;
       const kept = !focus.dim || own || (focus.family !== null && this.scene?.cell.get(body.scene.cell)?.head === focus.family) || focus.cells.has(body.scene.cell);
       body.light.target = own ? LIGHT.lit : kept ? LIGHT.rest : LIGHT.back;
       body.pick.target = own ? 1 : 0;
@@ -256,12 +258,12 @@ export class WheelState {
     this.dim.target = focus.dim ? 1 : 0;
     const group = this.scene?.cell.get(this.hoveredCell ?? "")?.group ?? null;
     for (const cell of this.cells.values()) {
-      cell.pick.target = focus.cells.has(cell.id) || focus.self === cell.id ? 1 : 0;
+      cell.pick.target = focus.cells.has(cell.id) || focus.self === cell.id || focus.goal === cell.id ? 1 : 0;
       // Hovering a part lights its whole group a little, so it reads as one body with its parts.
       cell.hover.target = this.hoveredCell === cell.id ? 1 : group !== null && cell.scene.group === group ? 0.35 : 0;
       cell.light.target = focus.dim ? LIGHT.back : LIGHT.rest;
     }
-    for (const tie of this.ties.values()) tie.light.target = this.followed === null ? 1 : this.followed === tie.key ? 2 : 0.35;
+    for (const tie of this.ties.values()) tie.light.target = this.only !== null && !this.only.has(tie.key) ? 0 : this.followed === null ? 1 : this.followed === tie.key ? 2 : 0.35;
     for (const tie of this.ties.values()) if (tie.gone) tie.light.target = 0;
   }
 
@@ -320,7 +322,9 @@ export class WheelState {
     let rim = 0;
     const reached = new Set<string>();
     for (const tie of this.ties.values()) {
-      if (now < tie.wake) moving = true;
+      const before = tie.tie.after ? this.ties.get(tie.tie.after) : undefined;
+      // A step of a route starts where the step before it arrives.
+      if (now < tie.wake || (before && !tie.gone && before.grow.value < 0.75)) moving = true;
       else go(tie.grow, tie.gone ? OMEGA.tieBack : OMEGA.tie);
       go(tie.light, OMEGA.hover);
       if (tie.gone && tie.grow.value < 0.01) this.ties.delete(tie.key);

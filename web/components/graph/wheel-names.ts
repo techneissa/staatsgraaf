@@ -50,14 +50,14 @@ export class WheelNames {
     const { focus } = state;
     const self = focus.self ? state.mark(focus.self) : undefined;
     // The head of a family is already named along its cell, which lights up with it.
-    if (self && !(self.kind === "body" && self.scene.rank === 2)) wanted.push({ mark: self, role: "self" });
+    for (const end of [self, focus.goal ? state.mark(focus.goal) : undefined]) if (end && !(end.kind === "body" && end.scene.rank === 2)) wanted.push({ mark: end, role: "self" });
     const far = focus.ties
-      .filter((tie) => state.followed === null || state.followed === tie.key)
+      .filter((tie) => (state.followed === null || state.followed === tie.key) && (state.only === null || state.only.has(tie.key)))
       .sort((a, b) => Number(a.gathered) - Number(b.gathered));
     let room = width < 480 ? 7 : 16;
     for (const tie of far) {
       const mark = state.mark(tie.far);
-      if (!mark || room <= 0) continue;
+      if (!mark || room <= 0 || wanted.some((entry) => entry.mark === mark)) continue;
       // A stream of many bodies is named by its cell until its bodies are large enough to carry names.
       if (tie.gathered && tie.key !== state.followed && spot(mark).r < NEAR_RADIUS) continue;
       wanted.push({ mark, role: "tied" });

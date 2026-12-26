@@ -23,6 +23,8 @@ export type StageEvents = {
 
 /** How long the names keep their places while the view moves. */
 const ARRANGE_MS = 120;
+/** A row of one line under the wheel, and some air. */
+const ROW_ROOM = 56;
 
 /** The view a reader left behind, for when they come back to the graph. */
 let remembered: { k: number; x: number; y: number } | null = null;
@@ -53,6 +55,7 @@ export class WheelStage {
   /** A tie held by the keyboard or a tap; the pointer on something else goes first. */
   private held: string | null = null;
   private arranged = 0;
+  private row = 0;
 
   constructor(
     private readonly canvas: HTMLCanvasElement,
@@ -101,10 +104,19 @@ export class WheelStage {
 
   setFocus(focus: WheelFocus): void {
     this.held = null;
+    this.state.only = null;
     this.state.followed = null;
     this.state.setFocus(focus, performance.now());
     this.names.dirty = true;
     this.look();
+    this.wake();
+  }
+
+  /** Only these ties, or all of them again. */
+  setOnly(keys: ReadonlySet<string> | null): void {
+    this.state.only = keys;
+    this.state.aim();
+    this.names.dirty = true;
     this.wake();
   }
 
@@ -121,6 +133,21 @@ export class WheelStage {
     if (this.width > 0) this.paint();
   }
 
+  /** The row under the wheel takes `height`, or nothing. */
+  setRow(height: number): void {
+    if (height === this.row) return;
+    this.row = height;
+    if (this.width === 0) return;
+    this.camera.resize(this.width, this.height, this.inset(), { x: 0, y: 0 }, this.still);
+    this.names.dirty = true;
+    this.wake();
+  }
+
+  /** Where the column is taller than the wheel, room for the row is always kept, so a pick moves nothing. */
+  private inset(): number {
+    return Math.max(this.row, Math.min(ROW_ROOM, Math.max(0, this.height - this.width)));
+  }
+
   resize(): void {
     const box = this.canvas.getBoundingClientRect();
     if (box.width < 1 || box.height < 1) return;
@@ -132,7 +159,7 @@ export class WheelStage {
     this.ratio = ratio;
     this.canvas.width = Math.round(box.width * ratio);
     this.canvas.height = Math.round(box.height * ratio);
-    this.camera.resize(box.width, box.height, moved, this.still);
+    this.camera.resize(box.width, box.height, this.inset(), moved, this.still);
     this.names.dirty = true;
     // Setting a canvas size empties it: draw before the browser shows it.
     this.paint();
@@ -214,7 +241,7 @@ export class WheelStage {
     let best: Tie | null = null;
     let least = reach;
     for (const tie of this.state.ties.values()) {
-      if (tie.gone || tie.grow.value < 0.9) continue;
+      if (tie.gone || tie.grow.value < 0.9 || (this.state.only !== null && !this.state.only.has(tie.key))) continue;
       const lead = tie.key === this.state.followed ? 1.5 : 0;
       for (let index = 1; index < tie.line.length; index += 1) {
         const a = tie.line[index - 1];
