@@ -1,52 +1,66 @@
 /**
- * The one motion primitive the canvas uses.
+ * The motion of the graph: one critically damped filter for every number that
+ * moves (a body's angle, a cell's edge, the zoom, a tie's length).
  *
- * Every animated quantity on the graph canvas is a scalar chasing a target
- * with a critically damped spring: the frame rotation, the zoom, the pan. Springs are used instead of timed tweens because
- * a spring has no schedule to cancel. Retargeting mid-flight is the normal
- * case here, and a spring handles it by carrying on from the current value and
- * velocity, which is why a reader can click through five bodies in a second
- * without the canvas stuttering or snapping back.
+ * It has no schedule to cancel. A new target in the middle of a move carries
+ * on from the present value and speed, so a reader can pick five bodies in a
+ * second without a jump. The step is the exact solution, not an integration,
+ * so the picture is the same at 60 and 120 frames a second and after a slow
+ * frame.
+ *
+ * Numbers that follow with the same `omega` keep their linear order: the
+ * filter's response is never negative, so every value on the way is a weighted
+ * mean of the targets it had. Bodies and the cell around them share one omega,
+ * so a body can not leave its cell or pass its neighbour, even when a move is
+ * interrupted.
  */
+export type Track = { value: number; velocity: number; target: number };
 
-export type SpringConfig = { stiffness: number; damping: number };
+/** Speeds in 1/s; a move is 90% done after about 3.9 / omega seconds. */
+export const OMEGA = {
+  /** Bodies, cells and halls taking a new place. */
+  layout: 11,
+  /** Light: a body fading back or lighting up. */
+  light: 16,
+  /** The answer to the pointer. */
+  hover: 30,
+  /** A tie growing from the picked body, and drawing back. */
+  tie: 9,
+  tieBack: 18,
+  /** The view: a wheel notch, a zoom to a body, a drag let go. */
+  zoom: 20,
+  travel: 7.5,
+  glide: 3.2,
+  /** The wheel taking the size of its column. */
+  fit: 14,
+} as const;
 
-/** Firm: settles in about 700 ms. */
-export const SPRING_FIRM: SpringConfig = { stiffness: 120, damping: 22 };
-/** Unpacking and folding: quick, settles in about 350 ms, so a run of clicks feels immediate. */
-export const SPRING_SNAPPY: SpringConfig = { stiffness: 380, damping: 39 };
-/** The turn of the canvas: unhurried, settles in about 1.1 s, still critically damped. */
-export const SPRING_TURN: SpringConfig = { stiffness: 55, damping: 15 };
-/** Zoom and pan: softer, so the ground moves slower than the figures on it. */
-export const SPRING_SOFT: SpringConfig = { stiffness: 80, damping: 18 };
-
-export type Spring = { value: number; velocity: number; target: number };
-
-export function spring(value: number): Spring {
+export function track(value: number): Track {
   return { value, velocity: 0, target: value };
 }
 
-/**
- * One integration step. `dt` is clamped, so a tab that returns after ten
- * seconds in the background resumes instead of launching the value into space.
- */
-export function stepSpring(state: Spring, dt: number, config: SpringConfig = SPRING_FIRM): void {
-  const step = Math.min(dt, 1 / 30);
-  const force = (state.target - state.value) * config.stiffness - state.velocity * config.damping;
-  state.velocity += force * step;
-  state.value += state.velocity * step;
-}
-
-/** True when the spring is close enough to its target to stop drawing. */
-export function settled(state: Spring, epsilon = 0.0015): boolean {
-  return Math.abs(state.target - state.value) < epsilon && Math.abs(state.velocity) < epsilon * 8;
-}
-
-/** Put a spring on its target with no residue. Used for reduced motion. */
-export function snap(state: Spring, target: number = state.target): void {
-  state.target = target;
-  state.value = target;
+/** Put a track on a value with no residue. */
+export function place(state: Track, value: number): void {
+  state.value = value;
+  state.target = value;
   state.velocity = 0;
+}
+
+/** One exact step toward the target; true while the value still moves by more than `epsilon`. */
+export function follow(state: Track, omega: number, dt: number, epsilon = 0.001): boolean {
+  const offset = state.value - state.target;
+  if (offset === 0 && state.velocity === 0) return false;
+  if (Math.abs(offset) < epsilon && Math.abs(state.velocity) < epsilon * omega) {
+    state.value = state.target;
+    state.velocity = 0;
+    // The last hair of the move still has to be drawn.
+    return true;
+  }
+  const slope = state.velocity + omega * offset;
+  const decay = Math.exp(-omega * dt);
+  state.value = state.target + (offset + slope * dt) * decay;
+  state.velocity = (state.velocity - omega * slope * dt) * decay;
+  return true;
 }
 
 /**

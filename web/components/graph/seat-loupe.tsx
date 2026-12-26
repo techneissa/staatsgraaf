@@ -1,6 +1,6 @@
 "use client";
 
-import { useLayoutEffect, useState, type RefObject } from "react";
+import { useState } from "react";
 import type { ChamberSeatEntry } from "@/lib/graph";
 import type { SeatPerson } from "@/lib/seats";
 import { avatarTint, initialsFor } from "@/lib/initials";
@@ -15,11 +15,10 @@ import { useT } from "@/components/i18n/use-t";
  * at, and the canvas never zooms by itself. The loupe is the zoom on demand:
  * it opens beside the fractie once the fractie or one of its members is
  * picked, and shows every seat as the face or initials of its member, in
- * surname order in rows as wide as the loupe. The wheel places it
- * in its top left corner, under the list of bodies.
+ * surname order in rows as wide as the loupe. It sits in the top left corner,
+ * under the list of bodies.
  */
 export function SeatLoupe({
-  loupeRef,
   chamberName,
   entry,
   total,
@@ -27,9 +26,7 @@ export function SeatLoupe({
   selectedPersonId,
   onPick,
   onClose,
-  onPlaced,
 }: {
-  loupeRef: RefObject<HTMLDivElement | null>;
   chamberName: string;
   entry: ChamberSeatEntry;
   total: number;
@@ -37,15 +34,10 @@ export function SeatLoupe({
   selectedPersonId: string | null;
   onPick: (personId: string) => void;
   onClose: () => void;
-  onPlaced: () => void;
 }) {
   const t = useT("power");
   const [hovered, setHovered] = useState<string | null>(null);
   const members = entry.members ?? [];
-  // Placed once it has a size; a new fractie changes the size.
-  useLayoutEffect(() => {
-    onPlaced();
-  }, [entry, onPlaced]);
 
   const shown = hovered ?? selectedPersonId;
   const shownName = shown ? people[shown]?.name ?? null : null;
@@ -53,10 +45,9 @@ export function SeatLoupe({
 
   return (
     <div
-      ref={loupeRef}
       role="group"
       aria-label={t("seatLoupeLabel", { label: entry.label, chamber: chamberName })}
-      className="absolute left-0 top-0 z-20 w-[min(22rem,calc(100%-1rem))] rounded-md border border-line bg-surface p-3 shadow-lg [--seat:2.25rem] pointer-coarse:[--seat:2.75rem]"
+      className="absolute left-3 top-15 z-20 w-[min(22rem,calc(100%-1.5rem))] rounded-md border border-line bg-surface p-3 shadow-lg [--seat:2.25rem] pointer-coarse:[--seat:2.75rem]"
       style={{ borderTopWidth: 3, borderTopColor: color ?? undefined }}
       onKeyDown={(event) => {
         if (event.key === "Escape") {
