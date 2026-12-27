@@ -22,6 +22,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:101455c7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Word search",
+    "lead": null,
+    "sourceHash": "270011d47bdc",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:103168a7",
     "language": "en",
     "sourceLanguage": "nl",
@@ -341,6 +352,17 @@
     "translated": "2026-12-18"
   },
   {
+    "id": "news:14e355c0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Podcast | 'You wouldn't buy a second-hand car without a Bovag guarantee either,' says Banksy expert Richard Hessink",
+    "lead": "In 'Follow the Money interviewt', journalists Annette van Soest and Harm Ede Botje speak with key figures from various FTM dossiers. From regulators and scientists to politicians and lawyers. Whether it is about fraud and money laundering, the future of our agricultural policy or our rule of law: Follow the Money interviewt.",
+    "sourceHash": "c9007cba4ec5",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:14f085a9",
     "language": "en",
     "sourceLanguage": "nl",
@@ -383,6 +405,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-28"
+  },
+  {
+    "id": "news:15177f62",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Riots in Tel Aviv around protest against new Israeli government: 29 arrests, 31 officers injured",
+    "lead": "Thousands of people took to the streets in Tel Aviv on Saturday evening following a call by former Prime Minister Benjamin Netanyahu to protest again against the new government. There have been clashes with the police and protesters are blocking a major motorway. 29 people were arrested, 31 officers were injured. Follow all developments about the Middle East in our live blog.",
+    "sourceHash": "fa244a0513c0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:15768ecf",
@@ -539,6 +572,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:1711c7de",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Vince scammed during housing search: rental fraud is increasing",
+    "lead": "Vince thought he had found a room, but became a victim of rental fraud. The number of reports of home and room rental fraud has more than doubled in two years: from 244 in 2024 to 627 in 2026. Due to the housing shortage and AI, it is becoming increasingly easy for scammers to mislead house hunters.",
+    "sourceHash": "b204288bafaf",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:17231f27",
     "language": "en",
     "sourceLanguage": "nl",
@@ -581,6 +625,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-17"
+  },
+  {
+    "id": "news:17d3d7b3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Old F-16s prove unexpectedly effective over Ukraine, but more will have to come",
+    "lead": null,
+    "sourceHash": "5c0db139f982",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:187b87fd",
@@ -1210,6 +1265,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:2021054b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Serbia balances between Moscow and Brussels: 'EU is 1-0 behind'",
+    "lead": "Serbia goes to the polls again on Sunday. After the landslide victory of the student movement, Serbs are now choosing a new president. For years, the country kept both Moscow and Brussels friendly. The new government also seems to want to maintain that course.",
+    "sourceHash": "1735446e9619",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:20559039",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1694,6 +1760,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:26a1914d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "US military moves tanker aircraft to Florida",
+    "lead": "During Christmas, the US military moved at least 22 tanker aircraft from across the country to Florida, not far from Cuba. That fuels rumours that the United States might want to intervene in Cuba.",
+    "sourceHash": "bcb8730e7a91",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:26b4d310",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1881,6 +1958,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:28a00266",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Vorto",
+    "lead": null,
+    "sourceHash": "e0d279537212",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:28e5ce57",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1978,6 +2066,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:2974a207",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Volkskrant photographer Daniel Rosenthal looks back on his beautifully still photo of a cook in Kramatorsk",
+    "lead": null,
+    "sourceHash": "a68beefaaf6f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:299fd89",
@@ -3179,6 +3278,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:39a28556",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "US military moves tanker aircraft to Florida, near Cuba",
+    "lead": null,
+    "sourceHash": "2485e5eba02b",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:39b7f4f6",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3188,6 +3298,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:39c09239",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Sinan Can (49) wrote a bestseller: 'No matter how many are sold, it changes nothing about my grief'",
+    "lead": null,
+    "sourceHash": "125d5d3b1346",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:3a0ca1a0",
@@ -3243,6 +3364,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:3ab11818",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cinco",
+    "lead": null,
+    "sourceHash": "b5d17bb2750c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:3ab1c1e4",
@@ -3551,6 +3683,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-28"
+  },
+  {
+    "id": "news:40701d76",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Riots at protest against new Israeli government: 29 arrests, 31 officers injured",
+    "lead": null,
+    "sourceHash": "272e1bd919e6",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:407abe75",
@@ -3883,6 +4026,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:4534ea62",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Brilliant",
+    "lead": null,
+    "sourceHash": "c5eb20e21098",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:453f0338",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4103,6 +4257,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:49c63712",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Olivia's (15) letter about the fatbike ban in Vondelpark went viral: 'Not everyone behaves antisocially'",
+    "lead": null,
+    "sourceHash": "47fcf8285dfb",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:49ca08ef",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4213,15 +4378,15 @@
     "translated": "2026-12-11"
   },
   {
-    "id": "news:4bc9d973",
+    "id": "news:4bb2e7d8",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Attacks, sanctions and intimidation: these seafarers describe life on Russia's shadow fleet",
-    "lead": "Russia's shadow fleet keeps sailing despite all Western sanctions. Thanks to seafarers from countries such as India, Myanmar and Bangladesh, the Kremlin continues to earn billions from oil sales. This is their story.",
-    "sourceHash": "44899d8a78c6",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-20"
+    "title": "'Why did she even get in that car?' How Nieuwegein sex offence case showed that we still distrust victims",
+    "lead": "When the Netherlands was gripped by a case in which a teenage girl was allegedly abused by two adult men, there was a lot of sympathy. But we also (again) pointed massively to what she should have done differently. 'That is how we convince ourselves that this will never happen to us.' Reporter Judie Jaspers investigates how we can have this conversation better.",
+    "sourceHash": "3c91d8f0e114",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:4bd1d868",
@@ -4266,6 +4431,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-27"
+  },
+  {
+    "id": "news:4c5a2868",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Large fire in warehouse with boats of Frisian yacht company",
+    "lead": "In the Frisian town of Jirnsum, a warehouse with boats is on fire, the safety region reports. The fire is releasing a lot of smoke and flying embers. The fire brigade is trying to prevent the fire from spreading to other warehouses.",
+    "sourceHash": "7fc328b1a58d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:4caf17e7",
@@ -4873,17 +5049,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:5537ddae",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "sc Heerenveen drop points at Utrecht after eight wins in a row",
-    "lead": "sc Heerenveen have dropped points in the Eredivisie after eight wins in a row. The away match against FC Utrecht ended 0-0.",
-    "sourceHash": "16c578b04564",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-19"
-  },
-  {
     "id": "news:553ba3c5",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5190,17 +5355,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:58c1f0d5",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "After weeks of counting votes, New Zealand election result turns out differently all of a sudden",
-    "lead": "Three weeks after the New Zealand election, all votes were counted overnight, and the result is surprising. The incumbent <entity id=\"org:regering\">regering</entity> seemed to have a majority on election night, but now turns out to be one seat short.",
-    "sourceHash": "d7b71cc453bc",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
   },
   {
     "id": "news:5a208845",
@@ -6262,12 +6416,12 @@
     "id": "news:5e4ec3e",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Mother and daughter stranded at German airport deported to Syria",
-    "lead": "The Syrian woman and her 4-year-old daughter who were held for weeks in a reception centre at Munich airport have been deported from the country. The two were flown back to the Syrian capital Damascus this morning, their lawyer announced today. At the end of the afternoon, the authorities involved confirmed to German media that the deportation had taken place. \"The two persons had attempted to enter Germany illegally,\" says the Ministry of <entity id=\"org:tweede-kamer-commissie-biza\">Binnenlandse Zaken</entity>. Further details about the persons, such as age or gender, have not been released. An earlier attempt last week to deport them failed because a pilot refused to take the two on board. Why the pilot did not want to has not been disclosed. Weeks at the airport The Kurdish-Syrian woman and her daughter arrived at the airport in mid-November without valid travel documents. The two had travelled to Germany to join the child's father, who has been living in Germany for several years with a temporary residence permit. A request for family reunification had been rejected. The right to family reunification under a temporary residence permit was already restricted in Germany, and last year the German government suspended it completely for two years. In Syria, the woman had already been informed of the rejected request, but she still continued the journey. Several attempts failed Upon arrival in Germany, she said she had been raped in her village in Syria and harassed by a male relative, BR24 wrote. An asylum application she filed at the airport was quickly rejected. An urgent request to enter the country was also rejected. Since then, the two had been staying in a family room in a deportation and transit facility while the woman challenged the rejections. All attempts failed repeatedly. UN mediation on Christmas Eve On Christmas Eve, the regional broadcaster received a letter from the UN Committee on the Rights of the Child. In it, the committee called on Germany not to deport the mother and her child, but to facilitate family reunification under international law. The authorities involved refused to confirm or deny whether the letter had been received. That same evening, an attempt was reportedly made to deport the mother and her daughter, but that also failed. It is not clear what happened then. Criticism The situation has been criticised this week by several members of the Bundestag. \"Legally speaking, Germany may be acting correctly here. Morally speaking, however, it is not,\" said SPD politician Hakan Demir. Lea Reisner (Die Linke) called on passengers and crew members of the planned flight on social media to thwart the deportation. \"You can stop this inhumane deportation. Crew: refuse to take these \"passengers\" on board. Passengers: do not sit down.\" The flight finally departed from Munich airport this morning at around 09:10. According to Flightradar24, that was 50 minutes later than scheduled. The plane landed in Damascus this afternoon.",
-    "sourceHash": "7e1e03d076d8",
+    "title": "Mother and daughter stuck at German airport deported to Syria",
+    "lead": "The Syrian woman and her 4-year-old daughter who were stuck for weeks in a reception centre at Munich airport have been deported from the country. The two were flown back to the Syrian capital Damascus this morning, their lawyer reported today. At the end of the afternoon, the authorities involved confirmed to German media that the deportation had taken place. \"The two persons had tried to enter Germany illegally\", says the Ministry of <entity id=\"org:tweede-kamer-commissie-biza\">Binnenlandse Zaken</entity>. Further details about the persons, such as age or gender, have not been disclosed. An earlier attempt last week to deport them failed because a pilot refused to take the two on board. Why the pilot did not want to do that has not been disclosed. Weeks at the airport The Kurdish-Syrian woman and her daughter arrived at the airport in mid-November without valid travel documents. The two had travelled to Germany to join the child's father, who has been living in Germany for several years with a temporary residence permit. A request for family reunification had been rejected. The right to family reunification under a temporary residence permit was already restricted in Germany and last year the German government even suspended it completely for two years. In Syria, the woman had already been notified of the rejected request, yet she went ahead with the journey. Multiple attempts failed Upon arrival in Germany, she said she had been raped in her village in Syria and that she was being harassed by a male relative, wrote BR24. An asylum application she filed at the airport was quickly rejected. An urgent request to enter the country was also rejected. Since then, the two stayed in a family room in a deportation and transit facility while the woman challenged the rejections. All attempts failed. UN mediation on Christmas Eve On Christmas Eve, the regional broadcaster received a letter from the UN Committee on the Rights of the Child. In it, the committee called on Germany not to deport the mother and her child but to facilitate family reunification, under international law. The authorities involved refused to confirm or deny that the letter had been received. That same evening, an attempt was reportedly made to deport the mother and her daughter, but that also failed. It is not clear what happened then. Criticism The situation has been criticised this week by several members of the Bundestag. \"Legally speaking, Germany may be acting correctly here. Morally, however, not\", said SPD member Hakan Demir. Lea Reisner (Die Linke) called on passengers and crew members of the planned flight on social media to oppose the deportation. \"You can stop this inhumane deportation. Crew: refuse to take these \"passengers\" on board. Passengers: do not sit down.\" The flight eventually departed from Munich airport around 09.10 this morning. According to Flightradar24, that happened 50 minutes later than scheduled. The plane landed in Damascus this afternoon.",
+    "sourceHash": "fdd7ba3b99a2",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-27"
   },
   {
     "id": "news:5e4ec5d",
@@ -6329,11 +6483,11 @@
     "language": "en",
     "sourceLanguage": "nl",
     "title": "Newspaper quotes from internal email tbs clinic: hostage-takers used fake weapons",
-    "lead": "Last night's hostage-taking at a tbs institution in Nijmegen was carried out with fake weapons, de Gelderlander reports. The newspaper bases this on an internal email from the management of the Pompekliniek. According to the article, Dimitrie van IJ. and Manuel R. are the two tbs patients who carried out the hostage-taking. The hostage-takers had sent RTL Nieuws and De Telegraaf a video of the hostage-taking. \"We are armed with a grenade and a Glock\", it said. Glock is a well-known firearm brand. \"If the <entity id=\"org:politie\">politie</entity> come in, we will let go of the hand grenade and the chaos will be incalculable.\" In the email, the management of the tbs institution reportedly confirms that the four victims were threatened. It is also stated that they were not real weapons. \"In hindsight, it turned out that the grenade and Glock mentioned in the media were homemade constructions\", the newspaper quotes. The police say they cannot comment on the substance because of the ongoing investigation. Earlier today it was announced that the suspects are 52 and 38 years old. The Pompekliniek was not immediately available for comment. 'Hit with a fire extinguisher' Through manipulated locks, the perpetrators were able to get to another ward, De Telegraaf writes on the basis of an anonymous source. Van IJ. and R. reportedly benefited from the element of surprise. Around 22:00 the police were alerted that a hostage-taking was going on. About an hour and a half later it was ended. A staff member had \"hit one of the hostage-takers on the head with a fire extinguisher\", the source tells De Telegraaf. According to the email from which de Gelderlander quotes, the hostage-takers were injured by their own doing. The police say the men were not injured by the actions of officers. After treatment in hospital, the two suspects were taken to the police station. Here you can see footage of the arrest and hear the audio clip of the hostage-taking: The four hostages are employees of the Pompekliniek. According to De Telegraaf, the victims were three women and a man. The female hostages were reportedly tied up with tie wraps and had a pillowcase over their heads. The man was forced to make a statement on behalf of the hostages. The victims are receiving \"appropriate aftercare\" from the clinic, writes <entity id=\"person:claudia-van-bruggen\">staatssecretaris Van Bruggen</entity> (<entity id=\"org:ministerie-van-justitie-en-veiligheid\">Justitie en Veiligheid</entity>) in a letter to <entity id=\"org:tweede-kamer\">de Tweede Kamer</entity>. \"Christmas should be a time of security. That is why the hostage-taking in the tbs clinic hits extra hard.\" She thanks the police \"for the decisive action.\" 'Drawing lessons' The <entity id=\"org:openbaar-ministerie\">Openbaar Ministerie</entity> and the police are investigating what happened. According to the State Secretary, the Pompekliniek will also conduct an internal investigation into the event and the run-up to it. \"It is important that if there are lessons to be drawn, that also happens.\"",
-    "sourceHash": "eaf68a0066d9",
+    "lead": "Last night's hostage-taking at a tbs institution in Nijmegen was carried out with fake weapons, reports de Gelderlander. The newspaper bases this on an internal email from the management of the Pompekliniek. According to the article, Dimitrie van IJ. and Manuel R. are the two tbs patients who carried out the hostage-taking. The hostage-takers had sent RTL Nieuws and De Telegraaf a video of the hostage-taking. \"We are armed with a grenade and a Glock\", it was said in it. Glock is a well-known firearm brand. \"If the <entity id=\"org:politie\">politie</entity> comes in, we will release the hand grenade and the chaos will be incalculable.\" In the email, the management of the tbs institution reportedly confirms that the four victims were threatened. It is also stated that no real weapons were involved. \"In retrospect, it turned out that the grenade and Glock mentioned in the media were homemade constructions\", the newspaper quotes. The police say they cannot comment substantively because of the ongoing investigation. Earlier today it was announced that the suspects are 52 and 38 years old. The Pompekliniek could not be reached immediately for comment. 'Hit with fire extinguisher' Because of manipulated locks, the perpetrators were able to enter another department, writes De Telegraaf based on an anonymous source. Van IJ. and R. reportedly benefited from the element of surprise. Around 22.00, the police were alerted that a hostage-taking was underway. About an hour and a half later it was ended. A staff member had \"hit one of the hostage-takers on the head with a fire extinguisher\", the source tells De Telegraaf. According to the email quoted by de Gelderlander, the hostage-takers were injured by their own actions. The police say the men were not injured by the actions of officers. After treatment in hospital, the two suspects were taken to the police station. Here you can see images of the arrest and hear the audio clip of the hostage-taking: The four hostages are employees of the Pompekliniek. According to De Telegraaf, the victims were three women and a man. The female hostages were reportedly tied up with cable ties and had a pillowcase over their heads. The man was forced to make a statement on behalf of the hostages. The victims are receiving \"appropriate aftercare\" from the clinic, writes <entity id=\"person:claudia-van-bruggen\">staatssecretaris Van Bruggen</entity> (<entity id=\"org:ministerie-van-justitie-en-veiligheid\">Justitie en Veiligheid</entity>) in a letter to <entity id=\"org:tweede-kamer\">de Tweede Kamer</entity>. \"Christmas should be a time of security. That is why the hostage-taking in the tbs clinic hits extra hard.\" She thanks the police \"for the decisive action.\" 'Learning lessons' The <entity id=\"org:openbaar-ministerie\">Openbaar Ministerie</entity> and the police are investigating what happened. According to the State Secretary, the Pompekliniek will also conduct an internal investigation into the event and the run-up to it. \"It is important that if there are lessons to be learned, that also happens.\"",
+    "sourceHash": "788bd3f25f6b",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-27"
   },
   {
     "id": "news:5e4ec83",
@@ -6350,12 +6504,67 @@
     "id": "news:5e4ec9f",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Israel bombs Gaza and Lebanon, reports attack on Hezbollah leader",
-    "lead": "The Israeli army carried out attacks today both on the Gaza Strip and just south of the Lebanese capital Beirut. In Gaza ten deaths were reported and in Lebanon a leader of the military wing of Hezbollah is said to have been hit. However, much is still unclear about the bombing in Lebanon and how many casualties there have been. Israel's army states that chief of staff Bilal Abu Issa was hit, but also that it is not yet certain that he was killed. At an unscheduled press conference, an army spokesperson said that the fate of the high-ranking Hezbollah leader will become clear in the coming hours. The aim was to neutralise a \"direct threat\" to Israeli civilians. Predecessors liquidated It is the first Israeli airstrike near the Lebanese capital in months, writes news agency Reuters. It was also the first under the new Israeli Prime Minister Eisenkot. A possible counterattack by Hezbollah is being taken into account, write Israeli media. The militant movement has not yet responded to the bombing. Bilal Abu Issa's two predecessors were liquidated by the Israeli army. One of them, Ali Tabatabai, was described as the number two within Hezbollah. Videos on social media show plumes of smoke from an apartment complex in the hilly area of Dohet al-Hoss, right next to the international airport south of Beirut. Eyewitnesses report that ambulances have arrived at the scene, but there are no reports of injured or dead yet. The Israeli airstrike comes at a time when there is great social unrest in Lebanon. Supporters of Hezbollah are trying to undermine the authority of the Lebanese government. They erected new blockades today on access roads to the airport. Dozens of flights have been cancelled. In the Gaza Strip, multiple shellings have been reported since early this morning. News agency AP and the Palestinian news site Wafa speak of at least ten dead. One person was killed in a drone strike near Gaza City, writes Wafa. Two others were killed in an attack on the al-Shati refugee camp, west of the city. Also, two men aged 19 and 21 are said to have been shot dead in the northern city of Beit Lahiya. Among the dead is also a child, as can be seen in photos by press photographers. It is a 12-year-old boy. He was shot dead near the city of Jabalia, writes The Times of Israel. 'Yellow line crossed' Earlier today, the Israeli army shared reports of multiple attacks. On X, the army writes that it eliminated two \"terrorists\" who had crossed the so-called 'yellow line'. It also says it attacked a high-ranking Hamas fighter. According to Palestinian media, it is Shakib al-Awiwi. The 43-year-old man is said to have been killed in an airstrike on the Rimal district in Gaza City. Since Prime Minister Eisenkot took office, dozens of Palestinians have been killed in Gaza. Even long after the ceasefire that came into force last year, Palestinians are still under fire daily. In practice, the war has not come to an end. In a year's time, thousands of attacks have been carried out, resulting in over 1800 deaths.",
-    "sourceHash": "c4748c663ed6",
+    "title": "Israel bombs Gaza and Lebanon, Hezbollah leader killed",
+    "lead": "The Israeli army today carried out attacks on both the Gaza Strip and just south of the Lebanese capital Beirut. Ten deaths were reported in Gaza and a leader of Hezbollah's military wing was reportedly hit in Lebanon. However, much is still unclear about the bombing in Lebanon and how many casualties there have been. Israel's army immediately stated that chief of staff Bilal Abu Issa had been hit, and overnight that was confirmed by Hezbollah. At an unscheduled press conference, an Israeli army spokesperson said the aim was to neutralise a \"direct threat\" to Israeli civilians. Predecessors liquidated It is the first Israeli airstrike near the Lebanese capital in months, writes news agency Reuters. It was also the first under the new Israeli Prime Minister Eisenkot. A possible counterattack by Hezbollah is being taken into account, write Israeli media. The militant movement has not yet responded to the bombing. Both of Bilal Abu Issa's predecessors were liquidated by the Israeli army. One of them, Ali Tabatabai, was described as the number two within Hezbollah. Videos on social media show plumes of smoke from an apartment complex in the Dohet al-Hoss hill area, close to the international airport south of Beirut. Eyewitnesses report that ambulances have arrived on the scene, but there are no reports yet of injuries or deaths. The Israeli airstrike comes at a time of great social unrest in Lebanon. Hezbollah supporters are trying to undermine the authority of the Lebanese government. They set up new blockades today on access roads to the airport. Dozens of flights have been cancelled. In the Gaza Strip, multiple shellings have been reported since early this morning. News agency AP and Palestinian news site Wafa speak of at least ten deaths. One person was killed in a drone strike near Gaza City, writes Wafa. Two others were killed in an attack on the al-Shati refugee camp, west of the city. Two men aged 19 and 21 were also reportedly shot dead in the northern city of Beit Lahiya. Among the dead is also a child, as can be seen in photos from press photographers. It concerns a 12-year-old boy. He was shot dead near the city of Jabalia, writes The Times of Israel. 'Yellow line crossed' Earlier today, the Israeli army shared reports of multiple attacks. On X, the army writes that it eliminated two \"terrorists\" who had crossed the so-called 'yellow line'. It also says it attacked a senior Hamas fighter. According to Palestinian media, this is Shakib al-Awiwi. The 43-year-old man was reportedly killed in an airstrike on the Rimal district in Gaza City. Since Prime Minister Eisenkot took office, dozens of Palestinians have been killed in Gaza. Even long after the ceasefire that came into force last year, Palestinians are still under fire daily. In practice, there has been no end to the war. In one year, thousands of attacks have been carried out, resulting in over 1,800 deaths.",
+    "sourceHash": "249624963842",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-27"
+  },
+  {
+    "id": "news:5e4eca2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Exceptionally warm Christmas, only 2015 was milder",
+    "lead": "Christmas was exceptionally warm this year, averaging around 11.9 degrees measured over both Christmas days. Only in 2015 was Christmas even milder than this year at 14.2 degrees. At the main measuring station of the <entity id=\"org:koninklijk-nederlands-meteorologisch-instituut\">KNMI</entity> in De Bilt, a maximum temperature of 12.5 degrees was recorded on Friday, Christmas Day. A day later on Saturday it was 11.2. This makes this year just as warm as 2023. Since measurements began in 1901, there have only been eleven Christmases where the average temperature was above 10 degrees. On average, a temperature between 5 and 10 degrees is normal, according to the KNMI. White Christmas exception In the top 10 warmest Christmases, according to Weeronline, there are now six years from this century: 2002, 2011, 2015, 2016, 2023 and 2026. Before 1974 it had never happened that both days were so warm. By comparison, a white Christmas is much rarer: since 1901 there have only been eight times that there was a layer of snow in De Bilt on both Christmas days. The last time that happened was in 2010, preceded by 2009 and 1981. An ice day at Christmas is even less common: it only froze for the entire Christmas seven times. The last time that happened was in 1970. Mild weather continues According to KNMI data, snow is becoming increasingly rare: between 1961 and 1990 there was an average of four days a year with a snow cover of 5 centimetres or more, in the years up to 2020 that fell to less than two. 20 centimetres of snow became completely exceptional: that now happens on average only once every 14 years. The coming period will also remain changeable and mild. Sunday starts with a mix of clouds, sun and the occasional shower with highs of 8 or 9 degrees.",
+    "sourceHash": "68d16116ec71",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
+    "id": "news:5e4eca3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Violence again at anti-Eisenkot protest in Tel Aviv, dozens injured",
+    "lead": "Supporters of the ousted Israeli Prime Minister Netanyahu have clashed with the police again at a demonstration in Tel Aviv. Dozens of people were injured, including several police officers. Dozens of protesters have been arrested. Ever since Gadi Eisenkot gained sufficient support in parliament to form a minority government, Netanyahu has been calling on his supporters to protest against the new government. Almost daily, protesters take to the streets to express their dissatisfaction. Last night, thousands of people gathered in Tel Aviv. There they blocked a motorway, among other things. The police tried to disperse the crowd with batons and water cannon, but had not yet succeeded around midnight. 'Dictatorship' Protesters pelted the approximately 2,000 officers with stones, bottles and fireworks. Fires were also lit and crowd barriers were thrown at police horses. An ambulance service said at the start of the night that 74 injured people had already been treated, including 31 officers. As far as is known, no one was seriously injured. The police said 29 people had been arrested. \"We take extreme violence against officers, vandalism and disruption of public order very seriously\", a spokesperson said. Netanyahu himself had addressed the crowd shortly before in a recorded video message. In it, he called the Eisenkot government defenders of terrorists, because his coalition in parliament depends on Arab-Israeli parties. According to Netanyahu, they want to \"build a Palestinian state on the ruins of the state of Israel\". He further said that \"our country is in danger, because democracy is in danger\". Because Eisenkot would allegedly want to silence the opposition, he compared the new prime minister to dictators from Iran, North Korea and the Soviet Union. Disinformation Without naming Netanyahu, Eisenkot accused Netanyahu on X last night of incitement and disinformation. He said that protest is an essential part of democracy, but that his opponent \"causes unrest in the streets with false messages and sows strife and discord\". He pointed out that several people have already been arrested who were planning attacks against his ministers. \"Words matter. Let us come to our senses before these words and lies take their toll\", he pleaded with his compatriots. At this new protest too, photos of Eisenkot were trampled and some chanted \"death to the Arabs\", which also happened at earlier protests. Netanyahu had called in his video message to refrain from death wishes. He said he plans to protest until Eisenkot leaves. \"We will not stop until, with God's help and yours, this disastrous government full of deception fails.\"",
+    "sourceHash": "96da8ef1d72b",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
+    "id": "news:5e4eca4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "US moves military tanker aircraft to Florida, closer to Cuba",
+    "lead": "The US military has flown several tanker aircraft from across the country to the state of Florida. There is open speculation in American media about whether the troop movement has something to do with Trump's sabre-rattling over Cuba. The French news agency AFP discovered the movement of at least 22 tanker aircraft through publicly available flight data. They can be used to refuel attack aircraft in the air. The aircraft came from states such as New Jersey, Ohio and Kansas, but even from California and Washington on the other side of the country. The destination for the aircraft were airfields in Tampa and Jacksonville. This stations them significantly closer to the Caribbean island: Cuba is less than 150 kilometres off the coast of Florida. There has been much speculation recently about whether US President Trump is preparing military action against Cuba. \"We will see what happens with Cuba in the coming period\", was all he was willing to say about it to the press on Thursday. Yesterday, passengers of a passing Dutch cruise ship also filmed an American naval vessel some 12 kilometres off the coast of Cuba. It was a ship that can serve as an attack base, complete with multiple helicopters. The Pentagon remained silent about that footage. A spokesperson also declined to say anything about the movements of the tanker aircraft for strategic reasons. \"For security reasons, we neither confirm nor deny the location or movements of military equipment\", it was stated. 'Attack illegal' Several politicians have warned Trump that military action against Cuba is illegal if there is no direct threat from the country. \"A pre-emptive strike needs approval from Congress unless there is a direct threat\", says Republican Senator Bill Cassidy, for example. \"There has been no attempt at all to explain why Cuba would be such a threat to our national security.\" Democratic Congressman Robert Garcia calls an attack under these circumstances unconstitutional. He urges Congress to pass a law now to curb Trump's room for manoeuvre around the island. Trump previously used the power a president has as commander-in-chief against Iran and Venezuela, which Garcia wants to prevent in this way. Incoming Democratic Senator Abdul El-Sayed thinks Trump has other motives for raising tensions around Cuba. \"Every time the Epstein files come into the news, we see the same distraction tactics: Venezuela, Iran and now Cuba again.\" Shortly before Christmas, despite a veto by Trump, Congress passed a law intended to provide more openness about the practices of sex offender Jeffrey Epstein. Cuban President Miguel Díaz-Canel characterised all the unrest as psychological warfare, but immediately said his country was prepared for it and would respond \"with reason and calm\". Earlier he warned that in the event of an attack his country \"will turn into hell on earth for the attacker\".",
+    "sourceHash": "4df2e30420ff",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
+    "id": "news:5e4ecbc",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Maldives calls announcement of Christmas ban a mistake",
+    "lead": "A ban on expressions of Christmas that the Maldives had announced was issued by mistake, the tourist island nation lets know. On Christmas Day, the Ministry of Islamic Affairs reported that it is looking into what went wrong. In the run-up to Christmas, the ministry had still emphasised that Islam is the state religion in the country, and 'expressions linked to other religions' are therefore prohibited. Examples given included Christmas trees, Santa Claus costumes and music and parties with that theme. The country's tourism industry was also explicitly addressed. Resorts and hotels would be breaking the law with Christmas celebrations and decorations. Guests should instead be advised 'to follow the laws and regulations of the Maldives and refrain from behaviour that falls outside Islamic norms'. Resentment The decree led to much surprise in the country, where Western tourists are an important source of income. The US Under Secretary of <entity id=\"org:ministerie-van-buitenlandse-zaken\">Buitenlandse Zaken</entity> expressed resentment that 'the Maldives had lured international visitors into spending huge sums of money to travel to a remote atoll for Christmas' and then throws a spanner in the works shortly before the holidays. 'Americans travelling abroad deserve to know what they are getting into,' Sarah Rogers felt, and she announced that the US consulate was ready to help compatriots where necessary. Grinch stopped Shortly afterwards, a government spokesperson issued a new statement, explaining that the ban had been issued 'during a transition period at the ministry', without following the proper procedures. How exactly that could happen is now being investigated. The Ministry of Tourism added that visitors can simply continue to celebrate Christmas and New Year. 'Resorts are not required to adjust their existing programming.' Rogers seems satisfied with that outcome: 'Maybe the earlier ban came from an unauthorised Grinch!,' she reacted resignedly to the statements.",
+    "sourceHash": "1fd193aacf66",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
+    "id": "news:5e4ecbd",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Large fire in boat warehouse of Frisian yacht company",
+    "lead": "In the Frisian town of Irnsum, a large fire is raging at a yacht company. Metres-high flames are shooting out of a work shed at the marina where about seven boats were stored. That building and the vessels are considered lost. According to a spokesperson, the fire brigade is mainly focusing on preventing the fire from spreading. In a shed right next to the burning building, around ninety yachts are stored. Firefighters are mainly fighting the many flying embers being released. Those burning particles can be carried by the wind and cause fires at the neighbouring sheds along the little river De Boarn. 8,000 litres of water per minute The first report of the fire on the Industrieweg came in around 03:30. Because it is a very large fire, fire crews from Grou, Akkrum and Mantgum have been called out. Two aerial platforms are being used to extinguish the fire. Because it is a fierce fire, the fire brigade can only fight the fire from the outside. To fight the fire, the fire brigade is deploying a large water transport system, which can supply 8,000 litres of water per minute. Because the fire is raging so close to De Boarn, there is sufficient extinguishing water available on site. A crane is also being used to remove steel, boats and sheet material, so that the fire can be accessed better. Lots of smoke The fire is also releasing a lot of smoke, but according to the fire brigade it is mainly drifting east, over rural areas towards the A32 motorway. Local residents who are bothered by it are advised to close windows and doors and turn off mechanical ventilation. Bangs can also be heard at the fire. They are caused by gas cylinders and other pressurised containers exploding in the flames. It is not yet clear how the fire could have started. The fire brigade expects to be busy fighting the fire for many more hours.",
+    "sourceHash": "b65928440ef8",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:5e50feb4",
@@ -6864,6 +7073,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:6493e260",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'Dutchman (69) died after falling into ravine in the Philippines'",
+    "lead": "A 69-year-old man from the Netherlands fell into a ravine during a motorcycle ride on the Philippine island of Cebu and died of his injuries. The accident happened on a road that went steeply up a hill.",
+    "sourceHash": "54f77a30af1a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:64b524db",
     "language": "en",
     "sourceLanguage": "nl",
@@ -6873,6 +7093,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:64d01500",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'Dutchman (69) killed in the Philippines after motorcycle fall into ravine'",
+    "lead": "A 69-year-old Dutchman fell into a ravine during a motorcycle ride on the Philippine island of Cebu and subsequently died of his injuries, reports regional newspaper The Freeman.",
+    "sourceHash": "12e4cd290e07",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:64f5f813",
@@ -7634,6 +7865,17 @@
     "translated": "2026-12-16"
   },
   {
+    "id": "news:70114835",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Bickering between hospitals and health insurers: the switching season follows a fixed ritual",
+    "lead": "Only a few Dutch people switch health insurance. Last year, only 6.4% switched. That could change this year due to large price differences between insurers.",
+    "sourceHash": "b35caea61018",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:707bdfd2",
     "language": "en",
     "sourceLanguage": "nl",
@@ -8000,12 +8242,34 @@
     "id": "news:756a75",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Live: Passengers on Dutch cruise ship see American naval vessel near Cuba",
+    "title": "Live: US military moves tanker aircraft to Florida, not far from Cuba",
     "lead": null,
-    "sourceHash": "bdba9d518fca",
+    "sourceHash": "4d2a8cf6d6df",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-27"
+  },
+  {
+    "id": "news:75721c9a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Hezbollah confirms death of chief of staff after Israeli attack, Israeli military reports killing Hamas commander",
+    "lead": null,
+    "sourceHash": "bd7ee52f06d0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
+    "id": "news:75b26fc3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Explainer | This stood out around Amalia in 2026: 'We saw a new side of her'",
+    "lead": null,
+    "sourceHash": "aa1ae7d366a8",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:75bcbac4",
@@ -8415,6 +8679,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:7b6735a6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Dutch superfan on Manchester United: 'If you are bottom at Christmas, you can also be relegated'",
+    "lead": "All over the world people follow Manchester United. Even more so during this horror season. Superfan Dennis van der Vin follows all developments of his club - the bottom team in the Premier League - with bated breath. 'The Glazers have pumped the club full of debt.'",
+    "sourceHash": "02917f47c912",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:7bb66965",
     "language": "nl",
     "sourceLanguage": "en",
@@ -8811,6 +9086,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:81f1d7e6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Hezbollah confirms death of chief of staff after Israeli attack, Israeli army also reports killing Hamas commander",
+    "lead": "The Lebanese armed group Hezbollah has confirmed that its chief of staff, Bilal Abu Issa, was killed in an Israeli attack on Saturday on the Dawhat Al Hoss area in the Mount Lebanon region. Israel had already said earlier on Saturday that the army had killed the chief of staff.",
+    "sourceHash": "a117dfe2427d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:8216cb2e",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9183,17 +9469,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-28"
-  },
-  {
-    "id": "news:8701f1d3",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "'Little movement among countries at the table' in negotiations on EU budget",
-    "lead": "European leaders have not moved a step further in negotiations on the multiannual budget for 2028-2034. There was very little movement during a summit on this subject in Brussels, said <entity id=\"person:rob-jetten\">premier Jetten</entity> (D66) afterwards. The negotiations will continue next month.",
-    "sourceHash": "3f583ab8bf99",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
   },
   {
     "id": "news:87052b85",
@@ -9768,17 +10043,6 @@
     "translated": "2026-12-20"
   },
   {
-    "id": "news:8e840c61",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "FC Barcelona beat Real Sociedad after two quick goals",
-    "lead": "FC Barcelona made no mistake in the Spanish football league against Real Sociedad. The leaders won 3-0 at Camp Nou.",
-    "sourceHash": "bc5a6c7d9bcd",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-19"
-  },
-  {
     "id": "news:8ec4e42c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9889,6 +10153,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:903788f9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The winter selection: Lieke Marsman reads from \"De dichter en de duivel\" | Audio story on Sunday",
+    "lead": "Around this turn of the year, we look back on two special audio stories from 2026. Today: Lieke Marsman, the poet and philosopher who passed away on 3 June of this year.",
+    "sourceHash": "3af0223e2e19",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:903cce6b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9909,6 +10184,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:90c4389b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Top 2000 caller shows swastika during TV broadcast, NPO informs police",
+    "lead": null,
+    "sourceHash": "513119843b02",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:90eff748",
@@ -9986,6 +10272,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:92c39b79",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The media year 2026: a bomb at the Toppers and Matthijs van Nieuwkerk among the underpants",
+    "lead": null,
+    "sourceHash": "22a6addae9fb",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:92ec7bfc",
@@ -10068,12 +10365,12 @@
     "id": "news:95432adf",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Bali puts on the brakes: growing tourism endangers our nature and culture",
-    "lead": "Bali is more popular than ever, but behind the trendy lunch spots and luxury villas lies a growing divide. Foreign investors are driving up land prices. Meanwhile, local construction workers sleep in wooden huts. At the same time, frustration is growing over tourists who misbehave.",
-    "sourceHash": "9ead3d1883a9",
+    "title": "Bali puts on the brakes: growing tourism danger to nature and culture",
+    "lead": "Bali is more popular than ever, but behind the trendy lunch spots and luxury villas lies a growing divide. Foreign investors are driving up land prices. Meanwhile, local construction workers sleep in wooden huts. At the same time, frustration is growing over misbehaving tourists.",
+    "sourceHash": "5586a3c384bc",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-27"
   },
   {
     "id": "news:95624673",
@@ -10450,6 +10747,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:9a5befa",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Exactly four",
+    "lead": null,
+    "sourceHash": "e7fcdf3c307a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:9ad2bed1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -10690,6 +10998,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:9e3ddb0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "After the disaster, the pelicans returned to Ukraine",
+    "lead": "The immense damage to nature is an underexposed side of the war in Ukraine. Tommy Wieringa tells the tragic story of the Kakhovka Dam blown up by the Russians.",
+    "sourceHash": "270e2a6e1e25",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:9e83d833",
@@ -10998,6 +11317,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-28"
+  },
+  {
+    "id": "news:a1cbfdf0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Here come the AI medicines: 'Nobel Prizes can be won with this'",
+    "lead": null,
+    "sourceHash": "ec2d9251414e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:a20b8e65",
@@ -11869,6 +12199,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:ae5d801c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Your Move",
+    "lead": null,
+    "sourceHash": "0ca9c42013e9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:ae72b010",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12320,6 +12661,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:b4c2ae84",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Local firework shows and fire baskets: municipalities look for new New Year's traditions",
+    "lead": "This turn of the year is the first with a national fireworks ban. Emergency services hope it will ensure a quieter New Year's Eve. Municipalities are looking for new traditions, such as central firework shows or neighbourhood parties.",
+    "sourceHash": "c2d2a3794949",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:b4f0319c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12439,6 +12791,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-29"
+  },
+  {
+    "id": "news:b6322fb2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Manchester City wins thanks to Haaland and Doku goals in Newcastle, City goalkeeper Donnarumma at fault again",
+    "lead": "Manchester City booked a victory on Boxing Day in the away match at Newcastle United. It ended 1-2 at St. James' Park, where City goalkeeper Gianluigi Donnarumma was badly at fault again.",
+    "sourceHash": "840fbeacd678",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:b65fa011",
@@ -12780,6 +13143,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:b9f8122d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Top 2000 caller shows swastika during TV broadcast, NPO informs police",
+    "lead": null,
+    "sourceHash": "513119843b02",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
+    "id": "news:ba2ec012",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Israel: Hezbollah chief of staff attacked in Lebanon",
+    "lead": "The Israeli army says it has carried out an attack on the chief of staff of Hezbollah in Lebanon, Bilal Abu Issa. Whether he survived is unclear.",
+    "sourceHash": "59d7a91c955f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:ba6ec3fe",
@@ -13497,6 +13882,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:c503f6ca",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Large fire in Frisian boat shed, lots of smoke and flying embers",
+    "lead": "In the Frisian town of Jirnsum, a shed with boats is on fire, the safety region reports. The fire is producing a lot of smoke and flying embers.",
+    "sourceHash": "1022b75dac90",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:c5074034",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13541,6 +13937,17 @@
     "translated": "2026-12-15"
   },
   {
+    "id": "news:c534f377",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Many people switch health insurers: 'People are shocked by the premiums of supplementary insurance'",
+    "lead": "Health insurance for 2027 has become so expensive that many people are cutting back on their supplementary insurance, comparison sites observe. 'People are forced to choose: either the physio or the dentist.'",
+    "sourceHash": "b242cbf78eaf",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:c5997c5b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13550,6 +13957,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:c59c24e4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Saïd K. allegedly arranged the Overasselt attack on Bolle Jos’s orders; now he is behind bars. Who is he?",
+    "lead": null,
+    "sourceHash": "8b4575f6a3f0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:c5b6c945",
@@ -13660,6 +14078,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:c6d72373",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Audio story: After the disaster, the pelicans returned to Ukraine",
+    "lead": "This latest audio story is by writer Tommy Wieringa, about the underexposed damage to Ukrainian nature.",
+    "sourceHash": "42abcb3dfc64",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:c70ed580",
@@ -13860,6 +14289,17 @@
     "translated": "2026-12-19"
   },
   {
+    "id": "news:c9a4365c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Dynah (38) and Faye (12): 'It is nice to grow up in Reigersbos. My whole family lives nearby'",
+    "lead": null,
+    "sourceHash": "246e2295e420",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:ca13a25a",
     "language": "nl",
     "sourceLanguage": "en",
@@ -13957,6 +14397,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-19"
+  },
+  {
+    "id": "news:cb9025e6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Saïd K. allegedly arranged the attack in Overasselt on the orders of Bolle Jos, now he is behind bars. Who is he?",
+    "lead": null,
+    "sourceHash": "37f4f1a5f438",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:cb9d529b",
@@ -14058,17 +14509,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:cc6b53b4",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Jetten not worried about unrest in VVD over Yeşilgöz: 'Onward, bravely'",
-    "lead": "Prime Minister <entity id=\"person:rob-jetten\">Rob Jetten</entity> (D66) is not worried about the unrest within the VVD over the leadership of Dilan Yeşilgöz. He says the stability of <entity id=\"org:kabinet\">het kabinet</entity> is not once again in danger.",
-    "sourceHash": "a0ac61fd8625",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
-  },
-  {
     "id": "news:cc703bc1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -14146,6 +14586,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:ccef9f40",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "US military moves tanker aircraft to Florida, not far from Cuba",
+    "lead": "Over the past 24 hours, the US military has moved nearly 20 tanker aircraft from across the country to bases in Florida, not far from Cuba, according to an analysis of flight data carried out on Saturday by the French news agency AFP. Follow all developments in the United States via our live blog.",
+    "sourceHash": "c97fd15e3bca",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:cd2c26a5",
     "language": "en",
     "sourceLanguage": "nl",
@@ -14155,6 +14606,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:cd4f9916",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Three children and woman killed in stabbing in Florida, two other children seriously injured, suspect attempts to take his own life",
+    "lead": "Three children aged 7, 9 and 10 and a 34-year-old woman were found stabbed to death on Saturday morning in an apartment in St. Petersburg in Florida, after a man called the police to report that he had killed his family. Local police announced this.",
+    "sourceHash": "f9de9d8df216",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:cd653504",
@@ -14267,6 +14729,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:ce4d2ee3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Somersault",
+    "lead": null,
+    "sourceHash": "19fc40e02aae",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:ce6c7138",
     "language": "en",
     "sourceLanguage": "nl",
@@ -14353,17 +14826,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:cf8670fc",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Hundreds of Dutch youth care young people out of sight abroad",
-    "lead": "At least 245 young people followed a youth care placement abroad over the past six years. At least 170 of these young people chose this more or less voluntarily. This means they were placed abroad without prior supervision.",
-    "sourceHash": "fa41cde097af",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
   },
   {
     "id": "news:cfb41cb7",
@@ -14474,6 +14936,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:d05372a7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Sudoku",
+    "lead": null,
+    "sourceHash": "f81c9a141075",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:d0731088",
@@ -14617,6 +15090,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:d27e3f07",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Figure block",
+    "lead": null,
+    "sourceHash": "773ba346c5f3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:d28fb80d",
@@ -14925,6 +15409,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-27"
+  },
+  {
+    "id": "news:d60051a1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Middle East | Israel kills leaders of Hamas and Hezbollah",
+    "lead": "Hello and welcome to this live blog. Here we keep you updated on the situation in the Middle East and its consequences for the rest of the world.",
+    "sourceHash": "719ff5dfb161",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:d605663b",
@@ -15576,6 +16071,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:de750995",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "AI entrepreneur Pim de Witte, Simon van Teutem's Bermuda Triangle and Odido CEO Tisha van Lammeren on the hack",
+    "lead": "With the end of the year in sight: six interviews to look back and ahead with this Sunday.",
+    "sourceHash": "4b409eda1600",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:de984507",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15719,6 +16225,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:e01974ee",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Over a hundred injured in protest against new Israeli government in Tel Aviv",
+    "lead": "Thousands of people took to the streets again in Tel Aviv on Saturday evening following a call by former Prime Minister Benjamin Netanyahu to protest against the new Israeli government. According to ambulance service Magen David Adom (MDA), 123 people had to be treated for injuries.",
+    "sourceHash": "395d6ba72b9e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:e041d40b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15728,17 +16245,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:e058b2b8",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Summit on EU budget already over, without result: according to Jetten it is 'stuck fast'",
-    "lead": "European leaders did not agree yesterday on a new EU multiannual budget. A summit in Brussels ended last evening, although a meeting was also actually due to take place today. According to premier <entity id=\"person:rob-jetten\">Rob Jetten</entity> it is 'stuck fast'.",
-    "sourceHash": "4910bda08e72",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
   },
   {
     "id": "news:e080ce4b",
@@ -15983,6 +16489,17 @@
     "translated": "2026-12-16"
   },
   {
+    "id": "news:e3a22a2d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Small irritations between neighbours can escalate into heated and bizarre rows",
+    "lead": null,
+    "sourceHash": "fb43a5c238b4",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:e3a917d7",
     "language": "en",
     "sourceLanguage": "nl",
@@ -16225,17 +16742,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:e69cf6cb",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "AS Roma slip further behind in Serie A after defeat to Juventus",
-    "lead": "AS Roma have lost their good form in Serie A. The team of coach Gian Piero Gasperini lost 3-0 to Juventus in their own stadium. Gasperini himself was not on the bench due to a suspension.",
-    "sourceHash": "93bf0cc27e52",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-19"
-  },
-  {
     "id": "news:e6a4a482",
     "language": "en",
     "sourceLanguage": "nl",
@@ -16253,17 +16759,6 @@
     "title": "DNA match after fifty years: identity of baby found dead in Wateringen established",
     "lead": "The identity of a baby boy found dead in a canal near Wateringen in August 1976 has been established after fifty years. DNA research has shown that the boy is a first-degree relative of two brothers. The brothers had reported to the <entity id=\"org:politie\">politie</entity>.",
     "sourceHash": "b5875d79c592",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
-  },
-  {
-    "id": "news:e70ebec8",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Lower House wants to end shooting of feral cats",
-    "lead": null,
-    "sourceHash": "0b9df6ace305",
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-27"
@@ -16641,6 +17136,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:eba916d3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Swastika shown during Top 2000 broadcast: 'Police informed immediately'",
+    "lead": null,
+    "sourceHash": "c453ce1d4472",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:ebabbc5a",
@@ -17149,6 +17655,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:f1ec1182",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live: Poland reports Russian drone in Polish airspace near border with Ukraine",
+    "lead": null,
+    "sourceHash": "1a2ddd740621",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:f1f0612f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -17169,6 +17686,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-20"
+  },
+  {
+    "id": "news:f22e3f7e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Yuki Tsunoda dressed as a Christmas tree, Edwin van der Sar still enjoying himself in Argentina",
+    "lead": "Many athletes mainly show their sporting highlights on social media, but in the period around Christmas they often share a bit more of their private lives. New York, Disneyland and Lapland in particular are proving to be popular destinations this year. At the end of this year, we are again collecting the nicest photos and messages posted on Instagram.",
+    "sourceHash": "43b04eaef0fd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:f2558722",
@@ -17213,6 +17741,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
+  },
+  {
+    "id": "news:f37c5af6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live: Hezbollah confirms death of chief of staff after Israeli attack, Israeli army also reports killing Hamas commander",
+    "lead": null,
+    "sourceHash": "c31bdb79c905",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:f381fa70",
@@ -17512,6 +18051,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:f7f96589",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Fine for phone use in car rises to 450 euros, but do you also get it if you operate a phone that is in a holder?",
+    "lead": "Anyone who holds a phone while driving risks a fine of 450 euros from 2027. But what if the device is in a phone holder? Are you allowed to operate the touchscreen then, for example to answer a call or adjust the navigation?",
+    "sourceHash": "fb5e27e63219",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
+  },
+  {
     "id": "news:f80d3858",
     "language": "en",
     "sourceLanguage": "nl",
@@ -17796,6 +18346,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-27"
+  },
+  {
+    "id": "news:fb091c38",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "A moment of peace and quiet for The Hague residents at the Salvation Army Christmas dinner",
+    "lead": "Volunteers in Christmas outfits pamper local residents during a large dinner. 'When I was homeless, I used to come here often. And I still do now.'",
+    "sourceHash": "8826fcfc16ca",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-27"
   },
   {
     "id": "news:fb1de81c",
@@ -18192,17 +18753,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-17"
-  },
-  {
-    "id": "news:ff635697",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Whether a poisoning murder is detected depends on your postcode",
-    "lead": "In one province you may get away with committing a poisoning murder, while in another province you are caught straight away. The <entity id=\"org:zbo-nederlandse-publieke-omroep\">NPO</entity> Radio 1 programme Het Misdaadbureau from PowNed toured Dutch GGDs, and this shows there is no uniform, national policy on taking blood after a possibly non-natural death. If you live in <entity id=\"org:gemeente-amsterdam\">Amsterdam</entity> or <entity id=\"org:gemeente-rotterdam\">Rotterdam</entity>? Then blood is taken as standard. In eastern Netherlands and Limburg, by contrast, a completely different method applies, so offenders more easily get away with it. <entity id=\"person:ingrid-coenradie\">Ingrid Coenradie</entity> of JA21 says in a response that she will ask parliamentary questions.",
-    "sourceHash": "31574b0cb0af",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
   },
   {
     "id": "news:ff9f3fb3",
