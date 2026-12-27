@@ -16,7 +16,7 @@ Photos are not under the dataset licence. Each one keeps the licence its author 
 
 ## Source families
 
-Where facts come from, grouped by publisher and licence. 5,350 sources are recorded in all: 3,179 in the table, 1,721 news links and 450 with no established licence (each below).
+Where facts come from, grouped by publisher and licence. 5,400 sources are recorded in all: 3,179 in the table, 1,771 news links and 450 with no established licence (each below).
 
 | Publisher or website | What we use it for | Licence | Terms | Sources |
 | --- | --- | --- | --- | ---: |
@@ -46,7 +46,7 @@ The site shows scaled-down and cropped copies, and says so in the credit. For CC
 
 ## News
 
-1,721 sources are news articles or news-outlet pages. Their publishers keep all rights. Staatsgraaf shows the headline and the short lead from the outlet's own feed and, for some items, the picture, which loads from the outlet's server and is not copied. It never shows the article text. Every item names its outlet and links to the article.
+1,771 sources are news articles or news-outlet pages. Their publishers keep all rights. Staatsgraaf shows the headline and the short lead from the outlet's own feed and, for some items, the picture, which loads from the outlet's server and is not copied. It never shows the article text. Every item names its outlet and links to the article.
 
 ## Sources with no established licence
 
