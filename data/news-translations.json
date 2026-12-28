@@ -33,6 +33,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:101455c8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Woordzoeker",
+    "lead": null,
+    "sourceHash": "270011d47bdc",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:101fda3f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -66,6 +77,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:103a34c2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Beau Greaves first woman ever in last 16 at World Championship: 'Whether the men should be scared already? Probably yes'",
+    "lead": "History at Ally Pally! Beau Greaves is the first woman ever in the last sixteen of the World Darts Championship. After James Wade and Gabriel Clemens, Jack Drayton also fell on Sunday evening. Beau 'n Arrow, as the nickname of the 22-year-old darts player from Doncaster goes, won 4-2. Reigning world champion Luke Littler also reached the last 16. In the first match of the evening, German Martin Schindler threw a nine-darter.",
+    "sourceHash": "a1cee3f47b3d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:10777f8d",
     "language": "en",
     "sourceLanguage": "nl",
@@ -97,17 +119,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:111fa41e",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Darter Doets reaches World Championship third round with thirteen 180s",
-    "lead": "Dutch darts player Kevin Doets has reached the third round of the World Championship in London. He won the second round 3-1 against Englishman Connor Scutt. Doets hit the maximum score of 180 points thirteen times in his match.",
-    "sourceHash": "5678567f402a",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-20"
   },
   {
     "id": "news:112940ba",
@@ -275,6 +286,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:13b2b420",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Why is the field scabious blooming in my garden? I do not understand it at all",
+    "lead": null,
+    "sourceHash": "f656dd0895bc",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:13e95ffe",
     "language": "nl",
     "sourceLanguage": "en",
@@ -306,6 +328,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-16"
+  },
+  {
+    "id": "news:1402bcfb",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cherish the messiness of human-made art",
+    "lead": null,
+    "sourceHash": "c377edd74b3f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:141ae41d",
@@ -416,17 +449,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
-  },
-  {
-    "id": "news:15768ecf",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Jesse Klaver succeeds with millionaires tax, but the road to the Prime Minister's office is still long",
-    "lead": "Opposition to an unpopular <entity id=\"org:kabinet\">kabinet</entity>, a focus on economic themes and an international wave of left-wing victories. Jesse Klaver of Pro is positioning himself in the spotlight. But there are also plenty of obstacles.",
-    "sourceHash": "722240f277e8",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-28"
   },
   {
     "id": "news:15aea67b",
@@ -594,6 +616,17 @@
     "translated": "2026-12-19"
   },
   {
+    "id": "news:16ccfa9c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Projection: student candidate wins presidential election in Serbia",
+    "lead": null,
+    "sourceHash": "13405629de20",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:16e6a23c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -680,6 +713,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:18288ca1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Rare copy of The Hobbit raises nearly 6,000 euros for charity",
+    "lead": "A rare edition of The Hobbit by J.R.R. Tolkien has raised 5,200 British pounds (over 6,200 euros) at auction. The book was previously donated to a shop of charity organisation Oxfam. The full proceeds will go towards its activities.",
+    "sourceHash": "06ecc6bae248",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:1845cf3",
@@ -1056,17 +1100,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:1c09a31b",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Calls for sign language interpreters at press conferences and 112: 'A milestone and a complicated issue'",
-    "lead": null,
-    "sourceHash": "f712762fbcf0",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-17"
-  },
-  {
     "id": "news:1c29af6",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1439,6 +1472,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:20af2773",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Six-year-old girl dies after falling from ride at Christmas market in France",
+    "lead": "A six-year-old girl died at a Christmas market in France on Sunday morning, reportedly because a gondola came loose from a ride. The girl was taken to hospital in critical condition, but died there from her injuries.",
+    "sourceHash": "6a3607ecca51",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:20bbffe0",
@@ -1881,6 +1925,17 @@
     "translated": "2026-11-28"
   },
   {
+    "id": "news:2581c8f2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Femke Kok had never been disqualified before. Until Sunday",
+    "lead": null,
+    "sourceHash": "52e203b9099b",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:25844fce",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1945,6 +2000,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:2651bec8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "AI transformed mathematics, but human thinking remains valuable. 'The process matters'",
+    "lead": null,
+    "sourceHash": "870e6fc6f433",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
+    "id": "news:265f3a33",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Readers' reactions: We will have to live with herring gulls on flat roofs",
+    "lead": null,
+    "sourceHash": "596b598c810f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:26950e3",
@@ -2211,6 +2288,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:28a00267",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Vorto",
+    "lead": null,
+    "sourceHash": "e0d279537212",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:28e5ce57",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2396,6 +2484,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:2b2e3081",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Court temporarily suspends decision to revoke ON! licence",
+    "lead": null,
+    "sourceHash": "7733eb1a4ed1",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:2b360161",
@@ -2695,17 +2794,6 @@
     "translated": "2026-12-16"
   },
   {
-    "id": "news:2f0402ab",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Fernandes: relegation will not happen to Manchester United",
-    "lead": "Captain Bruno Fernandes does not believe Manchester United will be relegated. \"That will not happen to us. Other teams might, but not us. We will get out of this\", the Portuguese told Sky Sports after the 3-2 defeat to league leaders Arsenal, which left Manchester United in last place in the Premier League table after sixteen matchdays. \"It doesn't matter whether we are at the bottom before or after Christmas, I am sure we are not going to be relegated. I believe in this team\", said Fernandes, who scored Manchester's two goals.",
-    "sourceHash": "b894faf71271",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-20"
-  },
-  {
     "id": "news:2f3db12b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2781,17 +2869,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:301d0fc9",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Mbappé fires Real Madrid to victory over Deportivo",
-    "lead": "Real Madrid strengthened second place in the Spanish league with a 3-0 win over Deportivo from A Coruña. Star player Kylian Mbappé scored the first two goals for the side coached by José Mourinho, and Jude Bellingham scored the third.",
-    "sourceHash": "54f19c3c4690",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-21"
   },
   {
     "id": "news:30541c37",
@@ -3023,6 +3100,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-11"
+  },
+  {
+    "id": "news:330392cc",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live: Russia hits Kyiv again with deadly attack",
+    "lead": null,
+    "sourceHash": "1fc6deb8e802",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:333d2c04",
@@ -3443,6 +3531,17 @@
     "translated": "2026-12-17"
   },
   {
+    "id": "news:37ad3d9d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Trump does not sign law on US chip exports, but does not stop it either",
+    "lead": "US President Donald Trump said on Sunday that he will not sign a law already passed by Congress that restricts the export of US chips. He says he will, however, allow the law to take effect without his signature.",
+    "sourceHash": "d443e853c57e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:38175b4d",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3619,6 +3718,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:3933a235",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Boot also thinks he plays his best tennis when he keeps his mouth shut",
+    "lead": null,
+    "sourceHash": "935f7c67c444",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:393bec40",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3685,17 +3795,6 @@
     "translated": "2026-12-27"
   },
   {
-    "id": "news:3a0ef97e",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Hockey players win against Spain in Pro League after four defeats",
-    "lead": "The Dutch hockey players have claimed their first win in the Pro League after four defeats. The team of head coach Jeroen Delmee beat Spain 4-3 in Valencia.",
-    "sourceHash": "88e45ddd84bb",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-20"
-  },
-  {
     "id": "news:3a25f200",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3729,6 +3828,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:3a77bf8e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The provisional nominations for the Grammatical Structure of the Decade",
+    "lead": null,
+    "sourceHash": "eae11f013e40",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:3a92a635",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3760,6 +3870,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:3ab11819",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cinco",
+    "lead": null,
+    "sourceHash": "b5d17bb2750c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:3ab1c1e4",
@@ -3804,6 +3925,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:3ba08e75",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Martin Schindler sends Ally Pally into ecstasy: beer flies around after nine-darter at World Championship",
+    "lead": "Throwing a nine-darter at the World Championship: as a darts player, there is no other way to send the fans into such ecstasy. And Martin Schindler can now talk about it from experience. On Sunday evening, the German sent beer flying through the air of The Great Hall at Ally Pally.",
+    "sourceHash": "dd2a35f2f7ce",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:3bfd0ef5",
@@ -4191,6 +4323,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:40d15ab7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Chemistry professor Saičić heading for victory in Serbian presidential election",
+    "lead": "Radomir Saičić is on the verge of winning the Serbian presidential election. This is reported by research agency Crta. The 65-year-old chemistry professor has received almost 84 percent of the votes. Saičić is supported by the student movement that also won the parliamentary elections in October.",
+    "sourceHash": "778e0975de71",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:40d5d92a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4411,6 +4554,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:44512f34",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Court temporarily suspends decision to revoke ON!'s licence",
+    "lead": "The decision to revoke the licence of Ongehoord Nederland (ON!) from 1 January is being temporarily postponed. ON! had objected to the decision by Minister <entity id=\"person:rianne-letschert\">Rianne Letschert</entity> (<entity id=\"org:ministerie-van-onderwijs-cultuur-en-wetenschap\">OCW</entity>) to revoke the aspirant broadcaster's licence.",
+    "sourceHash": "83402fb9d56f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:44e91505",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4510,6 +4664,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:4534ea63",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Briljant",
+    "lead": null,
+    "sourceHash": "c5eb20e21098",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:453f0338",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4552,6 +4717,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:45e1fa1d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "What transport company cannot do, this pellet maker can: charge e-trucks",
+    "lead": "Transport companies often have too little capacity on the electricity grid to charge e-trucks. Wood fibre company Plospan does have sufficient power for twelve charging points.",
+    "sourceHash": "1086fc5f82d1",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:465cb0a9",
@@ -4849,6 +5025,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:49d6bab0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Car drives into house in Poortugaal: driver dies with stab wounds, link to incident at football club",
+    "lead": "A car drove into a house on Kruisdijk in Poortugaal on Sunday evening. The damage to the house is enormous. The driver of the car turned out to have multiple stab wounds and died at the scene. According to the <entity id=\"org:politie\">politie</entity>, the accident has a link to an earlier stabbing incident on Sunday afternoon at the football club in Poortugaal.",
+    "sourceHash": "641f58e2c4c1",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:49fb7161",
@@ -5203,6 +5390,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:4ec445de",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Radomir Saicic of Student List most likely new president of Serbia, wins with over 80 per cent of the vote",
+    "lead": "In October this year, Student List already won the parliamentary elections, dealing a clear defeat to the autocratic leader Aleksandar Vucic of the Serbian Progressive Party (SNS). At 33 per cent, turnout for Sunday's presidential election was historically low.",
+    "sourceHash": "e5f59482fbf3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:4ec6a415",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5467,17 +5665,6 @@
     "translated": "2026-12-27"
   },
   {
-    "id": "news:518f98a9",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Angry face",
-    "lead": "Granddaughter Myrthe, aged 4, may finally go to primary school. When collecting her after school, she comes out with an angry face.",
-    "sourceHash": "7e2855607782",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-21"
-  },
-  {
     "id": "news:519249f3",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5676,6 +5863,17 @@
     "translated": "2026-12-17"
   },
   {
+    "id": "news:5432e310",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Boy (14) from the Netherlands arrested after attack on wrong address in Antwerp",
+    "lead": "A fourteen-year-old boy from the Netherlands has been arrested after a suspected attack on the wrong address in Antwerp. On Friday night to Saturday, the teenager set off heavy fireworks at a home, but was probably supposed to be in the next street.",
+    "sourceHash": "e05c72a8c2cc",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:54cba2c3",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5839,6 +6037,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:56cb18a6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Forecast: chemistry professor wins Serbian presidential election, by a large majority",
+    "lead": "Radomir Saičić is on the verge of winning the Serbian presidential election, research agency Crta reports. The ballot was boycotted by the main opposition party and overshadowed by a fatal explosion in an ammunition factory in early December.",
+    "sourceHash": "ba2ccb6bd652",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:56e01a86",
@@ -6114,6 +6323,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:5adf2ffe",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Court temporarily suspends decision to revoke ON! licence",
+    "lead": "The decision to revoke the licence of Ongehoord Nederland (ON!) from 1 January is being suspended. ON! had objected to the decision by Minister <entity id=\"person:rianne-letschert\">Rianne Letschert</entity> (<entity id=\"org:ministerie-van-onderwijs-cultuur-en-wetenschap\">OCW</entity>) to revoke the aspirant broadcaster's licence.",
+    "sourceHash": "c97512be74d5",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:5aeeac8",
@@ -7506,11 +7726,11 @@
     "language": "en",
     "sourceLanguage": "nl",
     "title": "Wedding in Germany with hundreds of guests ends in mass brawl",
-    "lead": "A wedding in the German city of Gelsenkirchen with about 500 guests got completely out of hand last night, on Boxing Day. Dozens of attendees got into an argument with each other, which resulted in a huge brawl. Several people were injured. One of them had to go to hospital. Gelsenkirchen police write that between fifty and a hundred people were involved in the fight. After the owner of the banquet hall raised the alarm, police turned out with many officers. Once on site, the two arguing groups were separated and the party was ended. Bar, chairs and crockery destroyed By then, a lot of damage had already been done. Among other things, a wooden bar, chairs and crockery were destroyed. Police estimate the damage at around 5,000 euros. Two suspects among the partygoers, a 24-year-old man and a 31-year-old man of no fixed abode, were temporarily detained. After police established their identity and bail was paid, the men were released. It is unclear what triggered the brawl. Police write that a criminal investigation has been launched.",
-    "sourceHash": "18753b5bd05a",
+    "lead": "A wedding in the German city of Gelsenkirchen with around 500 guests got completely out of hand last night, on Boxing Day. Dozens of attendees got into a fight, which resulted in a huge brawl. Several people were injured. One of them had to go to hospital. Gelsenkirchen police write that between fifty and one hundred people were involved in the altercation. After the owner of the banquet hall raised the alarm, police turned out with many officers. Once on location, the two arguing groups were separated and the party was ended. Bar, chairs and crockery destroyed By then, considerable damage had already been done. Among other things, a wooden bar, chairs and crockery were destroyed. Police estimate the damage at around 5,000 euros. Two suspects from among the partygoers, a 24-year-old man and a 31-year-old man of no fixed abode, were temporarily detained. After police established their identity and bail was paid, the men were released. It is unclear what prompted the brawl. Police write that a criminal investigation has been launched.",
+    "sourceHash": "1431e911f0dc",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-27"
+    "translated": "2026-12-28"
   },
   {
     "id": "news:5e4f0de",
@@ -7544,6 +7764,61 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:5e4f103",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "French girl (6) dies after falling from roller coaster at Christmas market",
+    "lead": "In France, a 6-year-old girl has died after falling from a roller coaster at a Christmas market. She was taken to hospital seriously injured and died there from her injuries, French media report. The accident took place in La Grande-Motte in southern France, near Montpellier. The girl was visiting the Christmas market with her grandparents. The girl was taking a ride on the roller coaster and fell from the carriage when it came loose, French media report. During her fall, she reportedly suffered a heavy blow to her chest and other injuries. Owner arrested The attraction is being inspected by the French authorities. The owner has been arrested and questioned. According to the mayor, the attraction appears to be new. Because of the accident, all festivities planned for today and tomorrow have been cancelled.",
+    "sourceHash": "3dfc020ba588",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
+    "id": "news:5e4f104",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "34 people beheaded in Mozambique, tens of thousands flee escalating violence",
+    "lead": "In northern Mozambique, 34 people have been beheaded according to the police. Another sixteen people are missing. In the region, tens of thousands of people have fled in recent weeks due to flaring violence. The attacks took place last Sunday in the northern province of Niassa, Mozambique's deputy police chief, Aquilasse Capangula, told news agency DPA. According to the archbishop of the neighbouring province of Nampula, Inácio Saúre, armed men stormed a church during a Catholic mass. They took the churchgoers hostage and led all the men away. Later, according to the archbishop, it turned out that the men had been killed. He spoke of a massacre. Fighting with jihadists In northern Mozambique, fighting has been going on since 2017 between the government army and jihadists. The insurgency began in the far northern province of Cabo Delgado. The jihadist group is affiliated with terror group Islamic State (IS) and was declared a terrorist organisation by the United States in 2021. Two years later, the European Union also placed the group on a sanctions list . With the help of foreign troops, the Mozambican army initially managed to push back the jihadists, but since 2024 the number of attacks has been increasing again, DPA writes. Mozambique receives foreign aid from Rwanda and Tanzania, among others . In recent weeks, the violence has spread to the neighbouring provinces of Nampula and Niassa. In response, the army has sent more soldiers to the north. According to Capangula, security forces have the situation in the region under control. 68,000 people displaced The Norwegian humanitarian organisation Norwegian Refugee Council (NRC) already reported on 18 December that in less than three weeks nearly 68,000 people in northern Mozambique had fled their homes due to increasing violence, kidnappings and the destruction of houses and infrastructure. Mozambique is one of the poorest countries in the world. Since the beginning of this year, according to NRC, nearly half a million people have been displaced in the East African country.",
+    "sourceHash": "40acef747868",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
+    "id": "news:5e4f11e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Chemistry professor heading for huge election victory in Serbia",
+    "lead": "65-year-old Radomir Saicic of the Serbian Student List appears to have won the presidential election with an overwhelming majority. According to preliminary results, the chemistry professor receives more than 82 percent of the votes. With this result, Saicic clearly defeats Ivica Dacic, the leader of the Socialist Party of Serbia and current Minister of <entity id=\"org:tweede-kamer-commissie-biza\">Binnenlandse Zaken</entity>. According to the results, he received about 10 percent of the votes. The independent Serbian election observer CRTA paints a similar picture based on a sample at 500 polling stations. CRTA speaks of 83.7 percent of the votes for Saicic and 9.2 percent for Dacic. The third candidate, Bogoljub Karić (5 percent), congratulated Saicic on his victory and wished him success in advance. Victory already claimed The official result still has to be determined by the Serbian electoral commission, although the Student List is not waiting for that. The students have already claimed victory. Saicic, a chemistry professor at the University of Belgrade with no political experience, said in an initial reaction: \"We want Serbia to become a country that others look up to.\" Successor to Vucic Saicic will succeed President Vucic, who resigned in September. The Student List, the party that emerged from the massive student protests against Vucic's regime, won the early parliamentary elections in October. Vucic's party, the Serbian Progressive Party, boycotted the presidential election and called on its supporters not to vote. Turnout, at 33.2 percent according to CRTA, was therefore a lot lower than in 2022, when turnout was 58.6 percent.",
+    "sourceHash": "7b4c2f0ae7e0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
+    "id": "news:5e4f122",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Trump suddenly refuses to sign 'anti-ASML law', but does not block it either",
+    "lead": "US President Trump suddenly says he will not put his signature to a series of laws that have major consequences for Dutch company ASML. He calls the laws unnecessary and harmful to the relationship between the US and China. Trump has long been critical of the Export Controls Modernization Act, which is intended to drastically restrict the export of chips. Nevertheless, he said on Thursday that he would sign the laws . He is going back on that today in a statement on social media. At the same time, the president says on social media that he will not stop the Export Controls Modernization Act. That means the package of export laws will soon take effect anyway. The US president has ten days to sign passed laws, but this is not required to enact them. Match Act The House of Representatives and <entity id=\"org:eerste-kamer\">de Senaat</entity> have already approved the package. One of the laws in the package is the Match Act. This law means a restriction on the export of ASML's chip machines to China. The Dutch company fears losing a large part of its turnover due to the US law. China accounts for about a fifth of annual turnover. The Dutch <entity id=\"org:regering\">regering</entity> tried in vain with diplomatic pressure to stop the law.",
+    "sourceHash": "8bf77ff59ff5",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
+    "id": "news:5e4f125",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ongehoord Nederland retains broadcasting licence for now after all, judge rules",
+    "lead": "Broadcaster Ongehoord Nederland retains its broadcasting licence for now after all. <entity id=\"person:rianne-letschert\">Minister Letschert</entity> (<entity id=\"org:ministerie-van-onderwijs-cultuur-en-wetenschap\">Onderwijs, Cultuur en Wetenschap</entity>) removed ON! from the public broadcasting system as of 1 January, but the preliminary relief judge has suspended this decision. ON! announced this last night in a video on X. A spokesperson for the ministry of OCW confirmed the news to ANP. \"The battle is not over yet, but this is an important first step\", ON! says on social media. The preliminary relief judge has not made a final decision on the matter. On Friday 8 January the request for a new suspension will be heard, the judge ruled on Christmas Eve. 'Defend our case' \"This gives us the space to defend our case and win back our place\", is said in the video from ON!. It is unclear why the broadcaster announced the news two days after the ruling. The reasoning of the preliminary relief judge has not been made public. According to ANP, one factor weighed was that the broadcaster might already have had to start winding down the organisation before 1 January. Partly due to additional objection documents submitted, there would have been too little time to reach a substantive ruling. The withdrawal of the broadcasting licence happened because of a series of incidents. Among other things, ON! was fined for a broadcast in which understanding was shown for some statements by Hitler. Earlier, the controversial broadcaster had been reprimanded for spreading false information and a lack of transparency about its spending.",
+    "sourceHash": "039213bb2353",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:5e50feb4",
@@ -7656,6 +7931,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:5f9b0bd",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Personalia Monday 28 December",
+    "lead": "New job? Email personalia@fd.nl, with a high-resolution photo and a job description in Dutch.",
+    "sourceHash": "0d5d8ec593c9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:5fd1c1bf",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7731,6 +8017,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-18"
+  },
+  {
+    "id": "news:60e2ccf1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Takeover of power in Serbia complete: Saicic, candidate of the Student List, wins presidential election",
+    "lead": null,
+    "sourceHash": "bd64d35b261c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:61167ded",
@@ -7951,6 +8248,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:62d229b9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Beau Greaves first woman ever in last sixteen of World Darts Championship after win over Drayton",
+    "lead": "Beau Greaves reached the last sixteen of the World Darts Championship on Sunday as the first woman ever. 'Beau 'n' Arrow' defeated Jack Drayton 4-2 and is now ahead of Fallon Sherrock as the best woman ever at Ally Pally.",
+    "sourceHash": "2fede1f7e0ae",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
+    "id": "news:62efd29a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Battered Chris Huizinga surprises at NK after cycling accident: 'Impressive what he is doing'",
+    "lead": "Chris Huizinga is skating the NK allround with multiple bruises on his back. The skater from Groningen is skating in pain after falling hard in a cycling accident last week. Yet he won the 5,000 metres on Sunday and is second in the standings.",
+    "sourceHash": "617d0cf79d27",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:63651c17",
@@ -8580,6 +8899,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:6ac4037d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "AI will redraw the boundaries of companies",
+    "lead": null,
+    "sourceHash": "30dd048f1c9f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:6ad70671",
     "language": "en",
     "sourceLanguage": "nl",
@@ -8776,6 +9106,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:6d70bda4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Read back | World Darts Championship | Joy and relief for Littler after third-round win",
+    "lead": "Good evening and welcome to this liveblog. Here we will keep you updated on the World Darts Championship. Enjoy!",
+    "sourceHash": "81a20670c9a2",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:6d947e2",
@@ -9031,17 +9372,6 @@
     "translated": "2026-12-17"
   },
   {
-    "id": "news:71d586d1",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "League leaders PSV narrowly beat PEC before winter break",
-    "lead": "Winter champions PSV enter the winter break with a narrow win over PEC Zwolle: 1-0.",
-    "sourceHash": "1b8229bc150a",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-20"
-  },
-  {
     "id": "news:71d6c1cf",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9262,6 +9592,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:74e9c83d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Despite concerns about Hormuz and AI, investors posted share price gains in 2026",
+    "lead": "A year full of AI and energy concerns did not stand in the way of the stock markets. Europe even performed better than the US. The AEX broke through the 1000-point mark for the first time.",
+    "sourceHash": "c37c7af07dc1",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:75295811",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9320,12 +9661,12 @@
     "id": "news:756a75",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Caribbean countries offer mediation between US and Cuba",
+    "title": "Live: Caribbean countries offer mediation between US and Cuba",
     "lead": null,
-    "sourceHash": "7e514e834305",
+    "sourceHash": "064a3e6cdb68",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-27"
+    "translated": "2026-12-28"
   },
   {
     "id": "news:75721c9a",
@@ -9680,6 +10021,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:79a1b6aa",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Will 'person of the year' Dario Amodei save us from dangerous AI, or will he unleash it upon us?",
+    "lead": null,
+    "sourceHash": "77f3cc5006d5",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:79c93321",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9757,6 +10109,17 @@
     "translated": "2026-12-18"
   },
   {
+    "id": "news:7ad63eae",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Epiphany",
+    "lead": "A family member has had a burnout for some time. Today I receive an unexpected WhatsApp message: \"I have finally found myself.\" I am happy, but also a little surprised.",
+    "sourceHash": "59754e602b7f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:7ad960f1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9788,6 +10151,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:7b869a82",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Dead (39) after car crashes into home in Poortugaal, victim had stab wounds",
+    "lead": "A 39-year-old man from Rotterdam Hoogvliet died last night after crashing his car into a home on the Kruisdijk in Poortugaal. This is confirmed by the <entity id=\"org:politie\">politie</entity>. The victim had stab wounds, which were presumably sustained earlier in the evening.",
+    "sourceHash": "52f7484e1666",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:7bb66965",
@@ -10063,6 +10437,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:7f96a05",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'The Netherlands may embrace me', but the 2.08-metre-tall Cor Dekker has not yet forgotten the booing against Barney",
+    "lead": "Born and raised in Bovenkarspel, but left for Norway for love fourteen years ago. Now that the 2.08-metre-tall Cor Dekker is pulling off upset after upset at the World Darts Championship, he knows what is what: \"Those who want to embrace me and consider me Dutch, may embrace me.\"",
+    "sourceHash": "a8dc01052997",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:7f9fe7b8",
@@ -10648,17 +11033,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:86f5ff7a",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Bird flu confirmed in Zegveld",
-    "lead": null,
-    "sourceHash": "b7b392ffbaba",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-28"
-  },
-  {
     "id": "news:87052b85",
     "language": "en",
     "sourceLanguage": "nl",
@@ -11058,12 +11432,12 @@
     "id": "news:8b47bdab",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Norwegian darts sensation Cor Dekker does not miss the Netherlands: 'Only the AVG'",
-    "lead": "Cor Dekker (39) caused another sensation at the World Darts Championship on Sunday by beating Kevin Doets. Dekker did so as a Norwegian, despite being born in the Netherlands. \"What do I miss about the Netherlands? Only the AVG.\"",
-    "sourceHash": "5cb1754c5b96",
+    "title": "Norwegian darts sensation Cor Dekker does not miss the Netherlands: 'Only the avg'tje'",
+    "lead": "Cor Dekker caused another sensation at the World Darts Championship on Sunday by beating Kevin Doets. Dekker did so as a Norwegian, even though he was born in the Netherlands. \"What do I miss about the Netherlands? Only the avg'tje.\"",
+    "sourceHash": "4e870318adbb",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-27"
+    "translated": "2026-12-28"
   },
   {
     "id": "news:8b581c8f",
@@ -11363,6 +11737,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:8faeae8f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Child on scooter seriously injured after collision with motorcyclist in Deventer",
+    "lead": "A young child on a scooter was injured on Sunday evening in a serious accident on the Roland Holstlaan in Deventer. The child collided with a motorcyclist. A trauma helicopter landed near the accident.",
+    "sourceHash": "1980ce4a13b5",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:8fc5af5e",
     "language": "en",
     "sourceLanguage": "nl",
@@ -11537,17 +11922,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-17"
-  },
-  {
-    "id": "news:92579586",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "The debate over Dilan Yesilgöz's leadership is merely treating the symptoms, say VVD members",
-    "lead": null,
-    "sourceHash": "9374af517864",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
   },
   {
     "id": "news:92716c81",
@@ -11812,6 +12186,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-17"
+  },
+  {
+    "id": "news:96fefceb",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ongehoord Nederland not definitely off the air after all: court temporarily suspends decision to revoke licence",
+    "lead": "The decision to revoke the licence of Ongehoord Nederland (ON!) from 1 January is being suspended. ON! had objected to the decision by Minister <entity id=\"person:rianne-letschert\">Rianne Letschert</entity> (<entity id=\"org:ministerie-van-onderwijs-cultuur-en-wetenschap\">OCW</entity>) to revoke the aspirant broadcaster's licence.",
+    "sourceHash": "f2208caaee6c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:970be1bb",
@@ -12100,6 +12485,28 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:9a5befb",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Precies vier",
+    "lead": null,
+    "sourceHash": "e7fcdf3c307a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
+    "id": "news:9aa2dc4c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Leaders Arsenal drop costly points, Manchester United move off embarrassing bottom spot",
+    "lead": "Arsenal have dropped costly points in the Premier League title race. Visiting fellow Londoners Crystal Palace, who are in the relegation zone, the leaders were held to a 1-1 draw. Manchester United moved off bottom spot by beating Nottingham Forest 2-0.",
+    "sourceHash": "693e697c3360",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:9ad2bed1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12340,6 +12747,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:9e44d33d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Leaders Arsenal drop points with 1-1 against Crystal Palace",
+    "lead": "Leaders Arsenal have dropped valuable points in the Premier League with a 1-1 draw at lowly Crystal Palace. Coach Mikel Arteta's team saw their lead over closest pursuers Manchester City shrink from six to four points: 38 to 34.",
+    "sourceHash": "ebfe7b38be86",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:9e83d833",
@@ -12749,6 +13167,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:a313cf7a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Stranded harbour porpoise on Ameland dies despite help from animal ambulance",
+    "lead": "A harbour porpoise was found on the beach on Ameland on Saturday. Despite help from the animal ambulance, the animal did not survive.",
+    "sourceHash": "9f8d8f20d40d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:a323a55f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12835,6 +13264,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:a48dadb0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Pedestrian killed in collision on A59 near Vlijmen",
+    "lead": "A pedestrian was hit by a car on the A59 near Vlijmen in Brabant on Sunday evening. The person died as a result, the <entity id=\"org:politie\">politie</entity> reports.",
+    "sourceHash": "96c78fa4951a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
+    "id": "news:a4cfb220",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Joost Zwagerman and Theo van Gogh led turbulent (sex) lives, but as a biographer do you have to write everything down?",
+    "lead": null,
+    "sourceHash": "e9ec8064b6b7",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:a4d376e8",
@@ -12939,12 +13390,12 @@
     "id": "news:a5faacb1",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "The dog that did not bark: in this crisis year, the economy did not flinch",
-    "lead": "Wars, inflation, AI and cyber threats: all the ingredients for an economic setback were present in 2026. But the economy ended the year wagging its tail.",
-    "sourceHash": "575638b45a6c",
+    "title": "All the ingredients for an economic setback were there, yet the economy ended this year wagging its tail",
+    "lead": "Wars, inflation, AI and cyber threats: all the ingredients for an economic setback were there in 2026. Yet the economy ended the year wagging its tail.",
+    "sourceHash": "e9e9dc097cb6",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-28"
   },
   {
     "id": "news:a6350638",
@@ -13055,6 +13506,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-12"
+  },
+  {
+    "id": "news:a722b814",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The actors are flawless, it is all beautifully made and yet I do not feel it",
+    "lead": "Kitty Herweijer writes three times a week about what occupies her.",
+    "sourceHash": "7f2ffd211ef7",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:a725de1a",
@@ -13211,17 +13673,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:a8f94434",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Anyone who does not know the 'kapotje' can also use a rubber sleeve or foreskin cover",
-    "lead": null,
-    "sourceHash": "124f7e8aa84f",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-18"
-  },
-  {
     "id": "news:a905e5d4",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13253,17 +13704,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:a94056ac",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Damage from railway sabotage repaired on Coevorden-Germany line",
-    "lead": "Trains between Coevorden and Germany are running according to the timetable again from today. The damage caused by sabotage along the railway has been repaired.",
-    "sourceHash": "139b31670ae1",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-21"
   },
   {
     "id": "news:a95b531",
@@ -13407,6 +13847,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:aae1b231",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Big surprise in Expeditie Robinson: from completely written off to complete comeback",
+    "lead": "Expeditie Robinson entered a new phase on Sunday evening: no more two camps, but every person for themselves. One contestant had to leave the game just before the merge dinner and another was allowed to make an entrance from Revenge Island. Warning: this article contains spoilers. Do not read further if you still want to watch.",
+    "sourceHash": "e0021f401d2a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:aae44cdd",
@@ -13607,6 +14058,17 @@
     "translated": "2026-12-15"
   },
   {
+    "id": "news:ad913601",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Dentists and orthodontists warn against brace treatment by incompetent healthcare providers",
+    "lead": null,
+    "sourceHash": "9ac003824f77",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:ad9d84c2",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13715,6 +14177,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:ae5d801d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Aan Zet",
+    "lead": null,
+    "sourceHash": "0ca9c42013e9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:ae72b010",
@@ -13924,6 +14397,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:b09e3d72",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Arsenal drop points at bottom club Crystal Palace (1-1)",
+    "lead": null,
+    "sourceHash": "ffbc66b41a2b",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:b0b0f843",
@@ -14245,6 +14729,17 @@
     "translated": "2026-12-11"
   },
   {
+    "id": "news:b500bf96",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Man with stab wounds drives car into house in Poortugaal and dies",
+    "lead": "A 39-year-old man from Hoogvliet died on Sunday evening. He drove his car into a house on Kruisdijk in Poortugaal, the <entity id=\"org:politie\">politie</entity> reports. The man turned out to have multiple stab wounds.",
+    "sourceHash": "cd8f4dcab703",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:b511619e",
     "language": "en",
     "sourceLanguage": "nl",
@@ -14287,17 +14782,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:b5d492f1",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Europe's growing hostility to Russians is self-harming",
-    "lead": "The EU is, in effect, helping Vladimir Putin justify his dictatorship to the Russian people, writes Yulia Navalnaya.",
-    "sourceHash": "f6a363e7face",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-19"
   },
   {
     "id": "news:b5d70d4d",
@@ -15081,6 +15565,17 @@
     "translated": "2026-12-16"
   },
   {
+    "id": "news:bec55440",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "European of the year? A Canadian, an American and the Ukrainians",
+    "lead": "Europamania asked three prominent Dutch people in Brussels to look back on the year. From the digital euro to Pope Leo XIV and from Péter Magyar to wildfires in the Drôme.",
+    "sourceHash": "74211595455a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:bedb171b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15189,6 +15684,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:c039eae4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Karien van Gennip: 'Europe only remains standing if it dares to choose its own strength'",
+    "lead": "After the fall of the Berlin Wall, we outsourced our defence, energy and production. If we muddle through or give in to doom-mongering, we will not move forward.",
+    "sourceHash": "d2a7b05f9861",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:c0562c4f",
@@ -15367,6 +15873,17 @@
     "translated": "2026-12-18"
   },
   {
+    "id": "news:c25fc289",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Professor heading for big win in Serbian presidential elections",
+    "lead": "Radomir Saičić has a big lead in the Serbian presidential elections, the latest vote count shows. He is expected to win the election by a wide margin. The poll was boycotted by the main opposition party and overshadowed by a fatal explosion in an ammunition factory in early December.",
+    "sourceHash": "b29a37404f09",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:c2b37e78",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15420,17 +15937,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:c304168b",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Second-from-bottom Ipswich Town sacks coach O'Neil",
-    "lead": "Ipswich Town have sacked coach Gary O'Neil. This happened a few hours after the 4-0 defeat to Brighton in the Premier League. Ipswich thereby dropped to nineteenth place, second from bottom. Only Manchester United have fewer points.",
-    "sourceHash": "120eafb8394c",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-20"
   },
   {
     "id": "news:c31fd13a",
@@ -15915,17 +16421,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:c83c96d1",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "PSV captain Til after 1-0 against PEC: a terrible evening",
-    "lead": "PSV captain Guus Til spoke after the meagre win over PEC Zwolle (1-0) of a \"terrible\" evening. \"And that was not our fault,\" he said to ESPN, referring to the defensive style of play of the Zwolle side. \"I don't blame PEC, because they are visiting the champions, so it is impressive that they keep the 0-0 for so long, but it is not pleasant to watch.\"",
-    "sourceHash": "49aadcf44d16",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-21"
   },
   {
     "id": "news:c84bd2c3",
@@ -16467,17 +16962,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:ce1adc68",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "13-week scan leads to fewer late pregnancy terminations",
-    "lead": null,
-    "sourceHash": "120743b392b2",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-17"
-  },
-  {
     "id": "news:ce1b621b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -16509,6 +16993,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:ce4d2ee4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Koprol",
+    "lead": null,
+    "sourceHash": "19fc40e02aae",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:ce6c7138",
@@ -16720,6 +17215,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:d05372a8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Sudoku",
+    "lead": "Place the digits 1 to 9 in the diagram so that each digit appears exactly once in every row, column, nine bold-bordered 3x3 boxes and the four grey 3x3 boxes.",
+    "sourceHash": "e3ef981d015b",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:d0607086",
     "language": "en",
     "sourceLanguage": "nl",
@@ -16883,6 +17389,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:d27e3f08",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cijferblok",
+    "lead": null,
+    "sourceHash": "773ba346c5f3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:d28fb80d",
@@ -17732,17 +18249,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:dc11a639",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Canadian former chef who sold suicide kits faces demand for 25 years in prison",
-    "lead": "Canadian prosecutors have sought a prison sentence of 25 years for Kenneth Law. The 61-year-old former chef sold packages containing lethal substances and equipment online to people who wanted to end their lives. Packages from him also ended up in the Netherlands.",
-    "sourceHash": "76976d539f7a",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
-  },
-  {
     "id": "news:dc1bc31d",
     "language": "en",
     "sourceLanguage": "nl",
@@ -17985,17 +18491,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:df787cde",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Lecce become seventh Serie A club to sack their coach early",
-    "lead": "Lecce is the seventh club in Serie A this season to sack its coach early. The side in 16th place in the standings of Italy's top football division said farewell to Eusebio Di Francesco on Sunday. That was two days after the 5-1 home defeat to Inter.",
-    "sourceHash": "f3e1a62eb703",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-21"
-  },
-  {
     "id": "news:df7dec97",
     "language": "en",
     "sourceLanguage": "nl",
@@ -18117,6 +18612,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:e04f8ad0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "More than 53,000 electric cars with Dutch tax discount now driving abroad",
+    "lead": null,
+    "sourceHash": "48d1d276de46",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:e080ce4b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -18126,6 +18632,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:e0b35133",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Municipalities discourage use of personal budget (pgb)",
+    "lead": null,
+    "sourceHash": "268ff0450a54",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:e0c4240f",
@@ -18379,6 +18896,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-16"
+  },
+  {
+    "id": "news:e39b5e38",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Court case in Sevenum could lead to stricter rules for pesticides around homes",
+    "lead": null,
+    "sourceHash": "17dde31591cf",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:e3a22a2d",
@@ -18764,6 +19292,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:e8f9ad25",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Opinion: By buying out farmers, the Netherlands rewards the polluter",
+    "lead": null,
+    "sourceHash": "f42ef4c87adb",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:e94c8136",
@@ -19261,6 +19800,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:ee662e83",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The yen fell to its lowest level in forty years in 2026",
+    "lead": "Interventions were needed on the foreign exchange market to prevent the Japanese currency from slipping even further.",
+    "sourceHash": "5b2fa0ee57a1",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:ee94955c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -19303,6 +19853,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:eee416ac",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Voters are not blind to the self-enrichment, hypocrisy and incompetence of the autocratic right",
+    "lead": null,
+    "sourceHash": "64a95267baae",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:eef7466c",
@@ -19448,6 +20009,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:eff926f6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Top sport in the boardroom is a myth",
+    "lead": "Executives and directors like to bring up top sport to justify their exorbitant salaries. But that comparison is flawed, writes columnist Sophie van Gool.",
+    "sourceHash": "6e96b29683ad",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:f019356f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -19547,6 +20119,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:f1beb826",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "How Agatha Christie disappeared from her own life a hundred years ago",
+    "lead": null,
+    "sourceHash": "ffad72af9245",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:f1e01de2",
     "language": "en",
     "sourceLanguage": "nl",
@@ -19644,17 +20227,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:f29fddc5",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Foundation takes Odido to court and demands at least 500 euros per affected person",
-    "lead": "More than 500,000 people are taking part in a mass claim against telecom company Odido over the major data leak in February. Privacy foundation Consumers United in Court (CUIC) has gone to the court in The Hague. The foundation demands compensation of at least 500 euros per affected person.",
-    "sourceHash": "4de45e205656",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-27"
   },
   {
     "id": "news:f2af9991",
@@ -20199,12 +20771,12 @@
     "id": "news:fa27ef8a",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "In 'Stephanie First', Stephanie Louwrier becomes a dictator: 'We take our democracy too much for granted'",
+    "title": "How do you make a TV programme for children about a dictator? 'I hope that after watching, children are more aware of democracy'",
     "lead": "In a new TV programme, Stephanie Louwrier builds her own dictatorship. During filming - she was heavily pregnant - her heels were taken off for her and someone stood ready with a fan. \"I was treated like a queen.\"",
-    "sourceHash": "47b67bc76bcf",
+    "sourceHash": "c71aa314a2a6",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-28"
   },
   {
     "id": "news:fa2a6c79",
@@ -20603,6 +21175,17 @@
     "translated": "2026-12-16"
   },
   {
+    "id": "news:fdf6d46a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "25 years of getting used to it",
+    "lead": "Be honest: do you ever still convert a euro amount into guilders? Friday marks exactly 25 years since euro coins and banknotes entered circulation.",
+    "sourceHash": "834a94661048",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
+  },
+  {
     "id": "news:fe1eb95b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -20788,6 +21371,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-17"
+  },
+  {
+    "id": "news:ff6aea61",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "14-year-old carries out attack in Antwerp, but presumably at the wrong address",
+    "lead": "A 14-year-old Dutch boy was arrested in Antwerp in the night from Friday to Saturday on suspicion of having carried out an attack on a house. The boy probably got the address wrong, Belgian media write.",
+    "sourceHash": "fa18c8f40eec",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-28"
   },
   {
     "id": "news:ff8131f7",
