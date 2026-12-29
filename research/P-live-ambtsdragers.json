@@ -1,127 +1,127 @@
 {
   "workstream": "P",
-  "generatedAt": "2026-12-28T00:00:00.000Z",
+  "generatedAt": "2026-12-29T00:00:00.000Z",
   "endpointsUsed": [
     {
       "url": "https://www.rijksoverheid.nl/regering/bewindspersonen",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Rijksoverheid bewindspersonen"
     },
     {
       "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/FractieZetelPersoon?$filter=TotEnMet eq null&$expand=Persoon,FractieZetel($expand=Fractie)&$format=json&$top=250",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "FractieZetelPersoon (huidige leden, met Persoon en Fractie)"
     },
     {
       "url": "https://www.eerstekamer.nl/alle_leden",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Eerste Kamer alle leden"
     },
     {
       "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/FractieZetelPersoon?$filter=TotEnMet ne null&$orderby=ApiGewijzigdOp desc",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "FractieZetelPersoon (gesloten rijen, laatst gewijzigd eerst)"
     },
     {
       "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/Fractie?$filter=DatumInactief eq null",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Fractie (actieve fracties met AantalZetels)"
     },
     {
       "url": "https://gegevensmagazijn.tweedekamer.nl/OData/v4/2.0/CommissieZetelVastPersoon?$filter=CommissieZetel/Commissie/Afkorting eq 'PRES'",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Presidium (Voorzitter en ondervoorzitters van de Tweede Kamer)"
     },
     {
       "url": "https://www.eerstekamer.nl/fracties",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Eerste Kamer fracties en fractiebesturen"
     },
     {
       "url": "https://identifier.overheid.nl/tooi/id/gemeente?format=json",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "TOOI gemeenten"
     },
     {
       "url": "https://organisaties.overheid.nl/export/Gemeenten.csv",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Register gemeenten"
     },
     {
       "url": "https://organisaties.overheid.nl/export-medewerkers/Gemeenten.csv",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Register medewerkers gemeenten"
     },
     {
       "url": "https://opendata.cbs.nl/ODataCatalog/Tables?$format=json&$filter=startswith(Title%2C'Gebieden%20in%20Nederland')&$select=Identifier,Title,Modified,Period",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "CBS catalogus"
     },
     {
       "url": "https://opendata.cbs.nl/ODataApi/odata/86247NED/TypedDataSet?$select=Code_1,Naam_2,Code_28,Naam_29",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "CBS 86247NED"
     },
     {
       "url": "https://identifier.overheid.nl/tooi/id/provincie?format=json",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "TOOI provincies"
     },
     {
       "url": "https://organisaties.overheid.nl/export/Provincies.csv",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Register provincies"
     },
     {
       "url": "https://organisaties.overheid.nl/export-medewerkers/Provincies.csv",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Register medewerkers provincies"
     },
     {
       "url": "https://identifier.overheid.nl/tooi/id/waterschap?format=json",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "TOOI waterschappen"
     },
     {
       "url": "https://organisaties.overheid.nl/export/Waterschappen.csv",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Register waterschappen"
     },
     {
       "url": "https://organisaties.overheid.nl/export-medewerkers/Waterschappen.csv",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Register medewerkers waterschappen"
     },
     {
       "url": "https://www.rijksoverheid.nl/themas/overheid-en-democratie/provincies/commissaris-van-de-koning/overzicht/commissarissen-van-de-koning",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Rijksoverheid overzicht commissarissen van de Koning"
     },
     {
       "url": "https://www.rijksoverheid.nl/regering/over-de-regering/kabinetten-sinds-1945/kabinet-jetten",
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "notes": "Rijksoverheid kabinetspagina"
     }
   ],
   "organizations": [
     {
-      "id": "org:gemeenteraad-hilversum",
-      "slug": "gemeenteraad-hilversum",
-      "name": "Gemeenteraad van Hilversum",
+      "id": "org:gemeenteraad-tilburg",
+      "slug": "gemeenteraad-tilburg",
+      "name": "Gemeenteraad van Tilburg",
       "type": "elected",
       "subtype": "gemeenteraad",
       "branch": "decentraal-lokaal",
       "level": "lokaal",
       "country": "nederland",
       "aliases": [
-        "Gemeenteraad Hilversum",
-        "Gemeenteraad van Hilversum"
+        "Gemeenteraad Tilburg",
+        "Gemeenteraad van Tilburg"
       ],
-      "parent": "org:gemeente-hilversum",
+      "parent": "org:gemeente-tilburg",
       "partOf": [
-        "org:gemeente-hilversum"
+        "org:gemeente-tilburg"
       ],
-      "description": "De gemeenteraad van Hilversum vertegenwoordigt de inwoners en staat aan het hoofd van de gemeente. De raad telt 37 leden, die om de vier jaar rechtstreeks worden gekozen. Hij stelt de begroting en de verordeningen vast en controleert het college van burgemeester en wethouders.",
+      "description": "De gemeenteraad van Tilburg vertegenwoordigt de inwoners en staat aan het hoofd van de gemeente. De raad telt 45 leden, die om de vier jaar rechtstreeks worden gekozen. Hij stelt de begroting en de verordeningen vast en controleert het college van burgemeester en wethouders.",
       "legalSource": {
         "label": "Gemeentewet art. 7 en art. 8",
         "url": "https://wetten.overheid.nl/BWBR0005416#TiteldeelII_HoofdstukII_Artikel8"
@@ -129,7 +129,7 @@
       "website": null,
       "established": null,
       "dissolved": null,
-      "seatsCount": 38,
+      "seatsCount": 43,
       "employeeCount": {
         "budgeted": null,
         "actual": null,
@@ -139,7 +139,7 @@
       "sources": [
         {
           "source": "src:koop-gemeenten",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         },
         {
@@ -2583,6 +2583,39 @@
       ]
     },
     {
+      "id": "pos:raadslid-tilburg",
+      "slug": "raadslid-tilburg",
+      "title": "Lid gemeenteraad van Tilburg",
+      "organization": "org:gemeenteraad-tilburg",
+      "type": "elected",
+      "fillMethod": "verkiezing",
+      "entryModes": [
+        "gekozen"
+      ],
+      "termLengthMonths": null,
+      "seatsCount": 43,
+      "legalBasis": {
+        "label": "Gemeentewet",
+        "url": "https://wetten.overheid.nl/BWBR0005416"
+      },
+      "exOfficioOf": [],
+      "sources": [
+        {
+          "source": "src:koop-gemeenten",
+          "retrieved": "2026-09-18",
+          "confidence": "high"
+        },
+        {
+          "source": "src:gemeentewet",
+          "retrieved": "2026-09-17",
+          "confidence": "high"
+        }
+      ],
+      "aliases": [
+        "Lid gemeenteraad van Tilburg"
+      ]
+    },
+    {
       "id": "pos:raadslid-urk",
       "slug": "raadslid-urk",
       "title": "Lid gemeenteraad van Urk",
@@ -3442,7 +3475,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -3489,7 +3522,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -3598,7 +3631,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -3707,7 +3740,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -3750,7 +3783,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -3829,7 +3862,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -3902,7 +3935,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -3944,7 +3977,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4120,7 +4153,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4162,7 +4195,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4204,7 +4237,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4246,7 +4279,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4421,7 +4454,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4499,7 +4532,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4541,7 +4574,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4619,7 +4652,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4692,7 +4725,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -4842,7 +4875,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -5090,7 +5123,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -5199,7 +5232,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -5245,7 +5278,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -5448,7 +5481,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -5563,7 +5596,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -5930,7 +5963,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6102,7 +6135,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6144,7 +6177,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6264,7 +6297,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6305,7 +6338,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6471,7 +6504,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6592,7 +6625,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6634,7 +6667,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6747,7 +6780,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6837,7 +6870,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6911,7 +6944,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -6971,7 +7004,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -7013,7 +7046,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -7055,7 +7088,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -7159,7 +7192,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -7233,7 +7266,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -7275,7 +7308,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -8367,7 +8400,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -8408,7 +8441,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -8454,7 +8487,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -8572,7 +8605,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -8614,7 +8647,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -8718,7 +8751,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -8791,7 +8824,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -8909,7 +8942,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9116,7 +9149,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9189,7 +9222,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9262,7 +9295,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9304,7 +9337,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9346,7 +9379,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9506,7 +9539,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9548,7 +9581,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9590,7 +9623,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -9668,7 +9701,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -10266,7 +10299,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -10577,7 +10610,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -10619,7 +10652,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -10788,7 +10821,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -10897,7 +10930,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11247,7 +11280,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11356,7 +11389,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11461,7 +11494,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11579,7 +11612,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11657,7 +11690,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11699,7 +11732,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11746,7 +11779,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11789,7 +11822,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11898,7 +11931,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -11940,7 +11973,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -12163,7 +12196,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -12382,7 +12415,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -12424,7 +12457,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -12466,7 +12499,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -12611,7 +12644,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -13047,7 +13080,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -13089,7 +13122,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -13157,7 +13190,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -13333,7 +13366,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -13478,7 +13511,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -13767,7 +13800,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -13840,7 +13873,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14011,7 +14044,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14053,7 +14086,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14099,7 +14132,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14177,7 +14210,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14256,7 +14289,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14365,7 +14398,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14479,7 +14512,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14885,7 +14918,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -14993,7 +15026,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -15035,7 +15068,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -15139,7 +15172,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -15294,7 +15327,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -15336,7 +15369,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -15596,7 +15629,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -15669,7 +15702,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -15711,7 +15744,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -15903,7 +15936,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -16115,7 +16148,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -16188,7 +16221,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -16230,7 +16263,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -16272,7 +16305,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -16582,7 +16615,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -16667,7 +16700,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -16911,7 +16944,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -17051,7 +17084,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -17223,7 +17256,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -17856,7 +17889,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -17898,7 +17931,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -18131,7 +18164,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -18204,7 +18237,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -18426,7 +18459,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -18468,7 +18501,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -18510,7 +18543,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -18556,7 +18589,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -18598,7 +18631,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -19347,7 +19380,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -19389,7 +19422,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -19570,7 +19603,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -19803,7 +19836,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -19845,7 +19878,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -19959,7 +19992,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -20094,7 +20127,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -20140,7 +20173,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -20487,7 +20520,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -20662,7 +20695,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -20704,7 +20737,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -20849,7 +20882,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -20923,7 +20956,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -21002,7 +21035,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -21177,7 +21210,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -21357,7 +21390,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -21502,7 +21535,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -21570,7 +21603,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22119,7 +22152,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22161,7 +22194,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22456,7 +22489,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22502,7 +22535,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22544,7 +22577,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22586,7 +22619,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22628,7 +22661,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22906,7 +22939,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -22948,7 +22981,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23025,7 +23058,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23105,7 +23138,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23151,7 +23184,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23224,7 +23257,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23266,7 +23299,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23379,7 +23412,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23479,7 +23512,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23732,7 +23765,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23774,7 +23807,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23817,7 +23850,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -23859,7 +23892,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24029,7 +24062,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24107,7 +24140,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24149,7 +24182,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24259,7 +24292,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24301,7 +24334,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24403,7 +24436,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24449,7 +24482,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24624,7 +24657,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24754,7 +24787,7 @@
         },
         {
           "source": "src:rijksoverheid-bewindspersonen",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24894,7 +24927,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -24967,7 +25000,7 @@
         },
         {
           "source": "src:tk-odata-fractiezetelpersonen-expand",
-          "retrieved": "2026-12-28",
+          "retrieved": "2026-12-29",
           "confidence": "high"
         }
       ]
@@ -32755,7 +32788,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-presidium",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32774,7 +32807,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-50plus",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32793,7 +32826,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-boerburgerbeweging",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32812,7 +32845,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-christen-democratisch-appel",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32831,7 +32864,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-christenunie",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32850,7 +32883,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-democraten-1966",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32869,7 +32902,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-beukering",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32888,7 +32921,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-van-de-sanden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32907,7 +32940,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-visseren-hamakers",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32926,7 +32959,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-walenkamp",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32945,7 +32978,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-forum-voor-democratie",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32964,7 +32997,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-ja21",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -32983,7 +33016,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-onafhankelijke-politiek-nederland",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33002,7 +33035,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-progressief-nederland-pro",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33021,7 +33054,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-partij-voor-de-dieren",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33059,7 +33092,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-partij-voor-de-vrijheid",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33078,7 +33111,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-staatkundig-gereformeerde-partij",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33097,7 +33130,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-socialistische-partij",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33116,7 +33149,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-volt",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33135,7 +33168,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-fractie-volkspartij-voor-vrijheid-en",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33154,7 +33187,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33173,7 +33206,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33192,7 +33225,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33211,7 +33244,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33230,7 +33263,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33249,7 +33282,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33268,7 +33301,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33306,7 +33339,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33325,7 +33358,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33344,7 +33377,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33363,7 +33396,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33401,7 +33434,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33420,7 +33453,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33439,7 +33472,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33458,7 +33491,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33477,7 +33510,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33496,7 +33529,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33515,7 +33548,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33534,7 +33567,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33553,7 +33586,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33572,7 +33605,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33591,7 +33624,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33610,7 +33643,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33629,7 +33662,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33648,7 +33681,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33667,7 +33700,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33686,7 +33719,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33705,7 +33738,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33724,7 +33757,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33743,7 +33776,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33762,7 +33795,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33781,7 +33814,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33800,7 +33833,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33819,7 +33852,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33838,7 +33871,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33857,7 +33890,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33876,7 +33909,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33895,7 +33928,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33914,7 +33947,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33933,7 +33966,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33952,7 +33985,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33971,7 +34004,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -33990,7 +34023,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34009,7 +34042,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34028,7 +34061,7 @@
       "endReason": null,
       "source": {
         "source": "src:rijksoverheid-bewindspersonen",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34047,7 +34080,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-presidium",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34066,7 +34099,7 @@
       "endReason": null,
       "source": {
         "source": "src:ek-persoon-dr-m-l-vos-pro",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34085,7 +34118,7 @@
       "endReason": null,
       "source": {
         "source": "src:tk-odata-presidium",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     }
@@ -34101,7 +34134,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34115,7 +34148,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34129,7 +34162,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34143,7 +34176,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34157,7 +34190,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34171,7 +34204,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34185,7 +34218,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34199,7 +34232,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34213,7 +34246,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34227,7 +34260,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34241,7 +34274,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34255,7 +34288,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34269,7 +34302,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34283,7 +34316,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34297,7 +34330,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34311,7 +34344,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34325,7 +34358,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34339,7 +34372,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34353,7 +34386,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34367,7 +34400,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34381,7 +34414,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34395,7 +34428,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34409,7 +34442,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34423,7 +34456,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34437,7 +34470,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34451,7 +34484,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34465,7 +34498,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34479,7 +34512,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34493,7 +34526,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34507,7 +34540,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34521,7 +34554,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34535,7 +34568,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34549,7 +34582,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34563,7 +34596,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34577,7 +34610,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34591,7 +34624,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34605,7 +34638,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34619,7 +34652,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34633,7 +34666,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34647,7 +34680,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34661,7 +34694,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34675,7 +34708,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34689,7 +34722,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34703,7 +34736,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34717,7 +34750,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34731,7 +34764,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34745,7 +34778,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34759,7 +34792,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34773,7 +34806,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34787,7 +34820,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34801,7 +34834,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34815,7 +34848,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34829,7 +34862,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34843,7 +34876,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34857,7 +34890,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34871,7 +34904,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34885,7 +34918,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34899,7 +34932,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34913,7 +34946,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34927,7 +34960,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34941,7 +34974,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34955,7 +34988,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34969,7 +35002,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34983,7 +35016,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -34997,7 +35030,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35011,7 +35044,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35025,7 +35058,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35039,7 +35072,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35053,7 +35086,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35067,7 +35100,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35081,7 +35114,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35095,7 +35128,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35109,7 +35142,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35123,7 +35156,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35137,7 +35170,7 @@
       "end": null,
       "source": {
         "source": "src:ek-alle-leden",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35151,7 +35184,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35165,7 +35198,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35179,7 +35212,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35193,7 +35226,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35207,7 +35240,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35221,7 +35254,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35235,7 +35268,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35249,7 +35282,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35263,7 +35296,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35277,7 +35310,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35291,7 +35324,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35305,7 +35338,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35319,7 +35352,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35333,7 +35366,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35347,7 +35380,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35361,7 +35394,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35375,7 +35408,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35389,7 +35422,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35403,7 +35436,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35431,7 +35464,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35445,7 +35478,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35459,7 +35492,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35473,7 +35506,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35487,7 +35520,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35515,7 +35548,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35529,7 +35562,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35543,7 +35576,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35557,7 +35590,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35571,7 +35604,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35585,7 +35618,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35599,7 +35632,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35613,7 +35646,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35627,7 +35660,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35641,7 +35674,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35655,7 +35688,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35669,7 +35702,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35683,7 +35716,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35697,7 +35730,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35711,7 +35744,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35725,7 +35758,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35739,7 +35772,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35753,7 +35786,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35767,7 +35800,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35781,7 +35814,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35795,7 +35828,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35809,7 +35842,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35823,7 +35856,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35837,7 +35870,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35851,7 +35884,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35865,7 +35898,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35879,7 +35912,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35893,7 +35926,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35907,7 +35940,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35921,7 +35954,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35935,7 +35968,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35949,7 +35982,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35963,7 +35996,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35977,7 +36010,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -35991,7 +36024,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36005,7 +36038,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36019,7 +36052,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36033,7 +36066,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36061,7 +36094,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36075,7 +36108,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36089,7 +36122,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36103,7 +36136,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36117,7 +36150,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36131,7 +36164,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36145,7 +36178,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36159,7 +36192,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36173,7 +36206,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36187,7 +36220,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36201,7 +36234,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36215,7 +36248,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36229,7 +36262,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36243,7 +36276,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36257,7 +36290,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36285,7 +36318,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36299,7 +36332,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36313,7 +36346,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36327,7 +36360,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36341,7 +36374,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36355,7 +36388,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36369,7 +36402,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36383,7 +36416,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36397,7 +36430,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36411,7 +36444,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36425,7 +36458,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36439,7 +36472,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36453,7 +36486,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36467,7 +36500,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36481,7 +36514,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36495,7 +36528,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36509,7 +36542,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36523,7 +36556,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36537,7 +36570,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36551,7 +36584,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36565,7 +36598,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36579,7 +36612,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36593,7 +36626,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36607,7 +36640,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36621,7 +36654,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36635,7 +36668,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36649,7 +36682,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36663,7 +36696,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36677,7 +36710,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36691,7 +36724,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36705,7 +36738,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36719,7 +36752,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36733,7 +36766,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36747,7 +36780,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36761,7 +36794,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36775,7 +36808,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36789,7 +36822,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36803,7 +36836,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36817,7 +36850,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36831,7 +36864,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36845,7 +36878,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36859,7 +36892,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36873,7 +36906,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36887,7 +36920,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36901,7 +36934,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36915,7 +36948,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36929,7 +36962,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36943,7 +36976,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36957,7 +36990,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36971,7 +37004,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36985,7 +37018,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -36999,7 +37032,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37013,7 +37046,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37027,7 +37060,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37041,7 +37074,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37055,7 +37088,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37069,7 +37102,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37083,7 +37116,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37097,7 +37130,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37111,7 +37144,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37139,7 +37172,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37153,7 +37186,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37167,7 +37200,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37181,7 +37214,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37195,7 +37228,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37209,7 +37242,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37223,7 +37256,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37237,7 +37270,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37251,7 +37284,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37265,7 +37298,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37279,7 +37312,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37293,7 +37326,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     },
@@ -37307,7 +37340,7 @@
       "end": null,
       "source": {
         "source": "src:tk-odata-fractiezetelpersonen-expand",
-        "retrieved": "2026-12-28",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       }
     }
@@ -38610,6 +38643,24 @@
       }
     },
     {
+      "id": "rel:elects-kiesgerechtigden-gemeenteraad-tilburg",
+      "from": "org:kiesgerechtigden-nederland",
+      "to": "org:gemeenteraad-tilburg",
+      "type": "elects",
+      "metadata": {
+        "artikel": "Grondwet art. 4, art. 125 lid 1 en art. 129 lid 1; Gemeentewet art. 7"
+      },
+      "validFrom": null,
+      "validTo": null,
+      "supersededBy": null,
+      "seatsAppointed": 43,
+      "source": {
+        "source": "src:grondwet",
+        "retrieved": "2026-09-19",
+        "confidence": "high"
+      }
+    },
+    {
       "id": "rel:elects-kiesgerechtigden-gemeenteraad-urk",
       "from": "org:kiesgerechtigden-nederland",
       "to": "org:gemeenteraad-urk",
@@ -38952,7 +39003,7 @@
       "publisher": "CBS",
       "type": "api",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
       "notes": "Onafhankelijke telling van gemeenten en provincies met de provincie per gemeente."
@@ -38964,7 +39015,7 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
       "notes": "Overzicht van de 75 huidige Eerste Kamerleden met fractie en ancienniteit."
@@ -38976,10 +39027,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Martin van Rooijen sinds 2019-06-11. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/50plus, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Martin van Rooijen sinds 2019-06-11. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/50plus, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-beukering",
@@ -38988,10 +39039,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Toine Beukering sinds 2025-11-18. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/beukering, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Toine Beukering sinds 2025-11-18. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/beukering, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-boerburgerbeweging",
@@ -39000,10 +39051,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Ilona Lagas sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/boerburgerbeweging, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Ilona Lagas sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/boerburgerbeweging, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-christen-democratisch-appel",
@@ -39012,10 +39063,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Theo Bovens sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/christen_democratisch_appel, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Theo Bovens sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/christen_democratisch_appel, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-christenunie",
@@ -39024,10 +39075,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Tineke Huizinga-Heringa sinds 2021-04-06. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/christenunie, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Tineke Huizinga-Heringa sinds 2021-04-06. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/christenunie, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-democraten-1966",
@@ -39036,10 +39087,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Paul van Meenen sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/democraten_1966, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Paul van Meenen sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/democraten_1966, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-forum-voor-democratie",
@@ -39048,10 +39099,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Johan Dessing sinds 2022-03-31. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/forum_voor_democratie, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Johan Dessing sinds 2022-03-31. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/forum_voor_democratie, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-ja21",
@@ -39060,10 +39111,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Karin van Bijsterveld sinds 2025-11-06. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/ja21, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Karin van Bijsterveld sinds 2025-11-06. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/ja21, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-onafhankelijke-politiek-nederland",
@@ -39072,10 +39123,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Auke van der Goot sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/onafhankelijke_politiek_nederland, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Auke van der Goot sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/onafhankelijke_politiek_nederland, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-partij-voor-de-dieren",
@@ -39084,10 +39135,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Niko Koffeman sinds 2026-12-01. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/partij_voor_de_dieren, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Niko Koffeman sinds 2026-12-01. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/partij_voor_de_dieren, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-partij-voor-de-vrijheid",
@@ -39096,10 +39147,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Alexander van Hattem sinds 2024-01-16. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/partij_voor_de_vrijheid, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Alexander van Hattem sinds 2024-01-16. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/partij_voor_de_vrijheid, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-progressief-nederland-pro",
@@ -39108,10 +39159,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Paul Rosenmöller sinds 2026-09-09. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/progressief_nederland_pro, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Paul Rosenmöller sinds 2026-09-09. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/progressief_nederland_pro, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-socialistische-partij",
@@ -39120,10 +39171,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Rik Janssen sinds 2022-01-25. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/socialistische_partij, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Rik Janssen sinds 2022-01-25. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/socialistische_partij, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-staatkundig-gereformeerde-partij",
@@ -39132,10 +39183,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Peter Schalk sinds 2015-06-09. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/staatkundig_gereformeerde_partij, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Peter Schalk sinds 2015-06-09. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/staatkundig_gereformeerde_partij, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-van-de-sanden",
@@ -39144,10 +39195,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Cees van de Sanden sinds 2025-10-08. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/van_de_sanden, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Cees van de Sanden sinds 2025-10-08. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/van_de_sanden, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-visseren-hamakers",
@@ -39156,10 +39207,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Ingrid Visseren-Hamakers sinds 2025-11-10. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/visseren_hamakers, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Ingrid Visseren-Hamakers sinds 2025-11-10. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/visseren_hamakers, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-volkspartij-voor-vrijheid-en",
@@ -39168,10 +39219,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Tanja Klip-Martin sinds 2025-01-01. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/volkspartij_voor_vrijheid_en, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Tanja Klip-Martin sinds 2025-01-01. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/volkspartij_voor_vrijheid_en, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-volt",
@@ -39180,10 +39231,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Gaby Perin-Gopie sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/volt, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Gaby Perin-Gopie sinds 2023-06-13. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/volt, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-fractie-walenkamp",
@@ -39192,10 +39243,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Fractiebestuur: fractievoorzitter Pim Walenkamp sinds 2025-09-23. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/walenkamp, geraadpleegd 2026-12-28."
+      "notes": "Fractiebestuur: fractievoorzitter Pim Walenkamp sinds 2025-09-23. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/fractie/walenkamp, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:ek-persoon-dr-m-l-vos-pro",
@@ -39204,10 +39255,10 @@
       "publisher": "Eerste Kamer",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC-BY-4.0",
       "archiveUrl": null,
-      "notes": "Ledenpagina van de Voorzitter, Voorzitter sinds 2025-10-07. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/persoon/dr_m_l_vos_pro, geraadpleegd 2026-12-28."
+      "notes": "Ledenpagina van de Voorzitter, Voorzitter sinds 2025-10-07. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/persoon/dr_m_l_vos_pro, geraadpleegd 2026-12-29."
     },
     {
       "id": "src:kiesraad-eerste-kamer",
@@ -39300,7 +39351,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "Officiële naam, website, aantal zetels en organisatiecode."
@@ -39312,7 +39363,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "Bestuurders per organisatie met functie. Het register noemt geen benoemingsdatum. Alleen personen met een gemodelleerde publieke functie worden overgenomen."
@@ -39324,7 +39375,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "Bestuurders per organisatie met functie. Het register noemt geen benoemingsdatum. Alleen personen met een gemodelleerde publieke functie worden overgenomen."
@@ -39336,7 +39387,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "Bestuurders per organisatie met functie. Het register noemt geen benoemingsdatum. Alleen personen met een gemodelleerde publieke functie worden overgenomen."
@@ -39348,7 +39399,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "Officiële naam, website, aantal zetels en organisatiecode."
@@ -39360,7 +39411,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "Officiële naam, website, aantal zetels en organisatiecode."
@@ -39372,7 +39423,7 @@
       "publisher": "Rijksoverheid",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "Overzichtspagina met de huidige ministers en staatssecretarissen."
@@ -39384,7 +39435,7 @@
       "publisher": "Rijksoverheid",
       "type": "page",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "Naam, partij, datum van benoeming en geboortedatum per provincie."
@@ -39396,7 +39447,7 @@
       "publisher": "Tweede Kamer OData API",
       "type": "api",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "OData v4. Fractie.AantalZetels is de controle op de leden per fractie; AantalStemmen en NaamNL komen uit dezelfde rij."
@@ -39408,7 +39459,7 @@
       "publisher": "Tweede Kamer OData API",
       "type": "api",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "OData v4, $filter=TotEnMet eq null met $expand=Persoon,FractieZetel($expand=Fractie). De filter alleen levert ook 7 verwijderde tombstones; die worden overgeslagen."
@@ -39420,7 +39471,7 @@
       "publisher": "Tweede Kamer OData API",
       "type": "api",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "OData v4. Gesloten rijen met TotEnMet (de officiële einddatum van een zetel of fractievoorzitterschap), opgehaald op de wijzigingsmarkering ApiGewijzigdOp, niet op Van."
@@ -39432,7 +39483,7 @@
       "publisher": "Tweede Kamer OData API",
       "type": "api",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "CC0-1.0",
       "archiveUrl": null,
       "notes": "OData v4. De commissie PRES (Presidium); Functie Voorzitter, EersteOndVzTk en TweedeOndVzTk, met Van en TotEnMet."
@@ -39444,7 +39495,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "unknown",
       "archiveUrl": null,
       "notes": "Officiële organisatiecodes, begin- en einddata en herindelingen (JSON-LD). Een licentieverklaring staat niet op de set of op standaarden.overheid.nl/tooi; alleen feiten (codes, data) worden gebruikt."
@@ -39456,7 +39507,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "unknown",
       "archiveUrl": null,
       "notes": "Officiële organisatiecodes, begin- en einddata en herindelingen (JSON-LD). Een licentieverklaring staat niet op de set of op standaarden.overheid.nl/tooi; alleen feiten (codes, data) worden gebruikt."
@@ -39468,7 +39519,7 @@
       "publisher": "KOOP / Overheid.nl",
       "type": "register",
       "published": null,
-      "retrieved": "2026-12-28",
+      "retrieved": "2026-12-29",
       "license": "unknown",
       "archiveUrl": null,
       "notes": "Officiële organisatiecodes, begin- en einddata en herindelingen (JSON-LD). Een licentieverklaring staat niet op de set of op standaarden.overheid.nl/tooi; alleen feiten (codes, data) worden gebruikt."

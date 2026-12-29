@@ -242,17 +242,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:1255550",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Is the asylum centre an unsafe place for Christians? Nobody knows",
-    "lead": null,
-    "sourceHash": "7ec556d2de52",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
-  },
-  {
     "id": "news:125ea2dc",
     "language": "en",
     "sourceLanguage": "nl",
@@ -284,17 +273,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
-  },
-  {
-    "id": "news:1284c64d",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Hospitals and stations as shopping malls? Please no",
-    "lead": null,
-    "sourceHash": "7b61ed2acdd3",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:128db4a8",
@@ -495,6 +473,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:14426ea7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "US defends attack on Cuba at emergency Security Council session, Russia and China champion international law",
+    "lead": "Although there is little doubt among legal experts that the attack was contrary to international law, far from all members of the Security Council were willing to take a stand on this point. According to Washington's UN ambassador, Trump was \"damn right\" to order the attack.",
+    "sourceHash": "83cc0c97b27a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:1445e261",
     "language": "en",
     "sourceLanguage": "nl",
@@ -504,6 +493,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:1451085b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The 'Self' is never finished",
+    "lead": "Beau van Erven Dorens and Xillan Macrooy: two generations who tell me something about self-belief.",
+    "sourceHash": "b62d51c52e65",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:14785d8a",
@@ -682,6 +682,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:15b99cf3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "What next for Cuba? Former diplomat sees four possible scenarios",
+    "lead": "After the United States attack on Cuba, it remains quiet. President Donald Trump has indicated he is waiting. But how could things proceed now? Former diplomat Ron Keller outlines four possible scenarios.",
+    "sourceHash": "ef921ff76bba",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:15bf1f06",
     "language": "en",
     "sourceLanguage": "nl",
@@ -726,6 +737,17 @@
     "translated": "2026-12-09"
   },
   {
+    "id": "news:161eb6e1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "World leaders must call the US to order",
+    "lead": null,
+    "sourceHash": "e90c9a80e961",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:162b133",
     "language": "en",
     "sourceLanguage": "nl",
@@ -759,15 +781,15 @@
     "translated": "2026-12-04"
   },
   {
-    "id": "news:1680745a",
+    "id": "news:167d8428",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Eisenkot is no dove of peace",
-    "lead": "Western government leaders want to strengthen ties with Israel under the new government. That cannot be done without conditions, believes Eva Ludemann, because Eisenkot has been flouting international and humanitarian law for decades and threatens to continue doing so.",
-    "sourceHash": "f541fa3bafe5",
+    "title": "Hackers steal code of two models at Google: 'First known theft of AI technology at tech giant'",
+    "lead": "A hacker breached a cloud testing environment in which Google's Gemini models were running. The hacker stole copies of two AI models there, according to the American technology company.",
+    "sourceHash": "629312dc6a3f",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-29"
   },
   {
     "id": "news:1682a1dd",
@@ -867,6 +889,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:1740aab2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Climate year 2026 through the eyes of former weatherman Gerrit Hiemstra: 'Code red due to heat made an impression'",
+    "lead": "What did 2026 look like in terms of climate? Former weatherman and climate scientist Gerrit Hiemstra looks back at the heat and drought of last summer and looks ahead. \"We are already in the middle of climate change, like a playing orchestra on the Titanic.\"",
+    "sourceHash": "b9ebea5a099e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:175723a",
@@ -1078,17 +1111,6 @@
     "translated": "2026-11-30"
   },
   {
-    "id": "news:192dd062",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "The case for a Canadian-led multilateral defence bank",
-    "lead": "The new institution will help thousands of smaller military contractors, argue the finance ministers of Canada and Luxembourg.",
-    "sourceHash": "72c396e04bf0",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-20"
-  },
-  {
     "id": "news:1950c301",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1166,15 +1188,15 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:19a45c1c",
+    "id": "news:19e1ca14",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "'I am constantly blinded by bright bicycle and car lights'",
+    "title": "Attack on Cuba leads to much criticism in the Security Council",
     "lead": null,
-    "sourceHash": "2d59231623f5",
+    "sourceHash": "70972efd2065",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-29"
   },
   {
     "id": "news:19f00b24",
@@ -1230,6 +1252,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-16"
+  },
+  {
+    "id": "news:1a9fa1d7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Manchester City and Brighton drop points, Leeds United impress in fourth after big win",
+    "lead": "Manchester City dropped two points in the Premier League. Enzo Maresca's side were held to a 0-0 draw away at mid-table Everton.",
+    "sourceHash": "af5940b4228f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:1aa24d58",
@@ -1485,15 +1518,15 @@
     "translated": "2026-12-27"
   },
   {
-    "id": "news:1cac304c",
+    "id": "news:1ca85f51",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Darts player Van Veen advances without problems at World Championship",
-    "lead": "Gian van Veen has effortlessly reached the third round of the World Darts Championship. The 24-year-old losing finalist of the previous edition was too strong with 3-0 for the four-year-younger Henry Coates from England. Van Veen will face Northern Ireland's Daryl Gurney in the next round in London.",
-    "sourceHash": "ca7ae872cd1e",
+    "title": "Democrats want to thwart new military actions by Trump, but lack the legal means",
+    "lead": "Political opponents of Trump will have to change his mind with political pressure if he wants to carry out new attacks on Cuba.",
+    "sourceHash": "4152d0eaf829",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-29"
   },
   {
     "id": "news:1cb56f34",
@@ -1793,6 +1826,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:1fefa660",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "From Maduro to Havana: Trump's second term is full of military violence",
+    "lead": "Donald Trump is halfway through his second presidential term, but already has a considerable military track record. Not every military intervention that the United States has launched under his authority has been equally successful.",
+    "sourceHash": "bc3eeab030d5",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:1ffbd9a3",
     "language": "en",
     "sourceLanguage": "nl",
@@ -1846,17 +1890,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
-  },
-  {
-    "id": "news:20559039",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Oops! Clicked on the wrong link: own fault, big bump? 'We must stop saying that'",
-    "lead": "A central reporting point for victims of cybercrime must be set up. This is the call of the Cyber Security Raad, an independent advisory body to <entity id=\"org:kabinet\">het kabinet</entity>. AI is causing incidents to rain down, while victims are often wrongly blamed. \"Victims are ashamed.\"",
-    "sourceHash": "3c93e11525ed",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
   },
   {
     "id": "news:207e0c6d",
@@ -2079,6 +2112,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:22538215",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Suspect in case of death of S10's brother arrested for involvement in shooting incident",
+    "lead": "Signiomar D. was arrested on 22 November on suspicion of involvement in a shooting incident in Zwaag. The 25-year-old man is already suspected of involvement in the death of the twin brother of singer S10. He was allowed to await that case in freedom under conditions.",
+    "sourceHash": "1beb313312b4",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:226129f6",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2151,6 +2195,17 @@
     "title": "War and AI euphoria: the 2026 stock market year in nine charts",
     "lead": "What are the consequences of the war in the Middle East, the AI boom and interest rate hikes by central banks on investments in 2026?",
     "sourceHash": "1aab762e5c84",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:230d0ee2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Family of Ben, who drove into home with stab wounds, in shock: 'Loss is enormous'",
+    "lead": "The 39-year-old man who died on Sunday evening in an incident in the South Holland village of Poortugaal leaves behind a wife and five children. The family says they are in shock and asks for peace and privacy.",
+    "sourceHash": "2cc0587a56f6",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -2244,6 +2299,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:2402dbf7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cyber incident at banks: this is what happens to your balance and savings",
+    "lead": "Several banks switched off their systems in whole or in part on Tuesday following signals of a cyber threat. As a result, customers sometimes cannot access their money and some people receive their benefits or living allowance later. What does such a malfunction mean for your savings and can you also lose that money? Five questions and answers.",
+    "sourceHash": "488759781455",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:246f4b34",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2275,6 +2341,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:24962769",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Hacker breaks into Google and steals codes of AI models Gemini",
+    "lead": "A hacker has broken into a cloud test environment in which Google's Gemini models were running. The hacker stole copies of two AI models there, according to the American technology company.",
+    "sourceHash": "c4d290b5de44",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:24ac8973",
@@ -2541,6 +2618,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:26f2bb2b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Even if you break down all barriers and are the highest-paid artist, as a woman you end up at spot 354 in Top 2000",
+    "lead": null,
+    "sourceHash": "97d043e47a66",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:27123d91",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2693,17 +2781,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
-  },
-  {
-    "id": "news:283d32de",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Hundreds of thousands of ID card details stolen in cyberattack on Belgian post",
-    "lead": "In the major cyberattack at the Belgian postal company Bpost, identity card details of 292,000 citizens were stolen. This concerns people who used the Sign4Me service to receive registered letters.",
-    "sourceHash": "7ab32b03d512",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:283e284f",
@@ -2937,6 +3014,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:2946f88c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Michael van Gerwen flops and joins list of Dutch disappointments at World Darts Championship",
+    "lead": "The World Darts Championship has turned into a total disappointment for (almost) all Dutch players. Darts reporter Tim Hartman saw up close how Michael van Gerwen, Raymond van Barneveld and Gian van Veen fell one by one. \"A record number of Dutch players is nice, but what does it buy you if it results in a record number of disappointments?\"",
+    "sourceHash": "2ed7bed9cd44",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:295316d4",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3023,17 +3111,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
-  },
-  {
-    "id": "news:2a1444f0",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "US interferes with European migration policy",
-    "lead": "The US sent the EU a questionnaire about the implementation of migration policy. It asked what measures the union took to curb migration, and who might be obstructing this. The New York Times, which obtained access to the survey, wonders what the intention behind it was. The document zooms in on […] Read more articles on Sargasso",
-    "sourceHash": "0a0bb7f9faac",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:2a4b1f9c",
@@ -3135,6 +3212,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:2b32d179",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "UN emergency meeting: China and Russia fierce over attack, US rejects criticism",
+    "lead": "A day after US attacks on Cuba, several countries and also people within the US itself reacted with disapproval. During a hastily convened emergency meeting of the UN Security Council, Russia and China, among others, reacted fiercely to the attacks. In Cuba itself, there were demonstrations last night. Follow the developments in this live blog.",
+    "sourceHash": "7bd08cd7851f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:2b360161",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3223,6 +3311,17 @@
     "translated": "2026-12-18"
   },
   {
+    "id": "news:2beef2c6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "International space station cooling system successfully repaired after more than a week",
+    "lead": null,
+    "sourceHash": "e4a0825a3bcf",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:2c2ab3a0",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3243,28 +3342,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-16"
-  },
-  {
-    "id": "news:2c3b80d7",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Noise nuisance from the neighbours? This is the best way to start the conversation",
-    "lead": null,
-    "sourceHash": "48dc9424ff83",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-29"
-  },
-  {
-    "id": "news:2c6e9ca5",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Architect thwarts renovation of well-known YouTuber Gio: 'You cannot just change things'",
-    "lead": "Gio Latooy and his girlfriend Lynn Hermanussen may not just renovate their villa in Ridderkerk. The popular YouTuber wants to change the roof, among other things, but the architect wants to protect his design. In doing so, he invokes his copyright. Can the designer of your house also get in the way if you want to install a dormer window, for example?",
-    "sourceHash": "edca3709b86a",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:2c9a33d9",
@@ -3388,6 +3465,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:2e800e98",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Exploratory phase after Spanish elections concluded, radical right on its way to governing power",
+    "lead": null,
+    "sourceHash": "3a896fd070c9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:2e995bb1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3454,6 +3542,17 @@
     "translated": "2026-12-16"
   },
   {
+    "id": "news:2f1b5aaa",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Reporter: '56-year-old man arrested for Leverkusen explosion'",
+    "lead": "The explosion in Leverkusen may have been caused by a 56-year-old resident of the flat, says a reporter on the scene. He has been arrested. The death toll now stands at four and searches are still ongoing for the missing.",
+    "sourceHash": "eef7137a1da2",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:2f3c9056",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3504,6 +3603,17 @@
     "title": "'This is what the Christmas truce looked like in Kyiv'",
     "lead": null,
     "sourceHash": "a569e9723717",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:2f8f7196",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The satirical adventures of Gulliver on his travels are still just as fresh and entertaining",
+    "lead": "Jonathan Swift wanted to mock the world with his work rather than entertain it. That makes his burlesque classic Gulliver's Travels, published 300 years ago, no less entertaining; proof that a truly good book can effortlessly bridge time.",
+    "sourceHash": "25cf8f7006ba",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -3595,6 +3705,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:307b9826",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Savoury beignets with spinach and cumin",
+    "lead": null,
+    "sourceHash": "c4a8237e2387",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:309f2433",
@@ -3872,17 +3993,6 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:336bfb14",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "A new generation can now have Harry Potter (too)",
-    "lead": "The wizarding world of Harry Potter is getting a new look with a new series. That stirs up a lot among fans. Who do the characters belong to now, Caro Derkx wonders.",
-    "sourceHash": "2a2224019bfd",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:3376eb8e",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3949,6 +4059,17 @@
     "translated": "2026-12-17"
   },
   {
+    "id": "news:33a4c9d1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Video | Car lies crumpled in German ditch after crash during chase",
+    "lead": null,
+    "sourceHash": "de103ef7f35f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:33bfcc38",
     "language": "en",
     "sourceLanguage": "nl",
@@ -3958,6 +4079,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:33de901",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "China scoffs at America's new chip controls",
+    "lead": "China scoffs at America's new chip controls. But its threats of retaliation betray its worries.",
+    "sourceHash": "1cc9605067e0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:33f0c0bf",
@@ -4191,17 +4323,6 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:3637c89d",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "The wrong way",
-    "lead": null,
-    "sourceHash": "9627c601190d",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:36516957",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4222,17 +4343,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:3682f6fe",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Trouble resisting chocolate, chips or oliebollen? A warm jumper or a smile could already help",
-    "lead": null,
-    "sourceHash": "3f81f2c5c3e8",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-29"
   },
   {
     "id": "news:3689997",
@@ -4354,6 +4464,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:38037e8f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Jordy's parents can no longer go home after fatal drama in Poortugaal: 'Their familiar home is gone'",
+    "lead": "Jordy Walraven has started a fundraiser for his parents, who lost their home in the dramatic event in Poortugaal on Sunday evening. A 39-year-old man from Hoogvliet drove into their home with his car, shortly after being stabbed. The victim died on the spot. The house on the Kruisdijk is uninhabitable.",
+    "sourceHash": "a4371b5035ae",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:380fc0a1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Queuing for oliebollen, but the big question is: with or without currants?",
+    "lead": "The oliebol remains unabatedly popular around the turn of the year. Especially the plain variant, sees oliebollen baker Marcel from Rosmalen. Then only the million-dollar question remains: with or without currants?",
+    "sourceHash": "ba158b34fb07",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:382b6af5",
@@ -4642,6 +4774,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:3a6f0263",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Renewable energy production grows by 7 per cent: wind turbines stand still less often",
+    "lead": null,
+    "sourceHash": "022a8db4606b",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:3a77bf8e",
     "language": "en",
     "sourceLanguage": "nl",
@@ -4736,6 +4879,17 @@
     "title": "Housing for urgent home seekers becomes a regional task",
     "lead": "On Friday 1 January, a series of new laws and rules will come into force that have consequences for decentralised government. Binnenlands Bestuur is highlighting them in a series this week. Today: the Regeling versterking regie volkshuisvesting.",
     "sourceHash": "7e120d7a036f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:3ac5f09e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Try making oliebollen with vatapá or lentil cream",
+    "lead": null,
+    "sourceHash": "864c914270bd",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -4860,17 +5014,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
-  },
-  {
-    "id": "news:3c585b7c",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Hay fever strikes early: first symptoms around Christmas",
-    "lead": "The hay fever season is starting early again. According to meteorologist Marc de Jong of Buienradar, this is due to the mild weather. People need to be especially careful on Christmas Day.",
-    "sourceHash": "8a64ce03d63f",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:3c5eb59e",
@@ -5005,6 +5148,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:3e6242b2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Norwegian Lindvik wins opening competition of 75th Four Hills Tournament",
+    "lead": "Norwegian ski jumper Marius Lindvik has won the first competition of the 75th Four Hills Tournament in Oberstdorf, Germany. He jumped to distances of 135 and 137 metres.",
+    "sourceHash": "3597b19b6fd3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:3e68ba28",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5025,6 +5179,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:3e9da9c1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Smile was back at possibly Raymond van Barneveld's last World Championship",
+    "lead": "With two wins and a positive demeanor, Raymond van Barneveld has regained some colour in his cheeks at the World Darts Championship. The smile was finally back on 'Barney', who may have played his last World Championship match against Stephen Bunting.",
+    "sourceHash": "32dd6d4a9782",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:3ec1490",
@@ -5555,6 +5720,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:432f9a32",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Zuid-Holland verzet zich tegen plannen voor AI-fabriek van 20 miljard euro in Rotterdamse haven",
+    "lead": "De provincie Zuid-Holland verzet zich tegen plannen van het Nederlandse bedrijf VOLT om een grootschalige AI-",
+    "sourceHash": "d39b2c94f70f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:43609121",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5753,17 +5929,6 @@
     "translated": "2026-12-29"
   },
   {
-    "id": "news:453f0338",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Entrepreneur Mourad Saber (39) opens a snack bar after four Louf bakery branches: 'I am learning snack bar jargon'",
-    "lead": null,
-    "sourceHash": "6b0af4bf737d",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-20"
-  },
-  {
     "id": "news:45cbce1c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5852,6 +6017,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:46c24479",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Barend van Deelen (3FM), singer Eva Simons and rapper Gers Pardoel found faith: 'I don't swear anymore'",
+    "lead": "After a turbulent period, 3FM DJ Barend van Deelen, singer Eva Simons and rapper Gers Pardoel found peace in the Christian faith. The last two were baptised this year. In a special broadcast of Langs de lijn en omstreken (EO/NOS), they talk about their faith and why they are sure this is the way for them.\"My previous manager said: 'I wouldn't post too much about God\", says Gers Pardoel.",
+    "sourceHash": "677249b5508f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:46d19369",
     "language": "nl",
     "sourceLanguage": "en",
@@ -5861,17 +6037,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
-  },
-  {
-    "id": "news:46fd5e2e",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "At work it is still okay, but at home the walls are closing in on Ans. 'And Christmas is still to come'",
-    "lead": null,
-    "sourceHash": "ec3ab4156603",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:47766fa9",
@@ -5993,6 +6158,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:482e478c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "More proxy wines and a sold-out Franciacorta: these are the bubble trends for New Year's Eve",
+    "lead": null,
+    "sourceHash": "7401919d4e6e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:483b02f9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Parents of Lucas Groen, volunteer in the Ukrainian army: 'We first informed the grandparents that the news about his death was not true'",
+    "lead": null,
+    "sourceHash": "6a2bd5cf26ee",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:48466c80",
@@ -6424,6 +6611,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:4bb9c83f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Three Dutch banks offline: why this could happen more often",
+    "lead": null,
+    "sourceHash": "c426e7b385a7",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:4bd1d868",
     "language": "en",
     "sourceLanguage": "nl",
@@ -6699,6 +6897,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:4da2473d",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Onderzoek: Paardentherapie vermindert PTSS-symptomen bij bijna de helft van de 72 veteranen",
+    "lead": "Werken met paarden kan de symptomen van een chronische posttraumatische stressstoornis verminderen bij veteranen die niet hebben gereageerd op een conventionele behandeling, zo blijkt uit een",
+    "sourceHash": "31b519294b47",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:4da25653",
     "language": "en",
     "sourceLanguage": "nl",
@@ -6963,6 +7172,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:5035614",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Former Barcelona and Milan player hopes to make comeback after four years: 'So happy to feel the ball again'",
+    "lead": "There finally seems to be light at the end of the tunnel for Gerard Deulofeu (32). The former player of, among others, FC Barcelona and AC Milan and four-time Spanish international has been sidelined for almost four years due to the consequences of a cruciate ligament injury, but he has now resumed group training at his Serie A club Udinese. \"I am so happy to feel the ball again.\"",
+    "sourceHash": "c0df171bbd6e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:5041db5b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7040,6 +7260,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:51144137",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Billy Preston was a cheerful and brilliant sideman, but beneath him yawned the abyss",
+    "lead": "The documentary 'Billy Preston: That's The Way God Planned It' sings the praises of the keyboardist who played with the Beatles and the Stones. Slowly the misery comes to the surface.",
+    "sourceHash": "6507569014ca",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:511a2e45",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7095,6 +7326,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:5171bab",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "17-jarige ontloopt terugkeer naar jeugdgevangenis na \"sadistische\" woningoverval op gezin",
+    "lead": "Een rechtbank heeft dinsdag een 17-jarige uit Nijmegen veroordeeld tot 180 uur taakstraf voor zijn rol bij een gewelddadige woningoverval bij een jong gezin in Ubbergen in april.",
+    "sourceHash": "57b87e94cdea",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:519249f3",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7126,6 +7368,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-18"
+  },
+  {
+    "id": "news:51fa59cd",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Lara van der Veen and Roland van Tilborg tried not to buy anything new in all of 2026. Could they resist the temptation?",
+    "lead": null,
+    "sourceHash": "3b92f8d2772e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:5222d2c8",
@@ -7192,6 +7445,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-16"
+  },
+  {
+    "id": "news:52c6b423",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Mysterious whistling sound from the Euromast appears to have disappeared after intervention",
+    "lead": "Local residents of the Euromast in Rotterdam suffered for months from a piercing whistling sound. The environmental service believes it has found the solution by sealing a gutter.",
+    "sourceHash": "4b68e3adfbd2",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:52eb0919",
@@ -7359,6 +7623,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:5489b0d7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The transition to the new pension system is proceeding in fits and starts",
+    "lead": null,
+    "sourceHash": "34bf7c9981f9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:54a7af93",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7445,6 +7720,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:55803364",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "After years under a bridge in his kayak, Arjan (52) has a home again: 'I'm not giving myself rest yet'",
+    "lead": "For over two years, Arjan Gerkema (52) lived on an inflatable kayak under a bridge in Woerden. In all weathers, he paddled his way through the often harsh life on the Woerden waters. Until fate struck and he ended up gravely ill in hospital. He survived. Recently, Arjan has a home again, after being homeless for 26 years. \"Faith in humanity is being restored.\"",
+    "sourceHash": "897f50c3e3b0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:55d3257d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Criminal lawyer Shruti (28) moved to Amsterdam for work: 'Making friends after university is harder'",
+    "lead": null,
+    "sourceHash": "ddce68605818",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:55f86e4d",
@@ -7777,6 +8074,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:5856cc0c",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Nederlandse gemeenten waarschuwen voor vertraagde uitbetaling van uitkeringen na beveiligingsincident bij BNG Bank",
+    "lead": "Een groeiend aantal Nederlandse gemeenten meldde dinsdag vertragingen bij het uitbetalen van bijstandsuitkeringen, bijzondere bijstand en leefgeld nadat overheidsbank BNG Bank",
+    "sourceHash": "78d2a4e1aa76",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:58587b2b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7986,17 +8294,6 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:5aae00d7",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Gulliver's gloomy travelogue is cheerfully translated and still topical",
-    "lead": null,
-    "sourceHash": "a8748fdf89d6",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:5ac0c6cb",
     "language": "en",
     "sourceLanguage": "nl",
@@ -8074,6 +8371,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:5b368a45",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "ISS cooling system repaired by astronauts during spacewalk",
+    "lead": "The broken cooling system of the International Space Station ISS is working again. Astronauts succeeded in repairing the system during spacewalks, NASA reports on X. One of the two cooling systems, needed to regulate the on-board temperature, recently failed suddenly.",
+    "sourceHash": "c4c5ad1ba981",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:5b43e9f5",
     "language": "en",
     "sourceLanguage": "nl",
@@ -8122,8 +8430,8 @@
     "language": "en",
     "sourceLanguage": "nl",
     "title": "Fatal explosion in Leverkusen flat possibly caused by resident",
-    "lead": "The explosion in the German city of Leverkusen yesterday in which an apartment complex collapsed was possibly caused by a resident. German police report this.",
-    "sourceHash": "39f5a1827f5d",
+    "lead": "The explosion in Leverkusen, Germany, in which an apartment complex collapsed yesterday, was possibly caused by a resident. German police report this. Four bodies have now been recovered, and several people are still missing.",
+    "sourceHash": "ad9c234edff7",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -8380,39 +8688,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
-  },
-  {
-    "id": "news:5e2bfc0",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "High chance of fog, code yellow in western half of the country",
-    "lead": "In many places across the country fog will form over the coming evening and night. What is more, in some places in the west it is already foggy. On Monday it may be a while before the fog lifts. The <entity id=\"org:koninklijk-nederlands-meteorologisch-instituut\">KNMI</entity> has issued a code yellow for the west of the country until 10.00 hours tomorrow morning. The warning applies to North and South Holland, Zeeland, Utrecht and Flevoland and the most westerly parts of Friesland and North Brabant. Visibility here may locally be less than 200 metres. The fog now forming is not equally thick everywhere, which may make it especially dangerous for traffic. If you have to go out, it is therefore important to be careful. On Monday it stays grey and foggy for quite some time. During the day the wind picks up somewhat and the fog turns into mist and low cloud. Possibly the sun will break through briefly in the southeast. The temperature will be 4 to 7 degrees. The days that follow show a further rising temperature. Tuesday is dry, Wednesday brings rain and on Thursday the chances of sunshine are greater again.",
-    "sourceHash": "e641c8e1adab",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
-  },
-  {
-    "id": "news:5e2bfde",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Right-conservative PP wins Spanish elections, radical right much bigger",
-    "lead": "The right-conservative Partido Popular (PP) has won the parliamentary elections in Spain, despite a loss of five seats. With almost all votes counted, the party ends up with 132 seats in the parliament of 350 seats. The socialists of Prime Minister Pedro Sánchez (PSOE) follow with about 116 seats, likewise a loss of five seats. The figures roughly match the exit poll published immediately after the polling stations closed. The radical-right party VOX is winning enormously: that party gets 52 seats, 19 more than the party currently has. A governing coalition of the PP and VOX is therefore feasible, something both parties are open to. The PP under the leadership of Alberto Núnez Feijóo was ahead in the last polls before election day and thus appeared to be the presumed winner. There were a few polls, however, that suggested the PSOE was making a comeback. Sánchez called Feijóo around 23.00 to congratulate him on his victory, a spokesperson for the prime minister reports. In the previous elections Feijóo also became the largest, but he ended up in opposition when he failed to form a right-wing coalition. The PP stands, among other things, for lower taxes, stricter migration policy and national unity. During the campaign Feijóo indicated he was open to a right-wing coalition with VOX. That party, led by Santiago Abascal, grew strongly in recent years, especially among young voters. VOX focuses mainly on the issue of migration and wants to deport migrants without papers from the country. The party also wants Spaniards to have priority for social rental housing. If the parties were to form a coalition, it would mean that for the first time since the restoration of Spanish democracy, after the death of dictator Franco, a radical-right party would take part in the national government. The far-left Frente Amplio is for now at around 10 seats. That party is led by Ada Colau, activist and former mayor of Barcelona. High turnout Voters went to the polls en masse. Spanish media saw a historically high turnout. Many of the more than 38.6 million eligible voters cast their votes early; at 18.00 the turnout figure was 68 percent. That turnout later rose to 79 percent, according to the ministry of <entity id=\"org:tweede-kamer-commissie-biza\">Binnenlandse Zaken</entity>. By comparison, in 2023 turnout was 66 percent.",
-    "sourceHash": "ea5a3abab484",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
-  },
-  {
-    "id": "news:5e2bffe",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Belgian flying club hit by illegal night-time 'car meeting'",
-    "lead": "In the Belgian village of Oostmalle, people have reacted with dismay to the events at the airfield located there. Yesterday, shortly before midnight, around 800 cars and 2000 car enthusiasts gathered there for an illegal car meeting. \"With the fireworks that were set off here, you could fill several New Year's Eves,\" says mayor Sanne Van Looy of the municipality of Malle to the VRT. \"Litter is strewn everywhere, the runway is damaged, and for nature too this is a disaster.\" Chairman Pascal Kempenaers of the local flying club sees that the damage is great. \"There is a lot of chemical pollution from leaked oil and fuel. The fire brigade is clearing that up, but the damage is great. We are sitting in a highly protected nature area, and that is just really sad.\" Mayor Van Looy speaks of \"an ecological disaster\": The visitors also forced their way into a hangar of his club. An aircraft standing there was damaged. Dutch nationals too. Eyewitnesses the VRT spoke to saw cars with Belgian, German, French and Dutch number plates. Some visitors had balaclavas on. Kempenaers was alerted and, with other members of the flying club, tried to get the cars away, but was fired on with fireworks. \"They simply could not be stopped. Hundreds of cars were driving all over the site. They went in all directions.\" The <entity id=\"org:politie\">politie</entity> turned out in force, but the officers also could not get the cars away, Kempenaers says. \"It was not until 02.00 hours that they left again.\" He has been told that the meeting was organised by a so-called drift community; a group of car enthusiasts that now and then calls on its members to gather at a certain place and spin their cars around there. That leads to life-threatening situations, because the crowd stands right on top of it. This gathering reportedly was organised by Build_4_drift, a French-speaking group that holds meetings in Belgium, France and Germany.",
-    "sourceHash": "e921e85e52e6",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
   },
   {
     "id": "news:5e2c319",
@@ -10013,9 +10288,9 @@
     "id": "news:5e4f9a6",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Police suspect foul play in fatal Leverkusen explosion, man (56) suspected",
-    "lead": "German police and the Public Prosecution Service are investigating whether there was foul play in the fatal explosion yesterday in Leverkusen. A 56-year-old resident is suspected of causing the blast. Two residents were killed. According to regional broadcaster WDR, authorities are considering arson. A witness reportedly saw fire on the third floor of the apartment complex shortly before the explosion. The suspect himself was seriously injured in the collapse and is in hospital. Due to his medical condition, he has not yet been questioned. Police have searched his car and seized his phones and a tablet. Police are also investigating video footage that may show fire in the building. According to police, there is still uncertainty about the exact cause of the explosion and any possible motive. Residential complex collapses after explosion Due to the explosion, the four-storey residential complex collapsed in the night from Sunday to Monday. Four people were rescued, six others are still missing. About 300 emergency workers have been deployed in the search for survivors, which continues unabated today. By order of the mayor, flags on municipal buildings in Leverkusen are flying at half-mast.",
-    "sourceHash": "7ab7ea3c6722",
+    "title": "Death toll Leverkusen explosion rises to four, police suspect arson",
+    "lead": "The German police and the Public Prosecution Service are investigating whether there was intent in the fatal explosion yesterday in Leverkusen. A 56-year-old resident is suspected of causing the blast. The death toll rose to four today. According to regional broadcaster WDR, the authorities are taking arson into account. A witness reportedly saw fire on the third floor of the apartment complex shortly before the explosion. The suspect himself was seriously injured in the collapse and is in hospital. Due to his medical condition, he has not yet been questioned. Police have searched his car and seized his phones and a tablet. Police are also investigating video footage that may show fire in the building. According to police, there is still uncertainty about the exact cause of the explosion and any motive. Residential complex collapses after explosion Due to the explosion, the four-storey residential complex collapsed in the night from Sunday to Monday. Four people were rescued. According to WDR, four people are still missing. Around 300 emergency workers have been deployed in the search for survivors, which continues unabated today. On the orders of the mayor, flags on municipal buildings in Leverkusen are flying at half-mast.",
+    "sourceHash": "9e8db1eb5b1f",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -10049,6 +10324,116 @@
     "title": "Police shoot dead dogs that attacked owner: 'This could have ended worse'",
     "lead": "In the Drenthe village of Nieuwlande, the police shot dead two dogs this afternoon that reportedly attacked their owner. An ambulance had to be deployed to treat the injured person. A local resident tells RTV Drenthe that the two aggressive dogs attacked their owner and her partner. According to him, the dogs could not be restrained. \"Small children also live here and this could have ended much worse. Fortunately, the police were able to intervene.\" It has not been announced what breed it concerns. The police also do not want to confirm that it was the owner who was attacked. Why does a dog bite? In Middelburg in September there was also a biting incident in which a dog attacked its owner. Omroep Zeeland then asked dog behaviour consultant Pieternel van Haaften about the reason why dogs sometimes bite their owner. According to her, uncertainty, tension and lack of clarity in handling a dog can play a role, among other things. Often, according to Van Haaften, it is down to not properly understanding a dog's behaviour. \"Dog language is often underestimated. We all know the signals of a dog that is aggressive, but we often do not see the signals that lie beneath them.\"",
     "sourceHash": "f293e068b37e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4f9eb",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Trump's 'sudden' attack on Cuba fits into his plan for South America",
+    "lead": "Why did President Trump attack Cuba? It is one of the many questions that arose after his announcement yesterday morning that the US had shelled targets in Cuba. Why would he so suddenly attack a country that according to many analysts poses no direct threat whatsoever? As a direct reason for the attack, Trump gave the presence of \"dangerous drones\" on the island - an explanation that experts have strong doubts about. But however sudden the attack was, the run-up had been going on for much longer: that Trump now has Cuba in his sights fits right into his foreign policy. Monroe/Donroe doctrine In November 2025, Trump's White House published the National Security Strategy . That is a document in which a new government sets out in general terms what it considers important. In Trump's version, an old concept was breathed new life into: the Monroe Doctrine. In short, this is the political idea that North and South America must be protected against foreign influences. Donald Trump added a meaning to this, which was soon called the 'Donroe doctrine'. According to him, the US must play a leading role on the continent, and the countries here must be brought under the American sphere of influence. Countries must choose between living in a US-led world of \"sovereign countries and free economies\", or in one in which they are influenced by countries far away, as can be read in the document. That this was not always a choice in practice became apparent on 3 January. Venezuela came under America's influence when the president was kidnapped and a pro-American government came to power. But Trump also expanded his sphere of influence via other countries: he managed to unite South American world leaders in a right-wing alliance , and supported like-minded presidential candidates. According to Trump's doctrine, any foreign influence in South America is a direct threat to national security. \"We will never be threatened\", Trump said after the attack on Cuba. \"Not by Cuba, not by other places. But Cuba was by far the worst for seventy years.\" A 'free Cuba', or a free economy Another reason Trump gave for the attack is the nearly three million Cubans in the US. At his press conference, he said he wants to 'liberate' Cuba from the regime for them: \"They love Cuba. They want to go back to Cuba. They want to fix Cuba.\" At least nine times this year, Trump made a similar remark, but the truth is disputable. According to a recent survey among Cubans in South Florida, only 22 percent want to return if the communist government falls. But for Trump, there is another reason to let that regime fall: the possibility of American investments. According to the National Security Strategy, investments by American companies are a good way to increase US influence. It specifically mentions that the government is actively looking for \"strategic acquisition and investment opportunities for American companies in the region\". This also happened in Venezuela, where American oil companies were encouraged to invest heavily. A new, capitalist regime in Cuba could possibly mean a new market for American companies. Escalation ladder With the 'Donroe doctrine' in hand, Trump put Cuba under considerable pressure this year. So far, economic and diplomatic methods seemed to have little result: secret negotiations between Secretary Rubio of <entity id=\"org:ministerie-van-buitenlandse-zaken\">Buitenlandse Zaken</entity> and the grandson of former Cuban leader Raúl Castro broke down, and a possible pro-American successor as in Venezuela was not found. The military action can be seen as the next step in stepping up the pressure. Analysts do not rule out that another reason for the sudden escalation is the date of 3 January, this coming Sunday. Then the new Congress will be sworn in, with a large majority for the Democrats. In theory, that could stop an attack on Cuba - although Trump has not asked Congress for permission for such far-reaching actions in the past either.",
+    "sourceHash": "ba6d6e32ce89",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fa04",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Mysterious Euromast whistling sound appears to have disappeared after adjustments",
+    "lead": "The whistling sound of the Euromast in Rotterdam, which prompted hundreds of complaints, appears to be over after more than six months. The solution probably lay in sealing a narrow, long gutter on the mast. According to environmental service DCMR, recent measurements show that the whistling sound is no longer observed. \"Not even with wind directions where the sound was previously almost always audible,\" the environmental service told Rijnmond. After the renovation Since the summer, Rotterdam residents have been complaining about a mysterious whistling sound. Local residents of the Euromast had trouble sleeping because of it. This was shortly after the renovation of the tower, which quickly led to the Euromast being pointed at. Technical research by specialised agencies revealed that a narrow gutter, high up on the mast, was the likely culprit. At times, the wind amplified the sound. Measurements continue However, according to DCMR, a few reports of a whistling sound have still come in recently. The environmental service thinks these reports were not related to the Euromast. Only when the whistling sound stays away in different weather conditions can it be definitively stated that the problem has been solved. Therefore, the DCMR will continue the measurements for the time being.",
+    "sourceHash": "d69421a78194",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fa07",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Papal household welcomes a new housemate with chow chow puppy Max",
+    "lead": "The papal household has a new resident in the form of the dog Max. The six-month-old white, fluffy chow chow puppy was donated to Pope Leo XIV by an anonymous donor. The puppy has been welcomed with open arms, the Vatican says. In recent days, images of a dog in a papal vehicle had already surfaced, leading to speculation in Italian media. Max has been staying in the Vatican for some time. It is not known exactly when he was donated, but it was before Pope Leo's trip to South America in November. The 71-year-old American pope agreed to take the puppy into his household to strengthen the \"family feeling\". \"Max is not the pope's personal pet, nor does the Holy Father consider him as such,\" the Vatican clarifies. According to the Vatican, Max's arrival does not change the existing restrictions on keeping pets in the Vatican. An exception has been made for the papal household. Two of Leo's personal secretaries and five religious sisters are looking after the dog. References to Leo The gift appears to have been well thought out. For instance, Max was born on 19 June, the day Leo was ordained a priest in 1982. His name is inspired by Pontifex Maximus, the Latin title of the pope. In addition, the striking, lion-like mane is a nod to the name Leo, Latin for lion. Robert Francis Prevost adopted the name Leo when he was elected pope in May last year. The Vatican has since released photos of Max, after photos circulated on social media of dogs that were mistakenly thought to be the papal pup. Other animals Max is not the first animal Leo has received as a gift. He also received a purebred white Arabian horse named Proton. It stays in Castel Gandolfo, where the Vatican has a farm. Other popes were also animal lovers. Benedict XVI, for example, was known for his great fondness for cats. In 2007, an officially approved children's biography about him was even published, written from the perspective of a cat named Chico.",
+    "sourceHash": "8eee3399d125",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fa08",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Criticism of US attack on Cuba also at emergency UN Security Council meeting",
+    "lead": "During an emergency meeting of the UN Security Council, the United States received much criticism over yesterday's attack on Cuba. Russia in particular was fierce in its wording. \"This cannot be justified in any way\", said the Russian envoy to the UN Vasili Nebenzja. \"Cuba has neither developed nor acquired the weapons to attack the United States\", Nebenzja continued, casting doubt on the legal basis for the American attack. The Chinese representative Fu Cong at the UN described the attack as a \"serious violation of international law and the purposes and principles of the UN Charter\". Cuba also present The Cuban envoy called the attack completely unfounded and therefore a violation of international law. The evidence presented that America shared yesterday is false, according to Cuba. Cuba is not a permanent member of the UN Security Council and had asked Russia and China to call a meeting. It was presumably the last Security Council meeting for Secretary-General Guterres. The Portuguese official's mandate expires on 31 December: US representative Mike Waltz repeated the White House's position. Cuba, he said, was building up a stockpile of weapons that posed a threat to the United States. In doing so, according to Waltz, it received help from the Iranian regime. He did not provide evidence for that claim. He also showed printed photos of alleged weapons that the American president had published yesterday on his social medium Truth Social as evidence. Yesterday, Trump said that Cuba had developed drones that were \"very powerful\". Experts doubt that claim. Satellite images from before and after the US attack on Cuban targets in Havana: The meeting yielded no new insights. Countries repeated the criticism they had expressed earlier and the US provided no new evidence to justify the attack. The American attack has also been widely condemned outside the UN meeting. Yesterday, Minister of Foreign Affairs Berendsen called for a diplomatic solution. He said that the American attack is \"difficult to place\" within the framework of international law. De-escalation On behalf of the European Union, Commission President Von der Leyen and foreign policy chief Kallas yesterday called for de-escalation and asked that international law be respected. Germany and Great Britain were critical in their wording. In Latin America, Mexico and Brazil also condemned the attack. There was support too: Colombian President De la Espriella praised the military action against the \"communist dictatorship in Cuba\". Argentine President Milei also reacted positively.",
+    "sourceHash": "77c695035fc4",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fa0c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Beirut tries to save holidays while daily life is paralysed by blockades",
+    "lead": "While the Christmas lights are burning brightly and the festivities continue, daily life in Lebanon is being paralysed. Roads are blocked, car tyres set on fire and the suffocating smoke drifts into the hospital rooms of the capital. Hezbollah supporters are stepping up the pressure with their daily protests, while the army seems powerless and many Lebanese wonder how much longer this can go on. An elderly woman is trying to reach Beirut's international airport with her grandchildren. The huge suitcases are full of Christmas presents, but the motorway to the departure hall is closed. She is determined to travel to Paris. For 20 euros, a Hezbollah demonstrator is willing to transport the luggage over the barricades on his scooter. It is one of the bizarre scenes that have plagued Beirut in recent weeks. Why can't the Lebanese army clear even a few hundred metres of road to the airport? Frustrated travellers ask aloud. This is the same army that the international community expects to disarm Hezbollah. For weeks, Hezbollah supporters have been blocking major arterial roads near the capital. In white suits and masks, young men occupy the streets and intersections. The consequences are major. Passengers sometimes have to drag their luggage for kilometres to catch their flight or are stuck in the arrivals hall for hours. Airlines are cancelling flights or adjusting their schedules. Foreign visitors and Lebanese expats who specifically wanted to come to their homeland during the holidays find a city that barely functions. In central neighbourhoods, demonstrators set car tyres on fire day in and day out. Thick clouds of black smoke drift over the city. Tension is palpable Air pollution is only part of the suffocation. Anyone who goes out for an errand can easily be on the road for half a day. Electricity fails and fireworks and gunshots are heard at night. Many people barely sleep. The unrest comes on top of an already extremely difficult period. Israeli bombardments have reduced large parts of southern Lebanon to rubble and despite a ceasefire there are almost daily bombardments. Part of the south is still occupied by Israel and hundreds of thousands of people are displaced. Over the past year, according to figures from the Ministry of Health, 4,397 people were killed and 12,450 injured here. And then there is the political struggle. Hezbollah has suffered heavy blows from Israel, but has by no means disappeared. The group is still an important political player, with an armed wing designated internationally as a terrorist organisation. The Lebanese government wants to bring control over weapons back to the state. Hezbollah opposes this and tries to increase the pressure with the protests. Holidays Tensions reached a new peak on Boxing Day when Israel carried out an airstrike in the vicinity of Beirut. A senior Hezbollah military commander was killed in the strike. It was the first attack on a Hezbollah leader since the new Israeli prime minister took office and the first attack in the Beirut region since the ceasefire in June. Meanwhile, Beirut is trying to save the holidays. The burning of the large Christmas tree in the city centre during the protests led to great anger. Municipal workers quickly rebuilt the tree. Hezbollah subsequently announced a temporary pause in the roadblocks due to the Christmas celebrations, but said it would continue its protest campaign afterwards. And that happened. The holidays, the period in which so many Lebanese expats and tourists were expected, were supposed to provide an economic boost. While Christmas markets are held in some neighbourhoods, elsewhere families have lost their homes, their village is occupied and people are mourning. In the city centre, many restaurants remain empty due to the unrest and in neighbourhoods further away everything is fully booked and it is impossible to get a table. Dancing on a volcano The famous nightlife has also taken a big hit. International DJs who had sold out parties have cancelled at the last minute. But the organisers refuse to give up. Local DJs take the places of the international stars and the public is urged to keep coming. There is a massive response to this. Dancing on a volcano. But for most Lebanese it is an endless war of attrition. The anger is directed not only at Hezbollah and Israel, but also at a government that seems to have no grip on the situation and an army that many believe is standing on the sidelines. In the meantime, the economic situation is a disaster. As the year draws to a close, uncertainty prevails. Will the confrontation between Hezbollah and the Lebanese state escalate further? Will the war with Israel flare up again? And how safe is the country really? No one dares to make plans, because everyone knows: tomorrow it could look completely different. In the meantime, the dream of a stable, sovereign and peaceful Lebanon is still very much alive. Only that dream does not seem likely to come true soon.",
+    "sourceHash": "4613336b9c58",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fd1c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Run-up to first New Year's Eve with fireworks ban: less nuisance, but not everywhere",
+    "lead": "Several municipalities are counting significantly fewer reports of fireworks nuisance this year. Whether fewer fireworks are actually being set off in the run-up to the turn of the year is not certain, but municipalities spread across the country tell NOS that residents are in any case experiencing less nuisance. At the same time, there are also places where more nuisance is being registered. Examples of municipalities where the number of fireworks reports fell sharply are <entity id=\"org:gemeente-enschede\">Enschede</entity>, <entity id=\"org:gemeente-amersfoort\">Amersfoort</entity>, <entity id=\"org:gemeente-roermond\">Roermond</entity> and Den Bosch. In the latter municipality, it is relatively quiet according to a spokesperson. \"We notice that fewer fireworks are being set off and we also see that reflected in the number of reports of fireworks nuisance,\" he says. Den Bosch estimates that the number of reports is about 60 per cent lower than in the same period (up to and including 28 December) last year. In Roermond, the number of nuisance reports also fell sharply, although it is not certain why. A municipal spokesperson points out that people may simply have reported less often, without the banging actually having decreased. At the same time, Roermond has drawn extra attention to the fireworks ban with a campaign, which may have led to less nuisance. Major cities It also seems a lot quieter in the major cities this year. <entity id=\"org:gemeente-utrecht\">Utrecht</entity>, for example, counted almost 1,800 reports of fireworks nuisance over the past two months, compared to more than 3,100 reports last year. In <entity id=\"org:gemeente-amsterdam\">Amsterdam</entity>, the number of reports halved, writes Het Parool. <entity id=\"org:gemeente-s-gravenhage\">Den Haag</entity> also has the impression that residents are experiencing less fireworks nuisance, but is still cautious about drawing conclusions. \"For the time being, people from the <entity id=\"org:politie\">politie</entity> and municipality on the street are in any case not observing an increase in fireworks nuisance,\" says a spokesperson. More reports On the other hand, there are also municipalities where more reports of fireworks nuisance have come in this year, according to the NOS survey. In Assen, for example, but also <entity id=\"org:gemeente-haarlem\">Haarlem</entity>, <entity id=\"org:gemeente-leeuwarden\">Leeuwarden</entity> and <entity id=\"org:gemeente-maashorst\">Maashorst</entity>. In Haarlem, the number of reports rose by no less than 70 per cent compared to last year, to 875. \"The increase this year could be due to more attention to fireworks nuisance in the run-up to the ban,\" says a spokesperson. The increase therefore does not have to mean that more fireworks are being set off this year. In Maashorst and Leeuwarden, the increase can be traced back to specific locations. In Maashorst, for example, there was nuisance from young people in and around the centre of Uden in the autumn, where fireworks were also set off. In Leeuwarden too, many reports come from a particular neighbourhood, where there was nuisance for a time. Dog waste bins blown up That nuisance is experienced differently within a single municipality is also evident in <entity id=\"org:gemeente-wijk-bij-duurstede\">Wijk bij Duurstede</entity>. There, the number of reports is roughly equal to last year, but the bangs are louder according to the municipality. \"Fireworks have been set off since August, it's going from bad to worse,\" says resident Sjoerd Mendel. \"Several bins have been blown up. Even behind here in an orchard where sheep graze, fireworks are being set off.\" Cat-and-mouse game Mayor <entity id=\"person:petra-doornenbal\">Petra Doornenbal</entity> says that enforcement officers are talking to young people, but are also lagging behind the facts. \"That's the tricky thing with fireworks. You hear a bang somewhere and when you go towards it, the bird has already flown.\" Doornenbal has spoken with parents in recent weeks, because it is usually minors who set off fireworks. \"I said that parents are also responsible for the damage their children cause.\" The efforts in Wijk bij Duurstede seem to be paying off, says municipal councillor Sergei van der Hoef. He tabled a motion to do more against the nuisance. \"It varies a lot. Some find it quieter, but there is also still a lot of nuisance from groups of young people going around with heavy fireworks. I think it's a long-term thing.\" Fragmented The registration of fireworks nuisance in the Netherlands is very fragmented. Reporting is done to municipalities, but sometimes also to the police or elsewhere online. Some municipalities have their own reporting point, others rely on apps that residents can use for nuisance. The developer of one of those apps, BuitenBeter, says that most fireworks nuisance is reported in the <entity id=\"org:provincie-noord-brabant\">provincie Noord-Brabant</entity>. More than 4,100 reports were made in Breda and more than 3,100 in <entity id=\"org:gemeente-eindhoven\">Eindhoven</entity>. In Breda that was an increase compared to last year, in Eindhoven a decrease. In total, more than 21,000 reports of fireworks nuisance have been made so far this year, compared to more than 19,000 last year up to and including 28 December. The makers of the app suspect that municipalities have started to promote the option of reporting via the app \"more proactively\".",
+    "sourceHash": "1ed268978c57",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fd1e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Groningen resident does not want to lose business and sells fireworks to Dutch in Germany",
+    "lead": "Fireworks seller Martin West from Groningen did not want to end his business after twenty years because of the new rules in the Netherlands. He opened a sales point in Bad Bentheim, Germany. There he sells fireworks to Dutch people that are banned in the Netherlands. This year, only F1 fireworks, such as snap pops and ground spinners, are going over the counter at his shop in Groningen. On his website he refers to his shop in Germany. Stopping selling fireworks was not an option for West. West explains to RTV Noord: \"I am right in the middle of the market, I have all the expertise and all the facilities. And I think it is a shame to throw away the whole business.\" For him it is more than a business decision: \"It is also a bit of a statement\". In storage containers In his German shop he sells the entire range: small ground fireworks, bangers, cakes and rockets, with prices ranging from around 90 to 750 euros. It is all in storage containers on the site, something that was not permitted in the Netherlands. Heavy fireworks must be stored in bunkers with sprinklers in the Netherlands. Dutch customers According to West, almost all customers come from the Netherlands, mainly from Enschede and the surrounding area. A few loyal customers from Groningen also buy fireworks there. One of those customers says: \"I used to always go to West in Groningen. When I found out he was going to Germany, I thought: then I'll go there too. It's once a year.\" Cosiness and fireworks go together, this customer thinks. He accepts the chance that the <entity id=\"org:politie\">politie</entity> will stop and fine him. Not all customers think that way. Because of the warnings about border checks, many have rescheduled their collection time today, says West. 'The buyer is responsible' The seller himself believes he has nothing to fear, even though he indirectly helps import illegal fireworks into the Netherlands. West thinks his arrangement is \"perfectly justifiable\". \"You can just start here and that's it. Then you get a permit, they briefly check whether everything meets the requirements, and then you can go.\" He rejects the idea that he encourages people to commit an offence. \"The risk ultimately lies with the buyer. The person who orders and collects is responsible for what they take with them.\"",
+    "sourceHash": "6a2678375756",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fd20",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Hacker breaks into Google and steals software code of two AI models",
+    "lead": "The software code of two AI models recently released by Google has been stolen by a hacker. The American tech company announced this. The hack took place on 24 and 25 December in a so-called separate test environment. The intruder gained access to servers used to test the AI models. There, the software code of the two models was copied. The hacker allegedly used \"a vulnerability\" involving an employee's login credentials. According to Google, the attacker can no longer access the test environment. The company is working with the authorities to identify the hacker. According to Google, there are no indications that customer data or training data were stolen, or that the models were manipulated. One of the most powerful Google models These are the Gemini 4 Hydrogen and Gemini 4 Carbon models, introduced in October and November. The latter model is considered one of Google's most powerful models and, according to its maker, specialises in detecting and exploiting vulnerabilities in computer systems, among other things. Experts tell news agency Reuters that this is the first time such a theft at a major Silicon Valley company has become publicly known. Initially, shares in Google's parent company Alphabet fell by almost 2 per cent, but as the day progressed, they recovered somewhat. It is still unclear which parts exactly were stolen and whether the hacker has the full capabilities of the models with the captured software code. Crown jewels of the AI industry Cybersecurity expert Juan Andres Guerrero-Saade points in an interview with news agency Reuters to the vague wording in Google's press release. If it only concerns the software used to control the AI models, the theft is not particularly worrying, according to him. But if the so-called model weights were also stolen, that is another story. Those weights are the result of an expensive training process and determine how an AI model functions. With that data, the hacker could possibly reproduce parts of Google's AI technology. Guerrero-Saade therefore calls the model weights the \"crown jewels of the AI industry\". It is unclear whether AI was used in the hack. Two days ago, French AI company Mistral announced that its test environments had been hit by a \"security incident\". It is not known whether there is a link between the two incidents.",
+    "sourceHash": "f9930850df98",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fd22",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "After three spacewalks, cooling system of ISS space station restored",
+    "lead": "With a spacewalk lasting more than six hours, two astronauts on the International Space Station (ISS) repaired an important cooling system. It broke down a week ago. The space station has two separate external systems to prevent overheating. Both are needed to use the station to its full capacity. Therefore, \"non-essential equipment\" was immediately switched off last week. The repair proved to be quite a task. Three spacewalks were needed, the last of which was carried out today. American Anil Menon and Canadian Joshua Kutryk were able to connect cooling pipes to a spare pump. It was switched on from the mission control centre on Earth. Then it turned out that everything was working again. Getting old For enthusiasts, the spacewalk could be followed live via a stream from space agency NASA. Today's spacewalk is probably not the last and that has everything to do with the age of the space station. After almost thirty years, it is technically virtually written off. Systems are breaking down more and more often. Initially, the ISS was due to be decommissioned in 2030, but this month the US Congress passed a law making it possible to keep it in use for two more years. That will probably be necessary, because a successor is nowhere near ready.",
+    "sourceHash": "cdd0707c3618",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:5e4fd3d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Dutch motorist crashes during chase, fireworks found in car",
+    "lead": "A Dutch motorist was injured when he tried to evade the <entity id=\"org:politie\">politie</entity> near the border with Germany. German media report that the 34-year-old man went off the road and ended up in a ditch near Bunde, just across the border from the <entity id=\"org:provincie-groningen\">provincie Groningen</entity>. According to Die Zeit, the Dutchman was driving back to the Netherlands from Germany when Dutch police wanted to check him near Bad Nieuweschans. The motorist allegedly ignored stop signals, turned around and sped off back towards Germany. During the chase he lost control of the steering wheel. Fireworks were discovered in the wreckage of the car. It is not clear whether that was the reason the man fled. At the Dutch border, checks are being carried out to see whether people are carrying illegal fireworks. In the Netherlands, only very light fireworks, in category F1, may still be sold and set off. RTV Noord writes that the German fire brigade freed the man from the car wreck. How the driver is doing has not been disclosed. The police are not saying whether the man had to stop because of a fireworks check.",
+    "sourceHash": "853e5ffe493a",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -10296,6 +10681,17 @@
     "translated": "2026-11-30"
   },
   {
+    "id": "news:60bc49a7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'The more I learned about Bill Evans, the more paradoxical he became'",
+    "lead": "Grant Gee won the directing prize at the Berlin Film Festival for Everybody Digs Bill Evans . A stylish biopic that depicts the only period in Bill Evans's bloody life in which the legendary jazz pianist did not play. A conversation about heroin, art and sacrifice.",
+    "sourceHash": "f807206218d6",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:60c49efb",
     "language": "en",
     "sourceLanguage": "nl",
@@ -10439,6 +10835,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:61a2a8ac",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Trouw's best cartoons of 2026: bumbling, flirting and falling",
+    "lead": null,
+    "sourceHash": "0ab69687ce0f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:61c5546a",
     "language": "nl",
     "sourceLanguage": "en",
@@ -10459,6 +10866,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:620c4c3f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "ISS astronauts manage to repair faulty cooling system after a week",
+    "lead": "ISS astronauts have succeeded in repairing the cooling system of the international space station, NASA reported on X on Tuesday. One of the two cooling systems, which are needed to regulate the onboard temperature, suddenly failed last Monday.",
+    "sourceHash": "834d0b33c664",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:620cfe2e",
@@ -10857,6 +11275,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:6596c553",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "De Bilt firefighters stood face to face with sea of fire in Spain: 'If they call today, we'll go again tomorrow'",
+    "lead": "The flames shoot metres high into the air. The heat is suffocating, smoke fills the air and the wind suddenly turns. In the blink of an eye, firefighters Nick Hofmans and Peter Dekker from De Bilt are standing in the middle of a sea of fire. Helicopters appear above them. This is not an action film, this is Catalonia in Spain.",
+    "sourceHash": "535238a207f3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:65af834b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -10866,6 +11295,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:65d0e6f8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Who will win the battle for the Afrikahuis in De Pijp: the highest bidder or the monument?",
+    "lead": null,
+    "sourceHash": "1ed0a54f4580",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:65d54ce7",
@@ -11088,6 +11528,17 @@
     "translated": "2026-12-03"
   },
   {
+    "id": "news:6861ea25",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "OM will not launch criminal investigation into arms manufacturer Destinus",
+    "lead": "According to the OM, a person had filed a report stating, among other things, that the Netherlands could be drawn into a war with Russia through the actions of Destinus. The OM sees \"insufficient concrete facts and circumstances\" for the suspicions.",
+    "sourceHash": "bfe77c84b2b9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:686a0d2c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -11130,17 +11581,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-16"
-  },
-  {
-    "id": "news:68abc050",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "After a naked man abuses a girl (7), police are puzzled for a long time: until one phone call changes everything",
-    "lead": "He had to be off the streets. But who was the naked man who had abused a 7-year-old girl in a busy Rotterdam park in broad daylight? For a long time the police were puzzled. Until a phone call turned everything upside down.",
-    "sourceHash": "82dcc6d15de3",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-29"
   },
   {
     "id": "news:68c148c1",
@@ -11295,6 +11735,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-02"
+  },
+  {
+    "id": "news:6a532066",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Van Gerwen, like Van Barneveld, beaten at World Darts Championship, only one Dutchman left",
+    "lead": "Michael van Gerwen has been eliminated from the World Darts Championship. The Dutchman, who won the World Championship three times, lost to Ryan Joyce: 2-4. He is also dropping out of the world's top 16. Earlier in the day, Raymond van Barneveld was also eliminated rather chancelessly: the man from The Hague lost 1-4 to Stephen Bunting. After Van Gerwen's elimination, there is only one Dutchman left in the tournament.",
+    "sourceHash": "0b0eae93f402",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:6a6a9b90",
@@ -11473,6 +11924,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:6c3edad0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "FIA boss calls for cap on salaries in Formula 1: 'Some drivers earn excessive sums'",
+    "lead": "Chairman Mohammed Ben Sulayem of the motorsport federation FIA thinks Formula 1 drivers earn too much. He is calling for a limit on their pay.",
+    "sourceHash": "a575158f4b65",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:6c73e668",
     "language": "en",
     "sourceLanguage": "nl",
@@ -11638,17 +12100,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:6dbe75fd",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Shrimp balls",
-    "lead": null,
-    "sourceHash": "b642c82ada98",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:6dc80754",
     "language": "en",
     "sourceLanguage": "nl",
@@ -11680,6 +12131,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:6e3ad13",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Hans Teeuwen puts show on YouTube due to 'shit sound' on NPO Start",
+    "lead": "Hans Teeuwen put his new show De Laffe Verlosser on YouTube on Tuesday evening, because the version on NPO Start is \"shit\", according to him. The comedian shared this in a video on Instagram.",
+    "sourceHash": "0910fdebe9a9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:6e3c4231",
@@ -11869,17 +12331,6 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:707bdfd2",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "KNMI: localised chance of dense fog",
-    "lead": "Anyone who has to go out on the road tonight or tomorrow morning may encounter fog in many places. The KNMI warns that dense fog may occur locally. This could lead to dangerous situations and delays on the road.",
-    "sourceHash": "ccc7f5ae8614",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
-  },
-  {
     "id": "news:708580c6",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12012,17 +12463,6 @@
     "translated": "2026-12-17"
   },
   {
-    "id": "news:71d6c1cf",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "'Green' walls cost you twice as much, but they are less chemical",
-    "lead": null,
-    "sourceHash": "a96dc0cb1786",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-27"
-  },
-  {
     "id": "news:72173f10",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12150,6 +12590,17 @@
     "title": "Hydrogen trucks the future? At Vos from Deventer they are already driving them",
     "lead": "Transport company Vos Transport Group is preparing for the energy transition with electric trucks and hydrogen-powered vehicles.",
     "sourceHash": "c22d5a09ea6c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:735d9eaf",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'Breathtaking waterfall' turns out to be British stream: tourists fooled by reviews",
+    "lead": "Tourists from all over the world travel to a \"breathtaking\" waterfall in Manchester, only to be disappointed. The Levenshulme waterfall is jokingly described in Google Maps reviews as \"majestic\" and \"unbelievable\", but in reality turns out to be just a small stream.",
+    "sourceHash": "d8a8f05f7cc1",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -12342,6 +12793,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:75300262",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Prominent French drug trafficker flees after court blunder",
+    "lead": "French drug trafficker Mouez Kattoursi has fled after being temporarily released due to a blunder by a French court. The 47-year-old Kattoursi is considered by police to be a key figure in the French drug trade.",
+    "sourceHash": "4c0ac51ff377",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:7535a8b9",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12529,17 +12991,6 @@
     "translated": "2026-11-30"
   },
   {
-    "id": "news:76ab4745",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "'ABN to phase out services to International Criminal Court due to US sanctions'",
-    "lead": "ABN AMRO wants to phase out services to the International Criminal Court (ICC) from February, news agency Reuters reports. This is due to US sanctions against the Court that come into force in the spring. ABN AMRO is the house bank of the Court, which is based in The Hague.",
-    "sourceHash": "f2405d2b55f5",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:771d06a4",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12683,6 +13134,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:785ea0f6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Away with building in an overcrowded country. Let's build a system of the future",
+    "lead": null,
+    "sourceHash": "133ba119fa3e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:785fb200",
     "language": "en",
     "sourceLanguage": "nl",
@@ -12758,6 +13220,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:79154be3",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Bestuurder werd onwel achter het stuur voordat Rotterdamse bus vier meter naar beneden stortte",
+    "lead": "De bestuurder van een Rotterdamse stadsbus die bij Zuidplein van een verhoogde oprit naar beneden stortte",
+    "sourceHash": "948f194c73ef",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:791c8497",
@@ -12947,6 +13420,17 @@
     "translated": "2026-12-18"
   },
   {
+    "id": "news:7a7ae9cb",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "European banks pull the plug on online services after wave of cyberattacks",
+    "lead": "Experts see a huge increase in online attacks and the end is not yet in sight, they state. 'We see the capacity of large language models to hack doubling every five months', says cybersecurity expert Rogier Fischer.",
+    "sourceHash": "59f9bc6ef54c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:7ad63eae",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13077,6 +13561,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-17"
+  },
+  {
+    "id": "news:7c090e37",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The comfort of heroin in an atmospheric portrait of jazz musician Bill Evans",
+    "lead": "The famous jazz pianist Bill Evans numbs his grief over a great loss with heroin in an introspective, atmospheric film. A musician climbs out of his creative trough - and falls back again.",
+    "sourceHash": "99b65424baba",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:7c0ce9a4",
@@ -13222,6 +13717,17 @@
     "translated": "2026-11-30"
   },
   {
+    "id": "news:7d5ff55b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The meaning of life",
+    "lead": "Jan Bart Dieperink on Monty Python",
+    "sourceHash": "ef491dc33729",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:7d652d13",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13294,6 +13800,17 @@
     "title": "Journalist and entrepreneur Yasmine (38) earns 4,900 euros a month: 'I sold things on Marktplaats to make ends meet'",
     "lead": null,
     "sourceHash": "c32971f2a916",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:7e08c033",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Opinion: Climate activists also have reason to support Ukraine",
+    "lead": null,
+    "sourceHash": "4a7b1120b23c",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -13453,6 +13970,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:7fbcbad0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Visiting family or on holiday to Palestinian territories: this is how it works",
+    "lead": "On holiday or visiting family in the Palestinian territories, how does that work? Hasan went to visit his family in Nablus in the West Bank again after 7 years. He made travel vlogs about it on his social media.",
+    "sourceHash": "97cc6d446f71",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:7ff51b03",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13484,6 +14012,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:802687e2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Serious crash across border near Bad Nieuweschans, car possibly fleeing police",
+    "lead": "A motorist was seriously injured on Tuesday evening in a crash just across the border in Germany. The vehicle with a Dutch licence plate was possibly fleeing Dutch police after ignoring a stop signal.",
+    "sourceHash": "46a66d803c75",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:80375d77",
@@ -13539,6 +14078,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
+  },
+  {
+    "id": "news:80afa248",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Americans exceptionally isolated in Security Council after attack on Cuba",
+    "lead": "The United States is exceptionally alone in the UN Security Council after the attack on Cuba. During Tuesday's emergency session, the US could not count on support from traditionally loyal allies. European leaders speak of a violation of international law.",
+    "sourceHash": "800da7a3e71e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:80dab201",
@@ -13915,17 +14465,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:84aec3de",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Trump finds White House 'extremely small' and buys Red Cross building to add to it",
-    "lead": "US President Donald Trump has confirmed that his foundation is buying the headquarters of the American Red Cross. The building is next to the grounds of the White House, which Trump says the property will become part of. The president had set his sights on the building because he says the White House is 'extremely small'.",
-    "sourceHash": "07aa9ee511b3",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:84d4c137",
     "language": "en",
     "sourceLanguage": "nl",
@@ -14215,9 +14754,9 @@
     "id": "news:87510eb9",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Bank problems caused by Centric software",
-    "lead": "Several municipalities in the Netherlands report that they are currently unable to pay out benefits, due to a security incident at BNG Bank. This bank handles payments for Dutch municipalities, among other things. At other banks, Dutch people are currently unable to access their savings. Follow the latest developments in this liveblog.",
-    "sourceHash": "a9dc1975e295",
+    "title": "BNG Bank notifies AP and DNB after security incident",
+    "lead": "Several municipalities in the Netherlands report that they are currently unable to pay out benefits due to a security incident at BNG Bank. This bank handles payments for Dutch municipalities, among other things. At other banks, Dutch people are currently unable to access their savings. Follow the latest developments in this liveblog.",
+    "sourceHash": "3fbc415c04e6",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -14284,6 +14823,17 @@
     "title": "Raymond van Barneveld and Michael van Gerwen in action Tuesday, Wattimena in last 16 against Humphries",
     "lead": "The World Darts Championship is in full swing and on Sunday 3 January we will know who can call himself the 2027 world champion. Will Luke Littler (19) take his third world title in a row, or will we get a Dutch winner again for the first time since 2019? Read everything here about the schedule and prize money.",
     "sourceHash": "dd805b99e583",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:87e6ef0b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'Tristan Forever' is male loneliness and a small community on the most remote island in the world",
+    "lead": "Loran Bonnardot worked for Médecins Sans Frontières for years, but all the while dreamed of a life on an almost uninhabited island. Docufiction Tristan Forever travels with him. Until the next boat arrives.",
+    "sourceHash": "1bc4ad353ffb",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -14399,17 +14949,6 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:88bebc",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "June Yanez on troubled young people: 'They have no confidence in themselves'",
-    "lead": "Actor and filmmaker June Yanez is performing at the theatre with Het Incident, a solo show about inequality of opportunity and class differences in the education system. From an early age she knew she wanted to stand on stage and tell stories. In Jongstof, Yanez talks about her show, the behaviour of young people and her fascination with escapism.",
-    "sourceHash": "78bb67e70650",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-18"
-  },
-  {
     "id": "news:88c80f64",
     "language": "en",
     "sourceLanguage": "nl",
@@ -14430,6 +14969,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-11-30"
+  },
+  {
+    "id": "news:88fed903",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Manchester City fail to close gap on Arsenal after 0-0 against Everton",
+    "lead": "Manchester City were held to a goalless draw against Everton in the Premier League. Coach Enzo Maresca's side thus failed to close the gap on leaders Arsenal, who maintain a 3-point lead.",
+    "sourceHash": "a7e73d02372c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:891dd3c7",
@@ -14564,17 +15114,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:8a2b3c31",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Something for everyone: if 2026 is a year to reflect on, you can certainly do so with these New Year's Eve cabaret shows",
-    "lead": null,
-    "sourceHash": "22de9c62c415",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:8a584095",
     "language": "en",
     "sourceLanguage": "nl",
@@ -14630,12 +15169,12 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:8ac0fc82",
+    "id": "news:8aa6077f",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Family recipes: Christmas is not Christmas without the meringue roll. 'Last year we tried something different. That was nothing at all'",
-    "lead": "Togetherness, comfort or connection: traditional Christmas dishes evoke a lot. The pasta alle vongole takes Nicola Giglio back to Naples, the kutia reminds Stella Bulharu of her homeland Ukraine and the meringue roll functions in Pleun Aarts' family as a relationship test.",
-    "sourceHash": "dddf691f2796",
+    "title": "Rob and Matthijs are back in Paris, Nicolette makes memories on the ski slope",
+    "lead": "Short updates from the stars on social media: we love them. In the Showbytes section, the show editorial team scours the web for you for the craziest, most beautiful and most striking posts from well-known Dutch people and celebrities. This article is updated throughout the day.",
+    "sourceHash": "c9cdb276190a",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -15015,17 +15554,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:8ee21b0c",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Van Barneveld through at the expense of Van Duijvenbode at World Darts Championship",
-    "lead": "Former world champion Raymond van Barneveld has reached the third round of the World Darts Championship at the expense of compatriot Dirk van Duijvenbode: 3-1. The 59-year-old from The Hague reached a much higher level than in his first match in London, which he narrowly won against England's Gemma Hayter (3-1). Van Duijvenbode, who had started the match as the favourite, was particularly mediocre on his doubles.",
-    "sourceHash": "87491d0d84ac",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:8efad3ee",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15213,6 +15741,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:910d3fb4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Michael van Gerwen also done at World Darts Championship after painful loss to Ryan Joyce",
+    "lead": "Michael van Gerwen was painfully eliminated on Tuesday at the World Darts Championship in London. The three-time world champion lost 2-4 to Ryan Joyce, the world number 27.",
+    "sourceHash": "8d5035e985fd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:9112a9d4",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15235,6 +15774,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:9139508b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The vocal shareholder is losing ground, and that is a risky development",
+    "lead": "Two mega-IPOs in one year: SpaceX and Anthropic raised tens of billions from investors this year, and reached a market value of around 2 trillion euros. With that, two of the most important companies of our time seem to have come into the hands of the public.",
+    "sourceHash": "a8adba6cfdca",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:9146a79c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15252,6 +15802,17 @@
     "title": "'Swastika on screen at Top 2000 was a really stupid mistake, I immediately shouted: \"What are you doing?\"'",
     "lead": "The young man who was fully in shot behind the swastika that was visible on Saturday during the Top 2000 broadcast tells this site that it was a 'stupid mistake' with nothing behind it. He also emphasises: \"It wasn't me! But I am the one who received a lot of nasty messages.\"",
     "sourceHash": "aeafa64f3479",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:91b35121",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live: Code of Google AI models stolen by hackers, FBI investigating",
+    "lead": null,
+    "sourceHash": "e032de2d6fb9",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -15277,6 +15838,28 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-17"
+  },
+  {
+    "id": "news:9214ade2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Woman lures partner to Italy, tortures him and steals 1.5 million euros in crypto",
+    "lead": "A German woman held her partner captive and tortured him for days in Italy. The man had been promised a holiday in the country, but instead was forced to transfer 1.5 million euros in cryptocurrency. The woman has been extradited to Germany.",
+    "sourceHash": "90a651cb305e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:92207f7c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The attempts to cut back on AOW and supplementary pensions again resemble cabinet kleptomania",
+    "lead": "Anne Pieter van Dijk on the myths about the AOW",
+    "sourceHash": "2cf2eea525a6",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:927c48d6",
@@ -15422,6 +16005,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:93e41286",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Donnarumma loses starting spot at Manchester City after blunders",
+    "lead": "Goalkeeper Gianluigi Donnarumma has lost his starting spot at Manchester City. That is the result of a series of blunders in recent matches. Coach Enzo Maresca is favouring Gerónimo Rulli in Tuesday evening's away match against Everton.",
+    "sourceHash": "68c134ea8f89",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:94016a89",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15461,6 +16055,17 @@
     "title": "Water so toxic that all alarm bells should go off, but the fine for the discharger is a joke",
     "lead": null,
     "sourceHash": "5c1901b55e0e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:94f151fa",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Banks are in 'the eye of the storm', say these economists: 'Don't put all your eggs in one basket'",
+    "lead": "Five Dutch banks go offline on the same day due to a security flaw. Is this a harbinger of more cyber misery in our financial sector? \"We are in the eye of the storm\", says professor Arnoud Boot. Tip: make sure you have an extra debit card.",
+    "sourceHash": "ad4291aac1d5",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -15730,6 +16335,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:97462e7d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Jermaine Wattimena only remaining Dutchman, faces Luke Humphries on Wednesday",
+    "lead": "The World Darts Championship is in full swing and on Sunday 3 January we will know who can call themselves the 2027 world champion. Will Luke Littler (19) take his third world title in a row, or will we get a Dutch winner again for the first time since 2019? Read everything here about the schedule and prize money.",
+    "sourceHash": "b2940c9c12cd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:975269f1",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15928,17 +16544,6 @@
     "translated": "2026-12-29"
   },
   {
-    "id": "news:98830a61",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Heavy fireworks in residential areas: 'People underestimate the danger'",
-    "lead": "The <entity id=\"org:politie\">politie</entity> this week found heavy fireworks in Rhenen and Heerenveen. An explosives expert warns of the risks of storing fireworks in residential areas. Even without fire, the fireworks can explode.",
-    "sourceHash": "850d83231688",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-29"
-  },
-  {
     "id": "news:98f5a818",
     "language": "en",
     "sourceLanguage": "nl",
@@ -16126,15 +16731,26 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:9ad2bed1",
+    "id": "news:9b14fc60",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Shockingly easy to arrange illegal fireworks on Snapchat, until police arrest the sellers",
-    "lead": "Anyone searching Snapchat for illegal fireworks soon comes across sellers with photos, prices and pick-up addresses. This site has contacted several dealers to find out how easy it is to obtain seriously illegal fireworks. But whenever the deals are almost done, the accounts disappear.",
-    "sourceHash": "48024c1c3ff2",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
+    "title": "Hollywood typecasts its tech bros as villains - until it gets concrete",
+    "lead": "Hollywood nowadays typecasts tech bros as villains. But they are at the controls there. It must not get too concrete, as in Artificial . Then the ranks close.",
+    "sourceHash": "74377892c681",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:9b20445e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Major cuts at NPO Klassiek",
+    "lead": null,
+    "sourceHash": "76ea6c41434c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:9b3cc61f",
@@ -16157,6 +16773,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:9b720b8a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ethan Hawke as cowboy hippie annex citizen journalist: five stars for the rock-solid 'The Lowdown'",
+    "lead": "It is strange that Disney+ is also launching the second season of the rock-solid The Lowdown - starring Ethan Hawke as a cowboy hippie annex citizen journalist - on Boxing Day. Although it is wonderful binge-watching with this ideal mix of 'hangout' series and murder mystery.",
+    "sourceHash": "9b92db1e8ed1",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:9b8123f9",
@@ -16401,15 +17028,15 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:9dc7fbd6",
+    "id": "news:9dd17850",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Quarter of companies threaten to move abroad: is the business climate in the Netherlands really that bad?",
-    "lead": "A quarter of companies are threatening to move abroad, because the business climate here is supposedly not good enough. But is the Netherlands really that unpleasant for businesses? That picture turns out to be quite overstated.",
-    "sourceHash": "6e1bccef664e",
+    "title": "From De Dijk to Patti Smith, he had them all through the door at Maloe Melo. Now pub landlord Jur Scherpenzeel (83) is stepping down: 'The new owners will probably paint everything white'",
+    "lead": null,
+    "sourceHash": "5279ce4ddd09",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2026-12-29"
   },
   {
     "id": "news:9e0a6843",
@@ -16564,6 +17191,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:9f39399e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Dutchman (34) crashes car after fleeing fireworks check",
+    "lead": "A 34-year-old Dutch motorist was injured when he crashed on a road in Bunde, Germany, just across the border from the Netherlands. According to the <entity id=\"org:politie\">politie</entity>, the man sped off at high speed from a vehicle check at the Dutch-German border.",
+    "sourceHash": "b7b1f66da01e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:9f51b286",
@@ -16918,6 +17556,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:a25ab2f6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Officer Roy was knocked down on New Year's Eve and is now 100 percent unfit for work: 'I really enjoyed the work'",
+    "lead": "In his blue uniform, police officer Roy Mallisse feels almost immortal. Until he approaches a fight during the New Year's shift in Nijmegen. Less than a minute later, the young father lies unconscious and battered on the street. The blows change not only his life, but that of his entire family. \"Sometimes I sit crying on the sofa and think: gosh, what a misery.\"",
+    "sourceHash": "f931686563d3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:a26a3fed",
     "language": "en",
     "sourceLanguage": "nl",
@@ -17125,6 +17774,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:a482a6fe",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Hidden in the woods and 2700 kilos in one warehouse: this much illegal fireworks has already been discovered by police",
+    "lead": "The police have seized 73,715 kilos of illegal fireworks this year. That is less than around this time last year, but according to a spokesperson, there is a logical explanation for that. Still, the tally will continue to rise. The police say that 'thousands more kilos' will be added. \"We have made some major busts in recent days.\"",
+    "sourceHash": "b403d505c58d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:a48dadb0",
@@ -17413,6 +18073,17 @@
     "translated": "2026-12-03"
   },
   {
+    "id": "news:a692a098",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Noa Vahle signs cohabitation agreement with boyfriend: 'I thought it was a big deal'",
+    "lead": "Noa Vahle has signed a cohabitation agreement with her boyfriend Tim de Wild, she reveals in HNM De Podcast . In it she also looks back on the past year, during which she temporarily moved in with her mother Linda de Mol.",
+    "sourceHash": "8111246529c7",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:a6b02924",
     "language": "en",
     "sourceLanguage": "nl",
@@ -17529,17 +18200,6 @@
     "title": "The emergency shelter is closed, but neighbours avoid each other: how a village became divided",
     "lead": "When it was announced in the spring that an emergency shelter would be set up in Loosdrecht, the village was turned upside down. There were protests, arson was committed at the emergency shelter and supporters of the shelter were attacked. All the media descended on it. After that, it was quiet. The asylum seekers have since left, but in the background the village only became more divided, our reporter in Loosdrecht saw.",
     "sourceHash": "84e78cd6bb26",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
-    "id": "news:a78543b2",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Europe must pull out all the stops in ASML case",
-    "lead": null,
-    "sourceHash": "05cbf459b54f",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
@@ -17675,6 +18335,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:a8ce2f8c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "VVD MP Ulysse Ellian has sharp criticism of judges: 'Migration policy makes no sense this way'",
+    "lead": "Judges are concerned about politicians who criticise rulings, as can be heard in the new podcast series De Rechter Spreekt (EO/<entity id=\"org:zbo-nederlandse-publieke-omroep\">NPO</entity> Luister) which went online today. One of those critical politicians is Ulysse Ellian of the VVD. In Dit is de Dag, he explained why he sometimes expresses himself so critically.",
+    "sourceHash": "4053759eed95",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:a8d97306",
@@ -18040,6 +18711,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:abf401dd",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Anton Corbijn turns Patricia Highsmith's last tango with her creation Ripley into an amusing murder mystery",
+    "lead": "Anton Corbijn's A Talent for Murder is a meta-thriller about a young literary agent hoping to coax one last novel about her famous psychopath Tom Ripley out of the famously unpleasant literary recluse Patricia Highsmith.",
+    "sourceHash": "1d171b910d41",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:ac137d9c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -18392,17 +19074,6 @@
     "translated": "2026-11-30"
   },
   {
-    "id": "news:ae7d3d64",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Government advisory body wants central reporting point for victims of cybercrime",
-    "lead": "There should be a central reporting point for victims of cybercrime. That is what the Cyber Security Council, an independent advisory body to the cabinet, is calling for. Because of AI, incidents are pouring in, while victims are often wrongly blamed. \"Victims are ashamed.\"",
-    "sourceHash": "4bc7b3133f70",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
-  },
-  {
     "id": "news:aea8b49a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -18478,6 +19149,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:af457e64",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Residents around Rotterdam's Euromast relieved of annoying whistling sound",
+    "lead": "For months, a mysterious whistling sound drove local residents of the Euromast in Rotterdam to despair, but the problem appears to have disappeared after an intervention. An adjustment has been made to a gutter at great height, and that could well be the solution to the problem, the attraction reports.",
+    "sourceHash": "b13c39763f4e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:af5dee60",
@@ -18788,17 +19470,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:b2332c61",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Senegal receives billion-dollar loan from the IMF, while political crisis worsens",
-    "lead": "With a 2 billion dollar support programme, further worsening of Senegal's debt crisis seems temporarily averted. Politically, tensions are rising.",
-    "sourceHash": "fd6c8757f180",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:b256339a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -18926,17 +19597,6 @@
     "title": "Video | Large batch of illegal asbestos dumped on industrial estate in Haaften",
     "lead": null,
     "sourceHash": "50b645f9fae9",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-29"
-  },
-  {
-    "id": "news:b3c9607e",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Tics, how do they arise and how do you get rid of them? 'We don't all have to be uniform'",
-    "lead": null,
-    "sourceHash": "2c2c521aade2",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -19096,6 +19756,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:b4a95bf6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Dream World Championship ends for Cor Dekker against rattled Luke Littler, Beau Greaves fairy tale also bursts",
+    "lead": "After the disappointment for Michael van Gerwen, the fairy tales of Dutch-Norwegian Cor Dekker and English darts sensation Beau Greaves have also come to an end. Luke Littler and Rob Cross closed the book on both of them in the fourth round of the World Championship.",
+    "sourceHash": "f1ba7bf98b9a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:b4c2ae84",
     "language": "en",
     "sourceLanguage": "nl",
@@ -19215,6 +19886,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:b64fd99f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "How to be a nicer person to those around you: 'He who greets, meets'",
+    "lead": "December is the month of gifts and cosiness. But the nicest gift does not fit in a box: doing something for someone else. Charity does not have to be grand, philosopher Kees Kraaijeveld knows. Today episode 5: with these New Year's resolutions, others will benefit more from you.",
+    "sourceHash": "8f5f164ae4c1",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:b65fa011",
@@ -19391,17 +20073,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
-  },
-  {
-    "id": "news:b79d7e93",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Boat sails into bridge in dense fog, shipping obstructed",
-    "lead": "Shipping traffic on part of the Oude Maas remains obstructed on Monday morning after a pusher boat sailed into the Spijkenisserbrug on Sunday evening. Vessels cannot pass under the bridge for the time being, reports <entity id=\"org:rijkswaterstaat\">Rijkswaterstaat</entity>. There is no disruption to road traffic.",
-    "sourceHash": "5187afeed522",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
   },
   {
     "id": "news:b7c52cb9",
@@ -19690,6 +20361,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:ba2045d9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "FIA boss calls for cap on salaries of Formula 1 drivers",
+    "lead": "Chairman Mohammed Ben Sulayem of the motorsport federation FIA thinks Formula 1 drivers earn too much. He is calling for a limit on their pay. \"I won't name names, but some drivers earn excessive sums of money. I propose setting a limit. Let me not call it a salary cap, otherwise they'll get upset\", Ben Sulayem told the Brazilian edition of Motorsport.com during the World Sport Summit in Dubai.",
+    "sourceHash": "a1c1f5ee44a5",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:ba253c5c",
     "language": "nl",
     "sourceLanguage": "en",
@@ -19864,6 +20546,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-15"
+  },
+  {
+    "id": "news:bbce1cdb",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "LIVE Cyber problems at banks | Residents of Midden-Groningen can collect living allowance in cash at town hall",
+    "lead": "BNG Bank does not expect service restoration on Wednesday either. The bank announced this on Tuesday evening. Due to a cyber incident at the bank, many municipalities cannot pay their benefits and living allowances. Follow all developments here in our live blog.",
+    "sourceHash": "2ed71a5f710e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:bc035195",
@@ -20251,6 +20944,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:bf07f6a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The crown prince has had enough of Trump",
+    "lead": "It is no wonder that the Saudi crown prince stayed away from the G20 at Trump's home at Mar-a-Lago two weeks ago. He wants American support against the Houthis.",
+    "sourceHash": "0ea7b88c03cd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:bf2c8151",
     "language": "en",
     "sourceLanguage": "nl",
@@ -20416,6 +21120,28 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:c083e61a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Why the actress who plays Ginny Weasley will not be seen in the second Harry Potter season",
+    "lead": "Just a few days after the release of the first two episodes of the series, the magical world of Harry Potter is preparing for a cast change. The HBO adaptation will introduce a new Ginny Weasley in the second season. The young actress Bonnie Hill takes over the role from Gracie Cochrane.",
+    "sourceHash": "ba1bb86e7ae6",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:c09de9cc",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live: Russia kills at least five people in heavily battered Ukrainian city of Zaporizhzhia",
+    "lead": null,
+    "sourceHash": "3e21e76882cd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:c0c476dd",
     "language": "en",
     "sourceLanguage": "nl",
@@ -20543,6 +21269,17 @@
     "title": "Journalist and entrepreneur Yasmine (38) earns 4,900 euros a month: 'I think Amsterdam is worth my money'",
     "lead": null,
     "sourceHash": "141fe4d1be2e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:c19ceb12",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Don't aim for a six-pack next year, try to do something about your loneliness",
+    "lead": "Kitty Herweijer writes three times a week about what occupies her mind.",
+    "sourceHash": "47798be01dbf",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -20735,17 +21472,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:c31fd13a",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Maradona's daughter hopes her father can now rest in peace",
-    "lead": "SAN ISIDRO (ANP/AFP) - Dalma Maradona (39) hopes that her father Diego Maradona can finally rest in peace. The eldest daughter of the former star footballer who died in 2020 told the French news agency AFP in Argentina on Tuesday. She was present at the ruling of a judge who sentenced six members of Maradona's medical team to long prison terms. They were found guilty in the death of the former number 10.",
-    "sourceHash": "99855a68f8ca",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:c32cb36a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -20788,17 +21514,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
-  },
-  {
-    "id": "news:c39400fc",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Christmas cards remain popular, but we send them to fewer people",
-    "lead": "These are busy days for postal workers. Alongside parcels, a lot of Christmas cards are still being posted. There are fewer every year, but half of Dutch people still send a Christmas card. This is shown by a poll among members of the RTL Nieuws panel.",
-    "sourceHash": "ee834b8f30c9",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:c3a9ac49",
@@ -20876,6 +21591,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:c4246577",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Police chase after fireworks check ends in serious crash just across German border, driver seriously injured",
+    "lead": "A fireworks check at the Dutch-German border ended in a serious accident on Tuesday evening. A motorist who ignored a stop sign from the Dutch <entity id=\"org:politie\">politie</entity> fled during a chase and eventually crashed in the German town of Bunde, just across the border from Bad Nieuweschans. The driver was seriously injured.",
+    "sourceHash": "60cb2185c72a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:c43a69f8",
@@ -21060,6 +21786,17 @@
     "title": "Meta's Muse is problematic",
     "lead": "Cartoon Floris Oudshoorn",
     "sourceHash": "2f0998c8d7ed",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:c560ff4f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cross knocks Greaves, best woman ever, out of World Darts Championship",
+    "lead": "The World Darts Championship is over for Beau Greaves. The first woman to reach the last sixteen in London bowed out in the round of 16 against Rob Cross. The former world champion won 4-2 in sets.",
+    "sourceHash": "4f1f350c8dfb",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -21483,6 +22220,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:c9ec21f0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The health insurer can really help with long waiting times for treatment, but not everyone knows that",
+    "lead": "In 2026, waiting lists in healthcare grew once again. Waiting list mediation by insurers is a relatively unknown, but effective stopgap. \"The health insurer must make an effort for you.\"",
+    "sourceHash": "f59a64dadb8f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:ca174bb9",
     "language": "en",
     "sourceLanguage": "nl",
@@ -21767,6 +22515,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:cc99511",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "AEX index sharpens record, investors temper profit in closing hours",
+    "lead": "Investors drive the AEX to records, while 2026 grows into an above-average stock market year with optimistic prospects for 2027.",
+    "sourceHash": "5323c48802e9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:cc9f92b2",
@@ -22110,6 +22869,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:cf79bc4a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Can you 'verstoken' someone of something?",
+    "lead": null,
+    "sourceHash": "376c7562330e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:cf8096a8",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22182,6 +22952,17 @@
     "title": "Dressage rider Van der Putten second at World Cup in Mechelen",
     "lead": "Dressage rider Marieke van der Putten finished second at the World Cup competition in Mechelen. With her mare Zantana RS2 OLD N.O.P., she closed the freestyle with a personal best of 86.690 percent. Victory went to Danish world number 1 Cathrine Laudrup-Dufour, with her mare Mount St John Freestyle. She scored 90.245 percent.",
     "sourceHash": "674042a643c4",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:cfdf84d5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Soufiane H. previously served time in Greek cell for drug trafficking, now arrested for double murder in Rotterdam",
+    "lead": "The 29-year-old suspect in the double murder of Yassin and his girlfriend Tutku is said to be a good friend of the male victim. Soufiane H., arrested in Belgium last week, was previously sentenced to nine years in prison in Greece for drug trafficking.",
+    "sourceHash": "3b2722d62b4b",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -22295,6 +23076,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:d05a9493",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ferdinand lost his mother, but decided to 'just' play football more than 24 hours later: 'I wanted to win for her'",
+    "lead": "Football is for many the most important side issue in life, and so it is for SHO player Ferdinand Römelingh (28). He lost his mother in October, but decided more than 24 hours later, after a rejected request to the KNVB, to 'just' play football. A choice he has not regretted for a moment.",
+    "sourceHash": "89a647413f6f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:d0607086",
@@ -22440,17 +23232,6 @@
     "translated": "2026-12-29"
   },
   {
-    "id": "news:d217b02f",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Taylor and Noslin win Italian Supercup with Lazio",
-    "lead": "Dutch footballers Kenneth Taylor and Tijjani Noslin have won the Italian Supercup with Lazio. The losing cup finalists were too strong in Milan for champions and cup winners Internazionale: 1-2. Dane Gustav Isaksen scored twice for Lazio, where midfielder Taylor and forward Noslin played from the start.",
-    "sourceHash": "511f8a79f940",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:d22d864",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22517,6 +23298,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:d28d1562",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "'Two more bodies found in rubble of apartment building in Leverkusen', police suspect 56-year-old resident of explosion",
+    "lead": null,
+    "sourceHash": "8e948f257e1c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:d28fb80d",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22537,17 +23329,6 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-20"
-  },
-  {
-    "id": "news:d2b59842",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Virtually everything can be insured, but is that always necessary?",
-    "lead": null,
-    "sourceHash": "e5a177c13dce",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-29"
   },
   {
     "id": "news:d2deed75",
@@ -22660,6 +23441,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:d3fe1f6c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Italians proud: prosecco even number 1 in France",
+    "lead": "More prosecco is now sold in France than champagne. In supermarkets, more bottles of Italian than French sparkling wine go over the counter, and prosecco is also becoming increasingly popular in restaurants. Historic, the Italians think.",
+    "sourceHash": "46d7d81b5c4e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:d42bba",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22704,17 +23496,6 @@
     "translated": "2026-12-27"
   },
   {
-    "id": "news:d44a369f",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Warning for fog: visibility locally less than 200 metres",
-    "lead": "Anyone who has to go out on the road on Sunday evening or Monday morning may encounter dense fog in the west and centre of the country. The <entity id=\"org:koninklijk-nederlands-meteorologisch-instituut\">KNMI</entity> warns that visibility is locally less than 200 metres. This may lead to dangerous situations and delays on the road.",
-    "sourceHash": "497b4856603b",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
-  },
-  {
     "id": "news:d451f55e",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22735,6 +23516,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:d45eedd0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ingmar Bergman in four films: bare bottoms, death and two women",
+    "lead": "Ingmar Bergman is the pope of cinema, but his films are rarely seen. Film museum Eye is putting six of them back into circulation. NRC reviews four.",
+    "sourceHash": "837ee1f720e9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:d4a4e0d9",
@@ -22803,6 +23595,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:d522d7e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The hidden revenue model behind the sympathetic 'knarrenhofjes': 'With this knowledge, I would not have gone into business with them'",
+    "lead": "Groningen developer Peter Prak is making great strides with his 'knarrenhofjes'. <entity id=\"org:kabinet\">Het kabinet</entity> is thrilled with his concept, tens of thousands of elderly people are interested in a home. Prak emphasises his idealism, but the courtyards are also a revenue model for him, research by NRC shows.",
+    "sourceHash": "49e714e25916",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:d5405447",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22856,6 +23659,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:d5b4a19a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "AI thunders forward faster than the train ever did",
+    "lead": "The arrival of AI is swallowing up a larger part of our economy than the construction of the railways ever did. That may sound exaggerated, but the figures tell a story that is as instructive as it is remarkable, writes Saskia van Westhreenen in this commentary.",
+    "sourceHash": "523d6af02c64",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:d5b4f2ab",
@@ -22974,6 +23788,17 @@
     "title": "Caused fireworks damage? That could cost you thousands of euros",
     "lead": "Victims of fireworks damage still simply receive money from their insurer. But anyone who causes fireworks damage this year will have to pay those costs themselves.",
     "sourceHash": "66efed5047b5",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:d6c7516a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Suspect in death of S10's brother detained again after possible involvement in shooting",
+    "lead": "A 25-year-old man suspected of involvement in the death of Emiel den Hollander, the twin brother of singer S10, was arrested again in November. The OM reported this on Tuesday.",
+    "sourceHash": "2e1e1def44b2",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -23298,6 +24123,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:da1c7fe3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Wall Street closes in the red, chip companies lose ground",
+    "lead": "The American attack on Cuba does not seem to have had much effect on the stock markets so far.",
+    "sourceHash": "8c47cc499e6d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:da24d652",
     "language": "en",
     "sourceLanguage": "nl",
@@ -23406,17 +24242,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
-  },
-  {
-    "id": "news:da8ff261",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Cooling system failed on space station ISS: this is how you repair it",
-    "lead": "Problems for the crew of the International Space Station ISS. One of the cooling systems has failed due to a broken pump.",
-    "sourceHash": "a5a8abae7023",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:da954962",
@@ -23925,6 +24750,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:decc70dc",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "TalkRadio, the first AI radio station in the Netherlands, is already shutting down - but that is not due to the concept",
+    "lead": "TalkRadio was supposed to become a new radio station, partly helped by AI. After six months, media entrepreneur Richard Otto is pulling the plug again. Where did it go wrong?",
+    "sourceHash": "39e0620ba54e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:ded8ae02",
     "language": "en",
     "sourceLanguage": "nl",
@@ -24002,6 +24838,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:dfb028f4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Paying for the toilet along the motorway? 'That is actually bizarre'",
+    "lead": "It is 'actually bizarre' that you have to pay for the toilet along the motorway, after you have perhaps put 150 euros worth of fuel in your car at that same petrol station. That is what the panel of the AD Auto Podcast says in a discussion about the quality of the so-called service areas along Dutch motorways.",
+    "sourceHash": "8ee7e62f37e4",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:dfbd9a76",
     "language": "en",
     "sourceLanguage": "nl",
@@ -24033,17 +24880,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:dfeeccb6",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "With the first point-to-point speed check in built-up areas, justice aims for fewer accidents in urban areas",
-    "lead": null,
-    "sourceHash": "68e582c45bd3",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
   },
   {
     "id": "news:dff296ac",
@@ -24398,17 +25234,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:e3408c26",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "If you want another contract because of the high energy prices: don't let yourself be driven crazy – and six more tips",
-    "lead": "Do the high energy prices and the end of the net metering scheme make you nervous? These tips help in choosing a new energy contract.",
-    "sourceHash": "ea1ad7c3c6b2",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-29"
-  },
-  {
     "id": "news:e343897c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -24522,9 +25347,9 @@
     "id": "news:e39f600e",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Sales of carbide increase due to fireworks ban",
-    "lead": "The traditional milk-can blasting is popular. Entrepreneurs see that city dwellers are now also buying carbide for the first time. The largest importer has sold more than four times as much as last year.",
-    "sourceHash": "63bac5ae82be",
+    "title": "Sales of carbide rise due to fireworks ban",
+    "lead": "The traditional milk-can blasting is popular, also among city dwellers. The largest importer of carbide has sold more than four times as much as last year.",
+    "sourceHash": "11ddb301c8e1",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -24563,6 +25388,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:e43a5f19",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Resurgence of Hezbollah according to research due to heavy weapons and soldiers of Assad regime",
+    "lead": null,
+    "sourceHash": "75770ac72fbd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:e43fb9a8",
     "language": "en",
     "sourceLanguage": "nl",
@@ -24594,6 +25430,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:e49ccde7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "For young conductor Olha Dondyk, 2026 was a top year: 'Everything started for me in Rotterdam'",
+    "lead": null,
+    "sourceHash": "c8a9b79e51a7",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:e49fef83",
@@ -24792,6 +25639,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:e66b0b59",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The long shadow of Fidel: Cuba has not one, but countless leading figures",
+    "lead": null,
+    "sourceHash": "c86cfc2876d3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:e6788d06",
@@ -25025,6 +25883,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:e91ca67e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "A heavy burden of proof rests on Trump",
+    "lead": "The American government must come up with clear evidence to justify the attack on Cuba. It is doubtful whether the intervention will lead to regime change.",
+    "sourceHash": "6acb87d0ddc0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:e94c8136",
     "language": "en",
     "sourceLanguage": "nl",
@@ -25075,6 +25944,17 @@
     "title": "Congress prepares for confrontation with Trump over Cuba",
     "lead": "Democrats want to curtail the president's powers as commander-in-chief of the US armed forces. Congress takes office on Sunday in a new composition, with Democratic majorities.",
     "sourceHash": "6e908cb6edd2",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:e9959437",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Sale of the Meta glasses is banned. Now for the rest",
+    "lead": "For too long we have adopted an attitude towards privacy-infringing technology of 'yes, provided that', or at most 'no, unless'.",
+    "sourceHash": "2e8ab5577b4a",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -25575,17 +26455,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:ed31a3bd",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Now free childcare is finally coming, it's still not good enough",
-    "lead": null,
-    "sourceHash": "b6121c0f0121",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:ed47cc2",
     "language": "en",
     "sourceLanguage": "nl",
@@ -25672,17 +26541,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
-  },
-  {
-    "id": "news:ee792df1",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "You don't need a manosphere for masculinity, these influencers show",
-    "lead": "On social media, influencers are active for whom 'masculinity' is something completely different from being physically strong, financially successful and the boss over the woman – the cliché prescriptions from the manosphere. \"I want to do everything I can to prevent one of my daughters from ending up with such a toxic little man.\"",
-    "sourceHash": "d668f5a81af0",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-29"
   },
   {
     "id": "news:ee94955c",
@@ -25804,6 +26662,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-11"
+  },
+  {
+    "id": "news:ef5b8bab",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Is carbide shooting the alternative to fireworks? 'Then they make explosives'",
+    "lead": "No rockets, but footballs flying out of a milk churn with a loud bang. Carbide shooting is gaining popularity due to the fireworks ban, but in many villages it is above all a beloved New Year's Eve tradition. \"New carbide shooters have no idea what they are doing.\"",
+    "sourceHash": "4a890fea4678",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:ef5d9657",
@@ -25933,6 +26802,17 @@
     "title": "Bank problems caused by Centric software",
     "lead": "The services of BNG Bank, which handles payments for Dutch municipalities among other things, will not be restored today. As a result, some municipalities cannot pay out welfare benefits and living allowances. Follow the latest developments in this liveblog.",
     "sourceHash": "75db9a86cc38",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:f009a39",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "BNG Bank services not yet restored tomorrow",
+    "lead": "The services of BNG Bank, which among other things handles payments for Dutch municipalities, will not yet be restored tomorrow either. As a result, some municipalities cannot pay out welfare benefits and living allowances. Follow the latest developments in this liveblog.",
+    "sourceHash": "6e7af39bc8cf",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -26422,6 +27302,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:f6142eea",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ahmed Aboutaleb returned to The Hague, but not to the cabinet: 'This is my gift'",
+    "lead": "Are you going back to The Hague? That question has often been asked of Ahmed Aboutaleb (65). He did not end up in the cabinet, but he did become an explorer and informateur this year in the local coalition negotiations around Richard de Mos. We take a walk through the neighbourhood where he grew up. \"This was my gift to the city.\"",
+    "sourceHash": "ee2b2a2a2791",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:f63a4716",
     "language": "en",
     "sourceLanguage": "nl",
@@ -26521,17 +27412,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:f6d7891b",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "This Spanish village wins world's largest Christmas lottery and receives more than 800 million euros",
-    "lead": "It is the largest Christmas lottery in the world. In Spain, 'El Gordo' was awarded today. The lottery gets that name from the gigantically large prize pot: almost three billion euros. The biggest prizes fell in a small village this year.",
-    "sourceHash": "24b94f0242b7",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:f6db38f2",
     "language": "en",
     "sourceLanguage": "nl",
@@ -26585,17 +27465,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
-  },
-  {
-    "id": "news:f7d261ba",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Christmas hamper is meant to convey appreciation, but does not always go down well",
-    "lead": "It is a tradition that many employees look forward to every year: the Christmas hamper. But what should an employer give at a time when expectations are high? From gift vouchers to puzzles made with artificial intelligence, companies keep trying to come up with something original. Yet according to union official Linda Vermeulen, it is not only about what is in the box, but above all about the gesture.",
-    "sourceHash": "4b596cfbf3a1",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-17"
   },
   {
     "id": "news:f7f82cc",
@@ -26692,6 +27561,17 @@
     "title": "António Guterres (77) leaves the UN tired and disillusioned. What does he leave behind?",
     "lead": null,
     "sourceHash": "a7b7d70ced1d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
+    "id": "news:f8d979b1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live | World Darts Championship | Littler starts strongly in match against Dutchwoman Noor Dekker",
+    "lead": "Good afternoon and welcome to this liveblog. Here I (Thom van de Loosdrecht) will keep you updated on the World Darts Championship, where Raymond van Barneveld and Michael van Gerwen are in action today. Enjoy!",
+    "sourceHash": "9cd516f17242",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
@@ -27049,6 +27929,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:fb66cb1b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Of all times, in expensive December, Ridderkerkpas does not work: 'Mum has no pennies right now'",
+    "lead": "New football boots for her youngest son and presents for her other children. Sabrina (45) from Ridderkerk-Oost had been looking forward to it so much. But because of the outage at payment service provider Intersolve, she cannot access her credit on the Ridderkerkpas. Of all times, in this expensive festive month, she had to disappoint her children.",
+    "sourceHash": "b648e56a88b7",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
+  },
+  {
     "id": "news:fb683f9c",
     "language": "nl",
     "sourceLanguage": "en",
@@ -27267,6 +28158,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:fd71a9c7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Closing Time | Piano concert",
+    "lead": "If 'it' (whatever that may be, it's different for everyone, right?) is all a bit too much for you, we offer you a soothing little piano concert. Because there is too little classical music in our Closing Time. To offer a bit of a counterweight to the turbulent daily news. Because it is beautiful. You hear and see: […] Read more posts on Sargasso",
+    "sourceHash": "1a2d2086b6fa",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2026-12-29"
   },
   {
     "id": "news:fd7fa7b4",
@@ -27608,17 +28510,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:ffa33e16",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "KNMI lifts yellow warning for fog, but still foggy in many places",
-    "lead": "The KNMI lifted its yellow warning during the night from Sunday to Monday. The weather service had issued a warning for fog across virtually the whole country, with dense fog in places.",
-    "sourceHash": "7b62a9c9bd18",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-11-30"
   },
   {
     "id": "news:ffb6beb",

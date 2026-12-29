@@ -65677,7 +65677,7 @@
     "website": null,
     "established": null,
     "dissolved": null,
-    "seatsCount": 45,
+    "seatsCount": 43,
     "employeeCount": {
       "budgeted": null,
       "actual": null,
@@ -65687,7 +65687,7 @@
     "sources": [
       {
         "source": "src:koop-gemeenten",
-        "retrieved": "2026-09-18",
+        "retrieved": "2026-12-29",
         "confidence": "high"
       },
       {
