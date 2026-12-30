@@ -1,7 +1,7 @@
 {
   "bewindspersonen": {
     "cabinetSlug": "kabinet-jetten",
-    "lastRun": "2026-12-29T23:29:44.135Z",
+    "lastRun": "2026-12-30T14:10:21.349Z",
     "slugsHash": null
   },
   "decentral": {
@@ -829,7 +829,7 @@
       "fracties": "1b209d47bbf231111ac1c227c4a6ce024f657da4b46b21d6b52c04e51612fd8c",
       "mutaties": "8fee39f38546f51a9570b77792260f3c0cce6ec0114caf6de8d6159d5bdedf03"
     },
-    "lastFullRun": "2026-12-29T23:29:44.135Z"
+    "lastFullRun": "2026-12-30T14:10:21.349Z"
   },
   "electionDates": {
     "gaps": [
@@ -986,11 +986,11 @@
     ]
   },
   "lastRun": {
-    "at": "2026-12-29T23:29:44.135Z",
+    "at": "2026-12-30T14:10:21.349Z",
     "outcome": "updated"
   },
   "news": {
-    "lastRun": "2026-12-29T23:29:44.135Z",
+    "lastRun": "2026-12-30T14:10:21.349Z",
     "sitemapLastmod": null
   },
   "note": "State of `bun run live` (ADR 0024). Cursors are Tweede Kamer ApiGewijzigdOp values; personMap maps a Tweede Kamer Persoon.Id to a person id in data/people.json. Written by the pipeline, not by hand.",
@@ -1002,7 +1002,7 @@
       "vacature": "2026-11-24T10:16:23.9912165Z"
     },
     "lastCounts": null,
-    "lastFullRun": "2026-12-29T23:29:44.135Z",
+    "lastFullRun": "2026-12-30T14:10:21.349Z",
     "pendingGuard": null,
     "personMap": {
       "0004fa63-2652-43fe-9866-4130ca4652d8": "person:maikel-christiaan-hendrikus-boon",
