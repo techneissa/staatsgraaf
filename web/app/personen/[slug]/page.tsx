@@ -202,7 +202,7 @@ export default async function PersonPage({ params }: { params: Promise<{ slug: s
           news={
             <div>
               <div className="mt-3">
-                <NewsPanel scope="custom" items={news} initialLimit={4} />
+                <NewsPanel scope="custom" items={news} liveEntityId={person.id} initialLimit={4} />
               </div>
             </div>
           }

@@ -1,0 +1,264 @@
+name: official refresh
+
+# Daily refresh of slow-changing official sources (Tweede Kamer, Eerste Kamer,
+# cabinet list, election dates, ministry budgets, and the change feed).
+#
+#   - nothing official changed (most days): stops here in ~15 seconds. No commit,
+#     no Next.js build, no Cloudflare Pages deploy.
+#   - something official changed: pulls the latest news snapshot from Cloudflare KV
+#     so the static build stays fresh, validates and tests, commits data/ to main,
+#     and builds & deploys to Cloudflare Pages.
+#
+# Fast-moving RSS news is handled independently by .github/workflows/news.yml
+# (Cloudflare Workers KV, no git commits or site rebuilds).
+#
+# Third-party actions are pinned to full commit SHAs (Node 24 runtimes), with
+# the version they resolve to in a comment.
+on:
+  schedule:
+    # Daily at 04:23 UTC (not on the hour: GitHub delays scheduled runs at :00).
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+# Shares the deploy lock with push deploys (.github/workflows/deploy.yml), so
+# two site deployments never overlap.
+concurrency:
+  group: nightly-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: refresh official sources, validate, commit
+    if: ${{ !github.event.repository.fork && github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: write
+      issues: write
+    outputs:
+      changed: ${{ steps.changed.outputs.changed }}
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: .bun-version
+
+      - name: Install pipeline dependencies
+        run: bun install --frozen-lockfile
+
+      - name: Refresh official sources
+        id: live
+        run: |
+          set +e
+          bun run live
+          code=$?
+          echo "code=${code}" >> "$GITHUB_OUTPUT"
+          if [ "${code}" -eq 0 ] || [ "${code}" -eq 2 ]; then exit 0; fi
+          exit "${code}"
+
+      - name: Restore the budget check cache
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: pipelines/.cache/budget
+          key: budget-check-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            budget-check-
+
+      - name: Refresh ministry budgets
+        id: budget
+        run: |
+          set +e
+          bun run budget
+          code=$?
+          echo "code=${code}" >> "$GITHUB_OUTPUT"
+          if [ "${code}" -eq 0 ] || [ "${code}" -eq 2 ]; then exit 0; fi
+          exit "${code}"
+
+      - name: Save the budget check cache
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: pipelines/.cache/budget
+          key: budget-check-${{ hashFiles('pipelines/.cache/budget/**') }}
+
+      - name: Refresh the change feed
+        run: bun run changes
+
+      # Did any official fact change? Timestamp-only differences (generatedAt) do not count.
+      - name: Check for official changes
+        id: changed
+        run: bun scripts/data-changed.mjs data ATTRIBUTION.md research/P-live-ambtsdragers.json research/P-live-ambtsdragers.md research/P-live-state.json research/qa/live-review-queue.md
+
+      # When official data DID change, pull the latest news from KV (best-effort) so
+      # the static snapshot and day archives built below are also up to date.
+      - name: Sync latest news snapshot from Cloudflare KV
+        if: steps.changed.outputs.changed == 'true'
+        continue-on-error: true
+        run: bun scripts/news-kv.mjs pull
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_NEWS_KV_ID: ${{ vars.CLOUDFLARE_NEWS_KV_ID }}
+
+      - name: Validate the dataset
+        if: steps.changed.outputs.changed == 'true'
+        run: bun run validate
+
+      - name: Run tests
+        if: steps.changed.outputs.changed == 'true'
+        run: bun test pipelines web/lib scripts
+
+      - name: Check date format in generated documents
+        if: steps.changed.outputs.changed == 'true'
+        run: python3 scripts/format-dates.py --check research/P-live-ambtsdragers.md research/qa/live-review-queue.md
+
+      - name: Commit the refreshed data
+        id: commit
+        if: steps.changed.outputs.changed == 'true'
+        run: bash scripts/commit-refresh.sh
+
+      # Re-project live news views in KV when official entities (people/orgs/positions) changed.
+      - name: Refresh live news projections in Cloudflare KV
+        if: steps.changed.outputs.changed == 'true'
+        continue-on-error: true
+        run: bun scripts/news-kv.mjs push
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_NEWS_KV_ID: ${{ vars.CLOUDFLARE_NEWS_KV_ID }}
+
+      - name: Report a stopped source
+        if: steps.live.outputs.code == '2' || steps.budget.outputs.code == '2'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          BUDGET_CODE: ${{ steps.budget.outputs.code }}
+        run: |
+          set -uo pipefail
+          marker="Bron gestopt door controle"
+          title="[ops] ${marker}"
+          body="Een officiële bron is door de consistentiecontrole gestopt, of de run heeft een voorstel dat een persoon moet beoordelen (zie research/qa/live-run-latest.json in de run-uitvoer en research/qa/live-review-queue.md). De andere bronnen zijn wel verwerkt."
+          if [ "${BUDGET_CODE:-0}" = "2" ]; then
+            body="${body} De begrotingscijfers (rijksfinancien.nl, stap 'Refresh ministry budgets') zijn niet bijgewerkt: de download zag er stuk uit."
+          fi
+          body="${body}
+
+          Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          drafts="$(jq -r '.opsDrafts[]? | "\n---\n" + .' research/qa/live-run-latest.json 2>/dev/null || true)"
+          if [ -n "${drafts}" ]; then body="${body}${drafts}"; fi
+          gh label create ops --force >/dev/null 2>&1 || true
+          existing="$(gh issue list --state open --search "${marker} in:title" --json number --jq '.[0].number // empty' 2>/dev/null || true)"
+          if [ -n "${existing}" ]; then
+            gh issue comment "${existing}" --body "${body}" || printf '%s\n' "${body}"
+          else
+            gh issue create --title "${title}" --label ops --body "${body}" || printf '%s\n' "${body}"
+          fi
+
+  deploy:
+    name: build and deploy
+    needs: refresh
+    if: ${{ needs.refresh.outputs.changed == 'true' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ needs.refresh.outputs.sha }}
+          persist-credentials: false
+          fetch-depth: 1
+
+      - name: Setup Bun
+        uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+        with:
+          bun-version-file: .bun-version
+
+      - name: Setup Node
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "24"
+
+      - name: Compute the cache week
+        id: week
+        run: echo "week=$(date -u +%G-W%V)" >> "$GITHUB_OUTPUT"
+
+      - name: Cache the Next.js build
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: web/.next/cache
+          key: next-${{ runner.os }}-${{ hashFiles('web/bun.lock') }}-${{ steps.week.outputs.week }}
+          restore-keys: |
+            next-${{ runner.os }}-${{ hashFiles('web/bun.lock') }}-
+            next-${{ runner.os }}-
+
+      - name: Validate the dataset
+        run: bun run validate
+
+      - name: Build the web app
+        run: cd web && bun install --frozen-lockfile && bun run build
+        env:
+          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'https://staatsgraaf.pages.dev' }}
+
+      - name: Contract check on the built dataset
+        run: bun run contract web/out/data/v1
+
+      - name: Ensure the Cloudflare Pages project exists
+        run: |
+          if bunx wrangler@4.154.0 pages project list | grep -q 'staatsgraaf'; then
+            echo "Pages project staatsgraaf already exists"
+          else
+            bunx wrangler@4.154.0 pages project create staatsgraaf --production-branch=main
+          fi
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+
+      - name: Deploy to Cloudflare Pages
+        run: bun scripts/pages-deploy.mjs
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_NEWS_KV_ID: ${{ vars.CLOUDFLARE_NEWS_KV_ID }}
+
+  report-failure:
+    name: report failure
+    needs: [refresh, deploy]
+    if: ${{ failure() }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      issues: write
+    steps:
+      - name: Report refresh failure
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -uo pipefail
+          marker="Refresh mislukt"
+          title="[ops] ${marker}"
+          body="De dagelijkse officiële refresh is mislukt.
+
+          Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          Ref: ${{ github.ref }}
+          Commit: ${{ github.sha }}
+
+          Productie blijft op de laatste goede deployment. Onderzoek de run en los de oorzaak op."
+          gh label create ops --force >/dev/null 2>&1 || true
+          existing="$(gh issue list --state open --search "${marker} in:title" --json number --jq '.[0].number // empty' 2>/dev/null || true)"
+          if [ -n "${existing}" ]; then
+            gh issue comment "${existing}" --body "${body}" || printf '%s\n' "${body}"
+          else
+            gh issue create --title "${title}" --label ops --body "${body}" || printf '%s\n' "${body}"
+          fi

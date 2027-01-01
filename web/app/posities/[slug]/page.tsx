@@ -221,7 +221,7 @@ export default async function PositionPage({ params }: { params: Promise<{ slug:
           news={
             <div>
               <div className="mt-3">
-                <NewsPanel scope="custom" items={news} initialLimit={4} />
+                <NewsPanel scope="custom" items={news} liveEntityId={position.id} initialLimit={4} />
               </div>
             </div>
           }

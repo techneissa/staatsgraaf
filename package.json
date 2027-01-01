@@ -19,7 +19,10 @@
     "diff": "bun pipelines/diff.mjs",
     "contract": "bun scripts/check-contract.mjs",
     "check-links": "bun scripts/check-links.mjs",
-    "test": "bun test pipelines web/lib",
+    "news:kv:build": "bun scripts/news-kv.mjs build",
+    "news:kv:pull": "bun scripts/news-kv.mjs pull",
+    "news:kv:push": "bun scripts/news-kv.mjs push",
+    "test": "bun test pipelines web/lib scripts",
     "format-dates": "python3 scripts/format-dates.py"
   },
   "engines": {

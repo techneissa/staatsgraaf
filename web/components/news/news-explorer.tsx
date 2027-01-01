@@ -21,6 +21,7 @@ import { readEntryState, writeEntryState } from "@/lib/news-entry-state";
 import { sumBuckets, type LanguageCounts } from "@/lib/news-stats";
 import { NEWS_DICT } from "@/lib/i18n/dict-news";
 import { interpolate } from "@/lib/i18n/locales";
+import { fetchLiveNews } from "@/lib/live-news-client";
 import type { PeekKind } from "@/lib/peek";
 import type { NewsLanguage, PublisherKind } from "@/lib/types";
 
@@ -67,9 +68,15 @@ type EntityFilter = { id: string; label: string; href: string | null; kind: Peek
  * `fixedLanguage` pins the interface language (the /news/ route is English);
  * without it the section follows the site language.
  */
+type LiveExplorerResponse = {
+  generatedAt?: string;
+  initialVisible?: number;
+  groups?: NewsExplorerGroup[];
+};
+
 export function NewsExplorer({
-  groups,
-  initialVisible,
+  groups: initialGroups,
+  initialVisible: initialVisibleProp,
   fixedLanguage,
   archiveBase,
 }: {
@@ -82,6 +89,31 @@ export function NewsExplorer({
   const siteLocale = useLocale();
   const uiLanguage: NewsLanguage = fixedLanguage ?? siteLocale;
   const messages = NEWS_MESSAGES[uiLanguage];
+  const [groups, setGroups] = useState<NewsExplorerGroup[]>(initialGroups);
+  const [initialVisible, setInitialVisible] = useState<number>(initialVisibleProp);
+
+  // Day archive routes (/nieuws/YYYY-MM-DD/) are statically exported; keep links
+  // constrained to days that exist in the static build so live KV days never 404.
+  const staticDayDates = useMemo(
+    () => new Set(initialGroups.flatMap((group) => group.days.map((day) => day.date))),
+    [initialGroups],
+  );
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetchLiveNews<LiveExplorerResponse>(
+      `explorer?lang=${uiLanguage}`,
+      controller.signal,
+    ).then((payload) => {
+      if (!controller.signal.aborted && Array.isArray(payload?.groups) && payload.groups.length > 0) {
+        setGroups(payload.groups);
+        if (typeof payload.initialVisible === "number" && payload.initialVisible > 0) {
+          setInitialVisible(payload.initialVisible);
+        }
+      }
+    });
+    return () => controller.abort();
+  }, [uiLanguage]);
   const { filters, update, ready } = useNewsFilters();
   const { language, kind } = filters;
   const showAll = filters.showAll;
@@ -337,7 +369,7 @@ export function NewsExplorer({
             </div>
           )}
           <DayArchiveNav
-            days={groups.flatMap((group) => group.days)}
+            days={groups.flatMap((group) => group.days).filter((day) => staticDayDates.has(day.date))}
             archiveBase={archiveBase}
             language={uiLanguage}
             relevantOnly={relevantOnly}

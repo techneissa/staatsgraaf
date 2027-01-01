@@ -244,7 +244,7 @@ export default async function OrganizationPage({
           news={
             <div>
               <div className="mt-3">
-                <NewsPanel scope="custom" items={news} initialLimit={4} />
+                <NewsPanel scope="custom" items={news} liveEntityId={organization.id} initialLimit={4} />
               </div>
             </div>
           }

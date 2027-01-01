@@ -98,7 +98,7 @@ export default async function TopicPage({ params }: { params: Promise<{ slug: st
         <h2 id="nieuws-titel" className="text-lg font-semibold tracking-tight text-ink">
           <T area="news" k="topicNewsHeading" />
         </h2>
-        <TopicNews items={news} total={newsTotal} />
+        <TopicNews topicId={topic.id} items={news} total={newsTotal} />
       </section>
     </>
   );

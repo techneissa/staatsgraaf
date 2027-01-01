@@ -1,34 +1,21 @@
-import { T } from "@/components/i18n/t";
-import { DictEmptyState } from "@/components/budget/dict-empty-state";
-import { NewsCard } from "@/components/news-card";
+import { LiveTopicNews } from "./live-topic-news";
+import { toNewsItemView } from "@/components/news/news-view";
 import type { NewsItem } from "@/lib/types";
 
-export function TopicNews({ items, total }: { items: NewsItem[]; total?: number }) {
-  if (items.length === 0) {
-    return (
-      <DictEmptyState
-        titleKey="topicNewsEmptyTitle"
-        descriptionKey="topicNewsEmptyDescription"
-      />
-    );
-  }
-
-  const count = total ?? items.length;
-
+export function TopicNews({
+  topicId,
+  items,
+  total,
+}: {
+  topicId?: string;
+  items: NewsItem[];
+  total?: number;
+}) {
   return (
-    <>
-      {count > items.length ? (
-        <p className="mt-3 text-xs tabular-nums text-ink-faint">
-          <T area="news" k="topicNewsCount" vars={{ shown: items.length, total: count }} />
-        </p>
-      ) : null}
-      <ol className="mt-3 space-y-3">
-        {items.map((item) => (
-          <li key={item.id}>
-            <NewsCard item={item} />
-          </li>
-        ))}
-      </ol>
-    </>
+    <LiveTopicNews
+      topicId={topicId}
+      initialItems={items.map((item) => toNewsItemView(item, "nl"))}
+      initialTotal={total}
+    />
   );
 }
