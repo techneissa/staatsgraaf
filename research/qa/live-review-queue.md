@@ -294,3 +294,5 @@ Entries the live run (`bun run live`, ADR 0024) lists for a weekly human glance:
 - [ ] 28-12-2026 zetelwijziging: org:gemeenteraad-hilversum: het aantal zetels is 37 in de dataset en 38 in het register; het register is overgenomen. <!-- key: seat-change|org:gemeenteraad-hilversum|38 -->
 - [ ] 29-12-2026 zetelwijziging: org:gemeenteraad-tilburg: het aantal zetels is 45 in de dataset en 43 in het register; het register is overgenomen. <!-- key: seat-change|org:gemeenteraad-tilburg|43 -->
 - [ ] 31-12-2026 zetelwijziging: org:gemeenteraad-woudenberg: het aantal zetels is 17 in de dataset en 16 in het register; het register is overgenomen. <!-- key: seat-change|org:gemeenteraad-woudenberg|16 -->
+- [ ] 01-01-2027 zetelwijziging: org:gemeenteraad-hilversum: het aantal zetels is 38 in de dataset en 9 in het register; het register is overgenomen. <!-- key: seat-change|org:gemeenteraad-hilversum|9 -->
+- [ ] 01-01-2027 opgeheven: org:gemeente-wijdemeren is opgeheven per 31-12-2026 (TOOI, uitbreiding van 01-01-2027); de bestuurders zijn per die datum gesloten. <!-- key: dissolved|gm1696|2026-12-31 -->

@@ -12792,8 +12792,8 @@
     "kind": "appointment",
     "summary": "Waarnemend benoemd: Mark Verheijen als Burgemeester van Wijdemeren.",
     "source": {
-      "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
+      "source": "src:tooi-gemeenten",
+      "retrieved": "2027-01-01",
       "confidence": "high"
     },
     "position": "pos:burgemeester-wijdemeren",
@@ -31212,6 +31212,52 @@
   },
   {
     "date": "2026-12-31",
+    "kind": "departure",
+    "summary": "Mark Verheijen vertrekt als Burgemeester van Wijdemeren (reorganisatie).",
+    "source": {
+      "source": "src:tooi-gemeenten",
+      "retrieved": "2027-01-01",
+      "confidence": "high"
+    },
+    "position": "pos:burgemeester-wijdemeren",
+    "organization": "org:gemeente-wijdemeren",
+    "out": {
+      "tenure": "tenure:burgemeester-wijdemeren",
+      "person": "person:mark-verheijen",
+      "label": "Mark Verheijen - Burgemeester van Wijdemeren"
+    },
+    "in": {
+      "tenure": null,
+      "person": null,
+      "label": "Geen opvolger bekend"
+    },
+    "id": "change:2026-12-31-departure-burgemeester-wijdemeren"
+  },
+  {
+    "date": "2027-01-01",
+    "kind": "vacancy",
+    "summary": "Vacature: Burgemeester van Wijdemeren bij Gemeente Wijdemeren heeft één onvervulde zetel.",
+    "source": {
+      "source": "src:wiki-burgemeesters",
+      "retrieved": "2026-09-18",
+      "confidence": "medium"
+    },
+    "position": "pos:burgemeester-wijdemeren",
+    "organization": "org:gemeente-wijdemeren",
+    "out": {
+      "tenure": null,
+      "person": null,
+      "label": "0 van 1 zetels vervuld"
+    },
+    "in": {
+      "tenure": null,
+      "person": null,
+      "label": "1 vacante zetel"
+    },
+    "id": "change:2027-01-01-vacancy-burgemeester-wijdemeren"
+  },
+  {
+    "date": "2027-01-01",
     "kind": "vacancy",
     "summary": "Vacature: Procureur-generaal (lid van het College van procureurs-generaal) bij Openbaar Ministerie heeft één onvervulde zetel.",
     "source": {
@@ -31231,10 +31277,10 @@
       "person": null,
       "label": "1 vacante zetel"
     },
-    "id": "change:2026-12-31-vacancy-procureur-generaal-lid-college"
+    "id": "change:2027-01-01-vacancy-procureur-generaal-lid-college"
   },
   {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "kind": "vacancy",
     "summary": "Vacature: Vicevoorzitter Kiesraad bij Kiesraad heeft één onvervulde zetel.",
     "source": {
@@ -31254,10 +31300,10 @@
       "person": null,
       "label": "1 vacante zetel"
     },
-    "id": "change:2026-12-31-vacancy-zbo-kiesraad-vicevoorzitter"
+    "id": "change:2027-01-01-vacancy-zbo-kiesraad-vicevoorzitter"
   },
   {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "kind": "vacancy",
     "summary": "Vacature: Bestuurslid Koninklijke Nederlandse Akademie van Wetenschappen bij Koninklijke Nederlandse Akademie van Wetenschappen heeft één onvervulde zetel.",
     "source": {
@@ -31277,6 +31323,6 @@
       "person": null,
       "label": "1 vacante zetel"
     },
-    "id": "change:2026-12-31-vacancy-zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid"
+    "id": "change:2027-01-01-vacancy-zbo-koninklijke-nederlandse-akademie-van-wetenschappen-bestuurslid"
   }
 ]

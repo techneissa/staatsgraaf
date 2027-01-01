@@ -121,6 +121,17 @@
     "translated": "2026-12-31"
   },
   {
+    "id": "news:1071f7ba",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "From free public transport for children to higher excise duties and rents: what changes on January 1, 2027",
+    "lead": null,
+    "sourceHash": "d87729649f2a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:1082070b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -207,6 +218,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-20"
+  },
+  {
+    "id": "news:11570972",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live: Trump orders import tariff on cars from Canada to be raised to 35 percent",
+    "lead": null,
+    "sourceHash": "50778c4b0c0a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:117111de",
@@ -506,17 +528,6 @@
     "translated": "2026-12-29"
   },
   {
-    "id": "news:1341624e",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "How banker Chris Vogelzang survived his exile",
-    "lead": "The career of the former CEO of Danske Bank stood still for almost four years because of an investigation by the Public Prosecution Service. He only got jobs in the financial sector again after the case was dropped.",
-    "sourceHash": "c1ed3572dd58",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:13470c01",
     "language": "en",
     "sourceLanguage": "nl",
@@ -548,6 +559,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-18"
+  },
+  {
+    "id": "news:13640ad5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "US stocks experience worst closing day in ten years",
+    "lead": "Fears of rising inflation and tightening monetary policy lead to a gloomy mood",
+    "sourceHash": "351080997ff2",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:13694b9a",
@@ -1463,15 +1485,15 @@
     "translated": "2026-12-30"
   },
   {
-    "id": "news:1a391add",
+    "id": "news:1a23150a",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Trump: Ukraine gets Patriots via NATO allies",
-    "lead": "Ukraine is getting Patriot missiles from the United States via NATO allies. US President Donald Trump told reporters that. According to Trump, the United States is not paying for the missile systems.",
-    "sourceHash": "bc8a97a1e818",
+    "title": "Despite ban, fireworks still set off in some places",
+    "lead": "For the first time, a total fireworks ban applies in the Netherlands this New Year's Eve. In some places in the country, some fireworks were still set off.",
+    "sourceHash": "4c0aa9f5226b",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-26"
+    "translated": "2027-01-01"
   },
   {
     "id": "news:1a3ceb07",
@@ -1606,6 +1628,17 @@
     "translated": "2026-12-30"
   },
   {
+    "id": "news:1b34c67a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Koprol",
+    "lead": null,
+    "sourceHash": "19fc40e02aae",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:1b370df3",
     "language": "nl",
     "sourceLanguage": "en",
@@ -1626,17 +1659,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
-  },
-  {
-    "id": "news:1b3ac2d7",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Lisa Ostermann tries to curb her anger: 'What I want to convey is that it brings so much when we are gentle with each other'",
-    "lead": "In 2026, Lisa Ostermann won the Poelifinario, the prize for best cabaret performance, for the second time with De Baas. She stays close to herself in her shows: her anger, her fears, her melancholy. \"We all want to be home, don't we? And not alone?\"",
-    "sourceHash": "e03764a72f39",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-31"
   },
   {
     "id": "news:1b6ee5c9",
@@ -1725,17 +1747,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
-  },
-  {
-    "id": "news:1c5ea34e",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "The winter selection: How AI makes you more sexist",
-    "lead": "NRC Vandaag is on holiday, but we are not completely gone. This week you can hear the winter selection: six of our best episodes of the past year.",
-    "sourceHash": "ca0e9ecdea05",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:1c7aee10",
@@ -1914,17 +1925,6 @@
     "translated": "2026-12-30"
   },
   {
-    "id": "news:1dadbb43",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Kickboxer Overeem knocks down Zimmerman in boxing debut",
-    "lead": "Multiple world kickboxing champion Alistair Overeem has made a successful debut as a professional boxer. During a gala in Dubai, the 46-year-old Dutchman defeated his 40-year-old compatriot Errol Zimmerman, who was also making his debut.",
-    "sourceHash": "35691eacb63c",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:1db58120",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2077,6 +2077,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
+  },
+  {
+    "id": "news:1f65d69e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cijferblok",
+    "lead": null,
+    "sourceHash": "773ba346c5f3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:1f68311c",
@@ -2519,6 +2530,17 @@
     "translated": "2026-12-31"
   },
   {
+    "id": "news:220d32c8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Ferrari CEO on electric model: 'I would have been surprised if there had been no negative reactions'",
+    "lead": "After a downright disastrous reception of the Luce last year, Ferrari CEO Benedetto Vigna is not worried, however. 'Innovation is never democratic.'",
+    "sourceHash": "ad8c3940ef02",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:2216504",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2550,17 +2572,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
-  },
-  {
-    "id": "news:226129f6",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Theatre director Yassine Boussaid: 'I can express more love'",
-    "lead": "Also appearing: former Heineken CEO Dolf van den Brink, author and speaker Wouter de Jong and journalist Ellen Leijser.",
-    "sourceHash": "4b88794fffe6",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:2263fd61",
@@ -2616,6 +2627,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
+  },
+  {
+    "id": "news:22df38f2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "In pictures | This is how New Year's Eve went in the Netherlands and other countries",
+    "lead": "The Netherlands rang in 2027 with quite a lot of fireworks despite a ban. This is how New Year's Eve went here and abroad.",
+    "sourceHash": "a680f7e8cdd4",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:230d0ee2",
@@ -2805,17 +2827,6 @@
     "translated": "2026-12-29"
   },
   {
-    "id": "news:249173ef",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Head of Al Jazeera's Gaza editorial team: 'We knew we could die during our work. But my family?'",
-    "lead": "Wael Al-Dahdouh is head of the Gaza editorial team of Al Jazeera, now based in Qatar. In 2023, the Israeli army attacked the house where his family was sheltering while he was at work. \"We knew we could die during our work. But them? They should have lived on.\"",
-    "sourceHash": "95adab1dd5cf",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-31"
-  },
-  {
     "id": "news:24962769",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2926,6 +2937,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:255ae98e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Amsterdam police fire warning shot in Oud-West, shot at with firework machine gun",
+    "lead": null,
+    "sourceHash": "a600df3cbaf0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:2581c8f2",
     "language": "en",
     "sourceLanguage": "nl",
@@ -2957,6 +2979,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:25cc2c4f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Claudia de Breij in her New Year's Eve show: 'We are not polarising, we are being polarised'",
+    "lead": "In her fourth New Year's Eve show, Claudia de Breij talks about her struggles with following the news. It makes for a solid and cosy, but hardly memorable end to the year.",
+    "sourceHash": "aabe5b006f52",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:25cf1ba6",
@@ -4246,6 +4279,17 @@
     "translated": "2026-12-31"
   },
   {
+    "id": "news:2f453156",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Slot to Dortmund, new world records and a fifth title for Verstappen: 2027 in our reporters' crystal ball",
+    "lead": "Another packed sports year awaits. What will happen to the athletes of our little country? Who will take the biggest titles of the year? Our reporters look ahead to the 2027 sports year.",
+    "sourceHash": "9e3eddc7794a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:2f615306",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5236,6 +5280,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:3757507d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Designer and artist Bas Kosters: 'I have never come very close to myself'",
+    "lead": "Also guests: culinary journalist Iris Kranenburg, beekeeper Wouter Hasekamp and <entity id=\"pos:burgemeester-eindhoven\">burgemeester van Eindhoven</entity> <entity id=\"person:jeroen-dijsselbloem\">Jeroen Dijsselbloem</entity>.",
+    "sourceHash": "f5581fc86d52",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:375db34b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -5553,6 +5608,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:397b8f4d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Rapper and Top Notch boss Vincent Patty (45) is that 'director with a cap': 'Whether I wear one or not says nothing about my competence'",
+    "lead": null,
+    "sourceHash": "15472f26ff10",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:3988888",
@@ -6050,6 +6116,17 @@
     "translated": "2026-12-18"
   },
   {
+    "id": "news:3cb054fc",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "From Gollum to the Kennedys: these are the most notable films and series for 2027",
+    "lead": "Daan Schuurmans in the remake of a potential Oscar winner, the return of Disney's most beloved princess and the resurrection of Our Lord. Anyone staying on the sofa or heading to the cinema in 2027 will not be short of anything. Our film journalist Gudo Tienhooven gives tips.",
+    "sourceHash": "286220b30648",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:3d26d313",
     "language": "en",
     "sourceLanguage": "nl",
@@ -6136,6 +6213,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:3e2a7d3b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "From free public transport for children to higher excise duties and rents: this is what changes on 1 January 2027",
+    "lead": null,
+    "sourceHash": "715f937730d4",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:3e37735a",
@@ -6952,6 +7040,17 @@
     "translated": "2026-12-31"
   },
   {
+    "id": "news:438a7be9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The logo of the Harry Potter play stolen? 'We pick it up and we also bring it back neatly'",
+    "lead": "The oldest New Year's Eve crew in the Netherlands carries out one stunt every year, which hopefully generates national attention. In this way de Geitefok has been overseeing a quiet New Year's Eve in the Frisian village of Oldeberkoop for eight decades.",
+    "sourceHash": "372503a21b58",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:439233f4",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7238,6 +7337,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:45edb637",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "For Rob Jetten, 2027 is make or break",
+    "lead": "The crisis in Jetten's minority cabinet continues to simmer beneath the surface. In 2027, a new <entity id=\"org:eerste-kamer\">Eerste Kamer</entity> will be elected. It could further increase the political chaos.",
+    "sourceHash": "13f3f1159501",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:460ed4d",
     "language": "en",
     "sourceLanguage": "nl",
@@ -7434,6 +7544,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:47f405e7",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live: New year rung in with five emergency orders and nearly fifty arrests • Death in fireworks incident in Oldenzaal",
+    "lead": null,
+    "sourceHash": "1605eab7d571",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:47fbfc58",
@@ -9240,6 +9361,17 @@
     "translated": "2026-12-31"
   },
   {
+    "id": "news:542339f9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Staatsloterij jackpot of 30 million euros won in Delft and Utrecht",
+    "lead": "The 30 million euro jackpot of the Staatsloterij New Year's Eve draw has been won in Utrecht and Delft. The winners had bought half tickets and therefore each receive 15 million euros. The winning ticket number for the tax-free prize is CD 60869.",
+    "sourceHash": "b114b8217b43",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:54251856",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9548,6 +9680,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:568d5691",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Precies vier",
+    "lead": null,
+    "sourceHash": "e7fcdf3c307a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:5691bb5a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9557,6 +9700,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
+  },
+  {
+    "id": "news:569c3c5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "2027 starts grey and damply cold: wintry showers from this afternoon with first (wet) snow",
+    "lead": "The new year starts turbulently. The coming days will be cloudy with a lot of rain. And winter is really knocking on the door on Saturday: especially in the centre and south of the country, (wet) snow will fall. In Limburg and North Brabant they can prepare for a wintry landscape, says Weeronline.",
+    "sourceHash": "325c4be1da1f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:56a24366",
@@ -9634,6 +9788,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
+  },
+  {
+    "id": "news:56f5872f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Happy New Year!",
+    "lead": "So! The year is over again. What a shitshow it was again, only without the nice accompanying music. \"It really can't get any worse than this\", they always say in films, right before it really goes to shit. But hey, we can always hope. To stay ahead of criticism of AI use, this […] Read more posts on Sargasso",
+    "sourceHash": "e4f4d685e9e2",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
+    "id": "news:56f8afc9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Whoever wants to understand France looks beyond the finances",
+    "lead": "To fathom France and the upcoming presidential elections, we must stop thinking like a Dutch person. At least temporarily.",
+    "sourceHash": "5c768311cdb6",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:571fb52b",
@@ -9757,6 +9933,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:57bff9c6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "LIVE US | California Supreme Court does not agree to commute death sentences to life imprisonment",
+    "lead": "The Supreme Court of California has rejected Governor Gavin Newsom's request to commute all death sentences to life imprisonment. The court refuses to grant clemency to people who have been convicted multiple times. Follow all developments in the United States via our live blog.",
+    "sourceHash": "7d2f3a53515d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:57ca97ba",
     "language": "en",
     "sourceLanguage": "nl",
@@ -9799,17 +9986,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
-  },
-  {
-    "id": "news:5840544f",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Trump says he will decide on military intervention in Cuba 'in the coming weeks'",
-    "lead": null,
-    "sourceHash": "26d11c8673a0",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-27"
   },
   {
     "id": "news:58506bb1",
@@ -9876,17 +10052,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
-  },
-  {
-    "id": "news:58d0c55c",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Mysterious parcel craze pops up in the high street: 'It's about the surprise, the experience'",
-    "lead": null,
-    "sourceHash": "e098c5d65ea5",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-27"
   },
   {
     "id": "news:58ff5a1f",
@@ -10481,6 +10646,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
+  },
+  {
+    "id": "news:5cfbed5e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Word search",
+    "lead": null,
+    "sourceHash": "270011d47bdc",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:5d028ab5",
@@ -12874,22 +13050,22 @@
     "language": "en",
     "sourceLanguage": "nl",
     "title": "British family banned from keeping animals after neglecting over eighty dogs",
-    "lead": "A British family has been given a lifetime ban on keeping animals after neglecting more than eighty dogs and two cats. The animals lived in filthy conditions and had too little food and water. Some dogs had infected wounds. One dog had an untreated broken leg. The judge ruled yesterday that the couple, Delphine (60) and David (61) Parkes, and their 28-year-old son Sam neglected the animals for a long time. Delphine said she knew they had too many dogs, but that the situation got out of hand during the coronavirus pandemic. The animals reproduced quickly because only one of the dogs had been neutered. Ran outside The British animal welfare organisation RSPCA received a report last April of a dog with an injured leg at a house in the village of Tickhill, east of Sheffield. After several failed attempts to contact the residents, a house search followed. There was such an overwhelming stench in the house that one of the officers ran out of the house to vomit, the RSPCA writes. An animal welfare worker said her eyes stung from the pungent smell of urine and faeces. According to the animal welfare organisation, the dogs in the house were very dirty. \"Their coats were covered in faeces and clumps of dirt clung to their ears,\" said the chief inspector. There were also large piles of faeces throughout the house that the dogs spread around. There was a thick layer of dirt on every step of the stairs, the RSPCA writes. \"At the top step, the layer of dirt was as much as 25 centimetres thick, and the landing was one undulating mass of dirt, faeces and fur.\" The couple handed the animals over to the animal welfare organisation. A vet who treated 46 of the dogs said that at least fourteen dogs were emaciated and had been suffering for at least a month. One of the dogs had to be put down by a vet. All other animals have since been rehomed. Community service \"Any reasonable person with a shred of humanity would have seen that the situation was untenable and intervened,\" writes a treating vet in a statement. The family was convicted of neglecting at least 84 animals. David and Delphine were given a suspended prison sentence of sixteen weeks, with a two-year probation period. Sam was given twelve months of community service and is under supervision during that time. All three were also given a ban on keeping animals. The couple may only apply to have the ban lifted after fifteen years, and Sam after ten years.",
-    "sourceHash": "5f08cb4c97d8",
+    "lead": "A British family has received a lifetime ban on keeping animals after neglecting over eighty dogs and two cats. The animals lived in filthy conditions and had too little food and water. Some dogs had infected wounds. One dog had an untreated broken leg. The judge ruled yesterday that the couple, Delphine (60) and David (61) Parkes, and their 28-year-old son Sam had neglected the animals for a long time. Delphine said she knew they had too many dogs, but that the situation got out of hand during the coronavirus pandemic. The animals reproduced quickly because only one of the dogs had been neutered. Ran outside The British animal welfare organisation RSPCA received a report last April of a dog with an injured leg at a house in the village of Tickhill, east of Sheffield. After several failed attempts to make contact with the residents, a house search followed. There was such an overwhelming stench in the house that one of the officers ran out of the house to vomit, writes the RSPCA. An animal welfare worker said her eyes stung from the pungent smell of urine and excrement. According to the animal welfare organisation, the dogs in the house were very dirty. \"Their fur was covered in excrement and clumps of dirt stuck to their ears\", said the chief inspector. There were also large piles of excrement throughout the house that the dogs spread through the home. There was a thick layer of dirt on every step of the stairs, writes the RSPCA. \"On the top step the layer of dirt was as much as 25 centimetres thick, and the landing was one undulating mass of dirt, excrement and fur.\" The couple handed the animals over to the animal welfare organisation. A vet who had treated 46 of the dogs said that at least fourteen dogs were emaciated and had been suffering for at least a month. A vet had to put one of the dogs down. All other animals have since been rehomed. Community service \"Any reasonable person with a shred of humanity would have seen that the situation was untenable and intervened\", a treating vet writes in a statement. The family has been convicted of neglecting at least 84 animals. David and Delphine were given a suspended prison sentence of sixteen weeks, with a probationary period of two years. Sam was given a community service order of twelve months and is under supervision during that time. All three were also banned from keeping animals. The couple may only apply to lift the ban after fifteen years, and Sam after ten years.",
+    "sourceHash": "e50bd7613479",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-31"
+    "translated": "2027-01-01"
   },
   {
     "id": "news:5e5677c",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Tens of thousands of livestock nomads must leave Niger before the end of the year, government says",
-    "lead": "In West African Niger, tens of thousands of Arab nomads have recently been forced to leave the country. The government suspects the Mahamid Arabs of supporting jihadist groups and has given them until today to leave. The refugees are mainly going to neighbouring Nigeria and Chad, where they end up in camps. The Mahamid form a nomadic ethnic group originally from Chad and Sudan. They roam with herds of cattle and came to Niger in the 1970s to flee extreme drought and war in their own country. Very young population \"The authorities in Niger are punishing the actions of a few by unlawfully expelling the entire Mahamid community,\" Binta Sidibé Gascon tells the British newspaper The Guardian . He speaks on behalf of Observatoire Kisal, an organisation that advocates for nomadic livestock-herding communities. With an average age of 16, Niger has one of the youngest populations in the world. At the same time, the country is struggling with severe poverty. Jihadist groups are gaining ground there by offering poor young people some perspective. Those groups attack the army, police and local militias in Niger. In 2023, military officers seized power in the country, saying they were dissatisfied with the handling of jihadists in the country. It is not known what the military rulers in Niger will do when the ultimatum for the Mahamid to leave expires at midnight.",
-    "sourceHash": "ced3e17692c0",
+    "title": "Tens of thousands of cattle nomads ordered to leave Niger by government before end of year",
+    "lead": "In West African Niger, tens of thousands of Arab nomads have recently been forced to leave the country. The government suspects the Mahamid Arabs of supporting jihadist groups and gives them until today to leave. The refugees mainly go to neighbouring countries Nigeria and Chad, where they end up in camps. The Mahamid form a nomadic ethnic group originally from Chad and Sudan. They roam with herds of cattle and came to Niger in the 1970s to flee extreme drought and war in their own country. Very young population \"The authorities in Niger are punishing the actions of a few by unlawfully expelling the entire Mahamid community\", says Binta Sidibé Gascon to the British newspaper The Guardian . She speaks on behalf of Observatoire Kisal, an organisation that stands up for nomadic pastoralist communities. With an average age of 16, Niger has one of the youngest populations in the world. At the same time, the country struggles with great poverty. Jihadist groups are gaining ground there by offering poor young people some perspective. Those groups attack the army, police and local militias in Niger. In 2023, the military seized power in the country, saying it was out of dissatisfaction with the approach to jihadists in the country. It is not known what the military rulers in Niger will do when the ultimatum for the Mahamid to leave expires at midnight.",
+    "sourceHash": "2b435d290a53",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-31"
+    "translated": "2027-01-01"
   },
   {
     "id": "news:5e5677d",
@@ -12973,11 +13149,11 @@
     "language": "en",
     "sourceLanguage": "nl",
     "title": "Data of many tens of thousands of applicants possibly in hands of hackers, ransom demanded",
-    "lead": "Following a hack at application platform Ubeeo, data of many tens of thousands of job applicants may have fallen into the hands of cybercriminals. According to Ubeeo, the attack has been claimed by someone who claims to be a member of hacking group ShinyHunters. A spokesperson says a ransom has been demanded and threats are being made to publish data. The hack at Ubeeo came to light yesterday. That Rotterdam-based software platform supplies an application system to hundreds of companies and organisations. They use that system to recruit and hire staff. Big names like Albert Heijn, Odido, the <entity id=\"org:politie\">politie</entity> and NS are customers. Albert Heijn hit Yesterday it quickly became clear that the hackers may have viewed the data of tens of thousands of (former) applicants at NS. Today, Albert Heijn also reports that some of its franchisees use the application system, and that the personal data of tens of thousands of applicants and employees of those branches are involved. \"This may involve personal data provided during the application process and business contact details of employees who use the recruitment system,\" the supermarket chain's website states. The police also use Ubeeo's application system and report that the incident is being investigated. According to the police, it is not yet clear how much and what data has been captured. The application system has been shut down as a precaution. Applying to and within the police is therefore currently not possible. The <entity id=\"org:zbo-kamer-van-koophandel\">Kamer van Koophandel</entity> and the Judiciary have also been hit. The KVK reports that hackers may have viewed the personal data of 3,000 applicants and interested parties. The organisation states that all connections with Ubeeo were severed after the cyberattack was discovered. Uncertainty at Odido Telecom provider Odido, which earlier this year saw millions of customer data end up on the street after a hack, also works with Ubeeo's system. The company does not report whether and on what scale personal data of applicants has been captured. \"Only when we have sufficient clarity about which personal data of whom is involved in the incident can we inform the relevant (former) applicants in a targeted manner where necessary,\" a spokesperson tells news agency ANP. \"Odido has severed the connections with Ubeeo's underlying systems\" Extent unclear The exact extent and consequences of the incident are still being investigated. According to Ubeeo's website, at least 250 companies use the application system. The Ubeeo spokesperson tells NOS that all companies using the application system have been informed about the hack. The spokesperson says Ubeeo does not know whether all companies using their application systems have actually been affected. It is also unclear what data is involved. The system stores applications, CVs, tests, contracts, vacancy notices and rejections, among other things. <entity id=\"org:zbo-autoriteit-persoonsgegevens\">Autoriteit Persoonsgegevens</entity> informed Ubeeo is in contact with the police and has informed the Autoriteit Persoonsgegevens (AP) about the hack. Other companies involved have also done so. It is mandatory to involve the AP in the event of data theft. The AP assesses whether the situation is serious enough to start warning those affected.",
-    "sourceHash": "f088cb750417",
+    "lead": "Following a hack at job application platform Ubeeo, data of many tens of thousands of applicants may have fallen into the hands of cybercriminals. According to Ubeeo, the attack has been claimed by someone who says they are a member of hacker group ShinyHunters. A spokesperson says that a ransom has been demanded and that there are threats to publish data. The hack at Ubeeo came to light yesterday. That Rotterdam-based software platform supplies an application system to hundreds of companies and organisations. They use that system to recruit and hire staff. Big names like Albert Heijn, Odido, the <entity id=\"org:politie\">politie</entity> and NS are customers. Albert Heijn hit Yesterday it quickly became clear that the hackers may have viewed the data of tens of thousands of (former) applicants at NS. Today, Albert Heijn also reports that some of its franchisees use the application system, and that the personal data of tens of thousands of applicants and employees of those branches are involved. \"This may involve personal data provided during the application process and business contact details of employees who use the recruitment system\", the supermarket chain's website states. The police also use Ubeeo's application system and report that an investigation is being conducted into the incident. According to the police, it is not yet clear how much and which data have been stolen. The application system has been shut down as a precaution. Applying to and within the police is therefore currently not possible. The <entity id=\"org:zbo-kamer-van-koophandel\">Kamer van Koophandel</entity> and the Judiciary have also been hit. The KVK reports that hackers may have viewed the personal data of 3,000 applicants and interested parties. The organisation announces that all connections with Ubeeo were severed after the cyberattack was discovered. Uncertainty at Odido Telecom provider Odido, which earlier this year saw millions of customer records end up on the street after a hack, also works with Ubeeo's system. The company does not report whether and on what scale personal data of applicants have been stolen. \"Only when we have sufficient clarity about whose personal data are involved in the incident can we inform the relevant (former) applicants in a targeted manner where necessary\", a spokesperson tells press agency ANP. \"Odido has severed the connections with Ubeeo's underlying systems\" Extent unclear The exact extent and consequences of the incident are still being investigated. According to Ubeeo's website, at least 250 companies use the application system. The Ubeeo spokesperson tells NOS that all companies using the application system have been informed about the hack. The spokesperson says Ubeeo does not know whether all companies using their application systems have actually been affected. It is also unclear which data are involved. The system stores, among other things, job applications, CVs, contracts, vacancy notices and rejections. <entity id=\"org:zbo-autoriteit-persoonsgegevens\">Autoriteit Persoonsgegevens</entity> informed Ubeeo is in contact with the police and has informed the Autoriteit Persoonsgegevens (AP) about the hack. Other involved companies have also done so. It is mandatory to notify the AP in the event of data theft.",
+    "sourceHash": "f570972caef0",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-31"
+    "translated": "2027-01-01"
   },
   {
     "id": "news:5e567d7",
@@ -13005,12 +13181,12 @@
     "id": "news:5e567da",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Savings bank NIBC takes website offline due to 'ongoing cyber activity'",
-    "lead": "The website of savings bank NIBC has been taken offline as a precaution due to \"ongoing cyber activities\". A spokesperson for NIBC says that the savings bank is thus \"erring on the side of caution\". Only a brief statement is on the site. Yesterday, the bank made its savings accounts inaccessible for the second time in a short period, because there was \"increased cyber activity\". What that means exactly was not explained. The savings accounts are still unusable at the moment, says the NIBC spokesperson. \"We are working together with experts on solutions and will inform you again when there are new developments\", the savings bank writes in the brief statement. The spokesperson reports that the savings bank is conducting a careful investigation, and therefore can share little information. Savings banks and BNG NIBC has approximately 329,000 customers with a savings account. Other banks have also been struggling with problems in recent days. The <entity id=\"org:nationaal-cyber-security-centrum\">Nationaal Cyber Security Centrum</entity> (NCSC) reported yesterday that hackers are using AI to carry out large-scale attacks on banks. For example, they are trying to create new customer accounts at banks and thus explore systems. The services of savings bank Ayvens Bank were inaccessible or poorly accessible at various times, and BNG is also struggling with problems. Customers of BNG Bank will not be able to use all services until at least Monday. BNG is mainly used by municipalities: of the 342 Dutch municipalities, around 95 per cent bank with BNG. BNG manages money that is used, among other things, for benefits and living allowances, for example for people with debts. Due to the problems, municipalities cannot currently pay out this money. A solution has been found for customers with urgent payment problems, such as benefits. Municipalities can expedite the opening of a bank account at ING for their payment transactions. ASN Bank Today, ASN Bank also reported that due to \"ongoing cyber activity\" some functions are unavailable. Temporarily, no new accounts or insurance policies can be taken out. The ASN website states that it is not yet known when customers will be able to open accounts, take out insurance policies and register the app again.",
-    "sourceHash": "972b0c10d676",
+    "title": "Bank NIBC takes website offline due to 'ongoing cyber activity'",
+    "lead": "The website of NIBC bank has been taken offline as a precaution due to \"ongoing cyber activities\". A spokesperson for NIBC says the bank is thus \"erring on the side of caution\". The site only shows a short statement. Yesterday, the bank made its savings accounts inaccessible for the second time in a short period, because there was \"increased cyber activity\". What that means exactly was not explained. The savings accounts are still unusable at the moment, says the NIBC spokesperson. \"We are working together with experts on solutions and will inform you again in case of new developments\", the bank writes in the short statement. The spokesperson reports that the bank is conducting a thorough investigation, and can therefore share little information. Ayvens and BGN NIBC is mainly used by private individuals to save. The bank has approximately 329,000 customers with a savings account. Other banks have also been struggling with problems in recent days. The <entity id=\"org:nationaal-cyber-security-centrum\">Nationaal Cyber Security Centrum</entity> (NCSC) reported yesterday that hackers are carrying out large-scale attacks on banks using AI. For example, they try to create new customer accounts at banks and thus explore systems. The services of savings bank Ayvens Bank were inaccessible or poorly accessible at various times, and BNG is also struggling with problems. Customers of BNG Bank will not be able to use all services at least until Monday. BNG is mainly used by municipalities: of the 342 Dutch municipalities, about 95 per cent bank with BNG. BNG manages money that is used, among other things, for benefits and living allowances, for example for people with debts. Due to the problems, municipalities cannot pay out this money now. A solution has been found for customers with urgent payment problems, such as benefits. Municipalities can open a bank account with ING on an accelerated basis for their payment transactions. ASN Bank Today, ASN Bank also reported that some functions are unavailable due to \"ongoing cyber activity\". Temporarily, no new accounts or insurance policies can be taken out. ASN's website states that it is not yet known when customers will be able to open accounts, take out insurance policies and register the app again.",
+    "sourceHash": "52af1efe5ab0",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-31"
+    "translated": "2027-01-01"
   },
   {
     "id": "news:5e567db",
@@ -13022,6 +13198,50 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
+  },
+  {
+    "id": "news:5e567dc",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Fireworks fatality in Oldenzaal during first New Year's Eve with fireworks ban",
+    "lead": "In Oldenzaal, someone has died as a result of a fireworks incident, the <entity id=\"org:politie\">politie</entity> reports. The incident happened around 21.00. The exact circumstances have not been disclosed. Regional newspaper Tubantia reports that it concerns a father of three children. He is said to have been part of a group that allegedly set off heavy fireworks. The newspaper bases this on local residents. The police are conducting forensic investigation. <entity id=\"person:patrick-welman\">Burgemeester Welman</entity> of Oldenzaal speaks of a terrible drama and a tragic event. \"My thoughts are with the family and loved ones of the victim\", he writes in a statement. \"For the neighbourhood and the people who witnessed this, the impact is also great.\" To Tubantia, the fire brigade says that New Year's Eve had been calm until the incident and that the report of the fatal accident therefore made an extra big impression on the emergency services. Fireworks in many places after all Despite the national ban, fireworks are still being set off across the country, although the impression is that it is generally less than in other years, when the ban was not yet in force. Setting them off also started somewhat later. Read the latest news about New Year's Eve in our liveblog:",
+    "sourceHash": "42531b97202e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
+    "id": "news:5e56801",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Nocturnal commemoration in Crans-Montana, a year after fatal café fire",
+    "lead": "In the Swiss mountain village of Crans-Montana, the fatal café fire of a year ago was commemorated. Hundreds of survivors and relatives had turned up for the nocturnal commemoration, shortly after New Year's Eve. On New Year's Eve of 2026, 41 visitors to the bar Le Constellation died when a fire broke out. Their names and photos are on a monument in the village. 115 people were also injured in the fire. Many suffered severe burns and are scarred for life. Swiss media report that two women played piano and violin outside the building in which the bar was located. Those present were silent, there were no speeches. Around the time the café fire started, at 01.26, the church bells were rung. The Swiss president posted a message on X at 01.26 sharp. \"Today all of Switzerland observes a moment of silence in memory of the victims\", he wrote in it. \"Our thoughts are with the injured, the families and the loved ones. We will not forget you.\" The coming morning there is an official commemoration in the town of Grône, a few kilometres away. Besides family and friends of victims, dignitaries will also attend. Kean (17) survived the café fire, his girlfriend did not. In the video he tells his story:",
+    "sourceHash": "3b5b0675e3f9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
+    "id": "news:5e5681a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "2027 rung in with parties, incidents and still a lot of fireworks",
+    "lead": "At the first New Year's Eve since the fireworks ban came into effect, a lot of fireworks were still set off. From <entity id=\"org:gemeente-leeuwarden\">Leeuwarden</entity> to <entity id=\"org:gemeente-maastricht\">Maastricht</entity> and from <entity id=\"org:gemeente-s-gravenhage\">Den Haag</entity> to <entity id=\"org:gemeente-enschede\">Enschede</entity>, rockets went into the air, as can be seen in images. Firecrackers were also set off in many places. For the first time, virtually no fireworks were permitted in the Netherlands. Exceptions were small fireworks, such as sparklers and decorative fountains, and professional shows. Associations and foundations could also apply for an exemption to set off fireworks, although many municipalities had a zero-tolerance policy. These are images from <entity id=\"org:gemeente-amersfoort\">Amersfoort</entity> (and this is how it was in many places in the Netherlands): New Year's Eve was celebrated in many places in the Netherlands. The organiser of the fireworks show at the Erasmus Bridge in <entity id=\"org:gemeente-rotterdam\">Rotterdam</entity> says that around 90,000 people gathered there to ring in the new year and watch the show. Squares in other cities were also full and people celebrated. <entity id=\"org:politie\">Politie</entity> and the fire brigade meanwhile had their hands full with small and large incidents. On the other hand, at the control room in Rotterdam it was \"a lot calmer\" than in previous years. How that was at the 24 other safety regions is still unclear. The police will come later in the day with a review of New Year's Eve. Fireworks machine guns A number of incidents are already known. For example, officers in Rotterdam and <entity id=\"org:gemeente-amsterdam\">Amsterdam</entity> were again confronted with so-called fireworks machine guns. These are tubes with which fireworks can be fired directly at something or someone. In Amsterdam, the police arrested a man who used such an installation. These images of fireworks machine guns were made in Rotterdam: In other places, officers were pelted with fireworks. That happened among other places in The Hague, Rotterdam, <entity id=\"org:gemeente-culemborg\">Culemborg</entity>, <entity id=\"org:gemeente-hoogeveen\">Hoogeveen</entity> and Drachten. In Rotterdam, a fire engine was also attacked. According to the director of the Safety Region, a group of 30 to 40 people threw fireworks at the vehicle, which was on its way to a house fire. The fire engine was damaged to such an extent that it was no longer deployable. \"Deliberately using fireworks as a weapon, that makes me furious\", says director Littooij to broadcaster Rijnmond. There were more incidents: in Zaandam a warning shot was fired during disturbances and in <entity id=\"org:gemeente-haarlem\">Haarlem</entity> an officer was injured in his arm after the window of his police car was smashed with a brick. The riot police went into action spread across the Netherlands. An unknown number of people were arrested. In Culemborg a water cannon was deployed; in other places deployment was threatened. Special police teams also had a new air pressure weapon at their disposal for the first time. Fireworks fatality Last night, a man died in <entity id=\"org:gemeente-oldenzaal\">Oldenzaal</entity> in a fireworks incident. Newspaper Tubantia reports that it concerns a 40-year-old man. He was allegedly setting off heavy fireworks with others. <entity id=\"person:patrick-welman\">Burgemeester Welman</entity> of Oldenzaal speaks of a terrible tragedy. The fire brigade tells Tubantia that New Year's Eve was remarkably calm until the incident and that the report therefore hit extra hard.",
+    "sourceHash": "a0fb6983b0e6",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
+    "id": "news:5e5681e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Wake-up service 1/1: The new year has begun • New Year's fire Switzerland commemorated",
+    "lead": "Good morning! It is 1 January. Despite the fireworks ban, the Netherlands entered the new year with a bang last night. NOS wishes you a happy 2027. First the weather: There is a lot of cloud cover and it will start raining from the south. It will be 5 or 6 degrees, but in the rain it will be a few degrees colder and some sleet may fall at times. There is a moderate to strong south-easterly wind. Later, the wind will turn north. In the coming days there will be showers with hail, sleet and sun in between. It will be 6 degrees. You can see the weather forecast for the coming days in this video, from last night's NOS Weather: Are you heading out today? Here you can find an overview of traffic jams and roadworks, and here you can see the situation on the railways. What can you expect today? What did you miss? During the first New Year's Eve since the fireworks ban came into effect, a lot of fireworks were still set off. From Leeuwarden to Maastricht and from The Hague to Enschede, rockets went up into the air, as can be seen on footage. Bangers were also set off in many places. Other news from the night: And finally this: It was a New Year's Eve with different faces; alongside well-attended atmospheric events and shows in the cities, there were also disturbances in many places. And the fireworks ban was ignored by many people across the country. Happy New Year's Day!",
+    "sourceHash": "2eea3147b42c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:5e57e6d3",
@@ -13211,6 +13431,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:5fdb3e3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Live | New Year's Eve | Calm returns after night with lots of fireworks after all",
+    "lead": "Welcome to this live blog! Here we will keep you updated on the turn of the year from 2026 to 2027.",
+    "sourceHash": "9c01b08f3496",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:5fe870bf",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13220,6 +13451,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:5ff4603e",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Daan Kramer (55) is the only remaining doll doctor in Amsterdam: 'Putting in new eyes is the hardest part'",
+    "lead": null,
+    "sourceHash": "8732c9bca169",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:6001ccfd",
@@ -13242,6 +13484,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
+  },
+  {
+    "id": "news:60033ec6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Some things do still go up in the air above IJburg, but it has never been so little. 'That ban makes it much more pleasant. I really enjoy it again'",
+    "lead": null,
+    "sourceHash": "d4f3d9c7ba5c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:6006405",
@@ -13508,17 +13761,6 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:621600e0",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Totem: ultra-expensive design cars as rebellion against the throwaway society",
-    "lead": "Anyone wanting an exclusive car from Italian Totem should have called two years ago. The first series of fifty GTs has long been sold out. Buyers also have to pass the vetting process.",
-    "sourceHash": "65cd41b64564",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:62166e74",
     "language": "en",
     "sourceLanguage": "nl",
@@ -13627,6 +13869,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
+  },
+  {
+    "id": "news:62a6b7c2",
+    "language": "nl",
+    "sourceLanguage": "en",
+    "title": "Van januariesneeuw tot zomerdroogte: Nederland kent ongewoon droog en zonnig jaar",
+    "lead": "Nederland kreeg in 2026 ongeveer 750 millimeter regen, ruwweg 158 millimeter onder het langjarig gemiddelde, omdat de droogte het hele jaar aanhield, stelden de meteorologen vast bij het l",
+    "sourceHash": "7956ffeaf28e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:62cd7331",
@@ -13759,6 +14012,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
+  },
+  {
+    "id": "news:642424db",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The Netherlands rings in 2027, one dead in fireworks incident in Oldenzaal",
+    "lead": "The Netherlands rang in the new year at midnight. In Oldenzaal, a forty-year-old man died in a fireworks incident. In several places, emergency services were pelted with fireworks during the first New Year's Eve with a national fireworks ban.",
+    "sourceHash": "21d58f5fa155",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:64413655",
@@ -14146,6 +14410,17 @@
     "translated": "2026-12-31"
   },
   {
+    "id": "news:6751a30b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Next to Hotel Okura, the opera was also once supposed to be built",
+    "lead": null,
+    "sourceHash": "1564cd61bb21",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:675ef25f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -14221,6 +14496,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
+  },
+  {
+    "id": "news:680fa1e5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Friends raise almost two hundred thousand euros for Ukraine by selling bubbly",
+    "lead": "It started as a 'car boot campaign', but quickly got out of hand. A group of friends raised almost two hundred thousand euros for Ukraine in a few months by selling bubbly. Sixteen cars and a coach, loaded with aid supplies, will depart for the war zone.",
+    "sourceHash": "218d4fd4f311",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:6815da8e",
@@ -14784,17 +15070,6 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:6cb64621",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Power of Christmas: longing for light when it gets dark",
-    "lead": "No month is as full of traditions as December, with Christmas as the highlight. Those traditions are not static - on the contrary, they change before your eyes. Yet they do not seem to lose their meaning. How can that be?",
-    "sourceHash": "f2bedfaf1f2f",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:6cb8f1df",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15114,6 +15389,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:6f206c95",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Clouds and sun, rain and sleet later today",
+    "lead": "We are stepping into the new year with the possibility of some wintry showers here and there. Later today, an area of rain will move into the country and there is also a chance of sleet regionally.",
+    "sourceHash": "3f56bf8ece25",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:6f60e549",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15147,6 +15433,17 @@
     "translated": "2026-12-30"
   },
   {
+    "id": "news:6fa5eeb3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "A refined mix of social criticism and somewhat cruder jokes: Claudia de Breij's New Year's Eve formula works",
+    "lead": null,
+    "sourceHash": "1a53bb2daebd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:6fa758a3",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15156,6 +15453,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:6fbce6f9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "23 injured, 6 critically, after explosion at New Year's bonfire in France",
+    "lead": "23 people have been injured in an explosion and subsequent fire in Montataire, about 70 kilometres north of Paris. The blast occurred while lighting a fire during a New Year's celebration.",
+    "sourceHash": "2a015554a8df",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:6fd3bdbf",
@@ -15290,6 +15598,17 @@
     "translated": "2026-12-18"
   },
   {
+    "id": "news:70a5e9a2",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Patty Brard sings for great love Antoine in Stars on stage New Year's Eve special: 'Excellently done'",
+    "lead": "Patty Brard (71) stole the show on Thursday evening in the New Year's Eve special of Stars on stage. The singer performed Abba classic Fernando especially for her great love Antoine, who was sitting in the audience. Afterwards, she could no longer hold back her tears.",
+    "sourceHash": "95abec2507fa",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:70f5e9cc",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15376,6 +15695,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
+  },
+  {
+    "id": "news:7193fb83",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Video | Drones film fireworks in the Netherlands at New Year's Eve despite ban",
+    "lead": null,
+    "sourceHash": "a9f824eef3c7",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:719614c7",
@@ -15486,6 +15816,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
+  },
+  {
+    "id": "news:72bd5918",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Henk and Mark are now paying millions in legal fees in their endless brotherly feud",
+    "lead": "Henk and Mark each own 50% of the DIY chain Van Cranenbroek. The brothers have been litigating against each other for six years. At yet another hearing in the Enterprise Chamber, ten lawyers are sitting.",
+    "sourceHash": "b1e954770f6a",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:72bef10e",
@@ -15686,17 +16027,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:740d0dbb",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Xillan Macrooy: 'If I am only busy building bridges, who is building a bridge for me?'",
-    "lead": "For a long time, Xillan Macrooy felt the responsibility to explain things with his art, about queerness or colonial history. \"I grew up with the idea that I did not exist in the future.\"",
-    "sourceHash": "a9b22787f1d0",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-31"
-  },
-  {
     "id": "news:744e6ad6",
     "language": "en",
     "sourceLanguage": "nl",
@@ -15854,12 +16184,12 @@
     "id": "news:756a75",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Live: Chinese lawyer allegedly had sex with American diplomats to spy on behalf of Beijing",
+    "title": "Live: California Supreme Court does not agree to commute death sentences to life imprisonment",
     "lead": null,
-    "sourceHash": "3347bf89ac28",
+    "sourceHash": "7821ed88b2a1",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-31"
+    "translated": "2027-01-01"
   },
   {
     "id": "news:756b7161",
@@ -15904,6 +16234,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-30"
+  },
+  {
+    "id": "news:758799fd",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Vorto",
+    "lead": null,
+    "sourceHash": "e0d279537212",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:7593c460",
@@ -16841,17 +17182,6 @@
     "translated": "2026-12-30"
   },
   {
-    "id": "news:7c210de3",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Man (75) arrested for murder of American teenager, 56 years ago",
-    "lead": "A 75-year-old man has been arrested for a murder case in the US state of Colorado from over 56 years ago. At the time, 15-year-old Marilee Burt was found dead near Deer Creek Canyon.",
-    "sourceHash": "812f80358541",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:7c2fd0bc",
     "language": "en",
     "sourceLanguage": "nl",
@@ -17004,17 +17334,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-29"
-  },
-  {
-    "id": "news:7d39e748",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Philosopher Alicja Gescinska thinks: looking away from injustice and misery is not allowed. 'You do not have the right not to know'",
-    "lead": "Polish-Belgian philosopher Alicja Gescinska also broke through in the Netherlands this year with her book Vrouwen in duistere tijden. \"The most important question is not what you would have done in the forties. The question is: what are you doing now? Are you closing your eyes now?\"",
-    "sourceHash": "819b02cc987a",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-31"
   },
   {
     "id": "news:7d5ff55b",
@@ -17600,6 +17919,17 @@
     "translated": "2026-12-30"
   },
   {
+    "id": "news:824d73d5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Removing bins for a cleaner city? Readers react: 'You can take Japan as an example, but then do it completely'",
+    "lead": null,
+    "sourceHash": "a73ad475892e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:82599d10",
     "language": "en",
     "sourceLanguage": "nl",
@@ -17653,6 +17983,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
+  },
+  {
+    "id": "news:83076528",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Fatality in accident on A15, police arrest five suspects",
+    "lead": "A person has died in an accident on the A15 near Herwijnen. The victim was resuscitated, but help was to no avail. Police arrested five suspects in the area shortly afterwards. Their involvement in the fatal accident is being investigated.",
+    "sourceHash": "4f4f64eaef63",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:831b75d6",
@@ -17996,6 +18337,17 @@
     "translated": "2026-12-11"
   },
   {
+    "id": "news:862a6c60",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Keeping the New Year's Dive fun and safe: Ernst from the Rescue Brigade gives an insight",
+    "lead": "Starting 2027 courageously with a cold plunge? Then you are far from the only one. The New Year's Dive is becoming increasingly popular, Ernst Brokmeier of the Rescue Brigade also sees. He has been coordinating the dive in Zandvoort for years. \"Great moment to start the year.\"",
+    "sourceHash": "da5b85b41062",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:862e64e0",
     "language": "en",
     "sourceLanguage": "nl",
@@ -18192,6 +18544,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:8798afaf",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Cinco",
+    "lead": null,
+    "sourceHash": "b5d17bb2750c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:87ad5bd5",
@@ -18876,6 +19239,17 @@
     "translated": "2026-12-14"
   },
   {
+    "id": "news:8d3acbaa",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Significantly fewer fireworks set off than in other years, death in firework incident in Oldenzaal",
+    "lead": null,
+    "sourceHash": "6a58ccdfc689",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:8d4ad8e",
     "language": "nl",
     "sourceLanguage": "en",
@@ -19448,6 +19822,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:921c81f9",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Briljant",
+    "lead": null,
+    "sourceHash": "c5eb20e21098",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:92207f7c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -19809,6 +20194,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:958e9a2a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "The best management resolution for 2027? Don't change a thing for once",
+    "lead": "Even though goalkeepers know they are better off staying in the middle, they still dive to a corner in 94% of penalty kicks. Directors and executives do exactly the same.",
+    "sourceHash": "102e38b121bf",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:95aa60c",
@@ -20867,17 +21263,6 @@
     "translated": "2026-12-26"
   },
   {
-    "id": "news:9c9b9438",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Christmas days may be record mild, colder towards the turn of the year",
-    "lead": "The Christmas days are particularly mild. In the southwest it can even reach 14 degrees today. On both days cloud cover predominates. Today there is occasional drizzle in the east.",
-    "sourceHash": "3d122b301304",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:9ca7d6ad",
     "language": "en",
     "sourceLanguage": "nl",
@@ -20898,17 +21283,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
-  },
-  {
-    "id": "news:9ceab317",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Centuries-old organs threaten to waste away: these people keep them alive",
-    "lead": "If nobody plays them or looks after them anymore, church organs fall into disrepair. That is a growing problem, now that dozens of churches close or get a different function every year. These volunteers roll up their sleeves to prevent that.",
-    "sourceHash": "c26f089aca15",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:9d1d4c12",
@@ -21076,6 +21450,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:9e45606d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Legal banging in Germany, fireworks tourists cross the border",
+    "lead": "Fireworks enthusiasts have moved to neighbouring countries where legal banging is still allowed. Holiday homes just across the German and Belgian borders are full of Dutch people who want to circumvent the fireworks ban.",
+    "sourceHash": "906d908eba2f",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:9e5a7a08",
     "language": "en",
     "sourceLanguage": "nl",
@@ -21151,17 +21536,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
-  },
-  {
-    "id": "news:9f02634d",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Read, watch, listen: the best of 2026",
-    "lead": "At the end of the year, Het FD takes stock: what shouldn't you have missed, in terms of reading material, films or podcasts?",
-    "sourceHash": "6c1a2adb7a42",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:9f0fe85b",
@@ -21494,6 +21868,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:a0e56bb",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Repeat: What can the minority cabinet learn from Scandinavia?",
+    "lead": "The Jetten minority cabinet is still unable to find support for its tax plan. A delegation of MPs travelled to Scandinavia to learn how a...",
+    "sourceHash": "5833148c53c0",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:a0ed774c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -21615,6 +22000,17 @@
     "translated": "2026-12-30"
   },
   {
+    "id": "news:a1bb9d48",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "This Limburg village was allowed to set off fireworks despite the ban",
+    "lead": "Despite the fireworks ban, it was possible for associations to apply to the municipality for a permit to set them off. That happened in over sixty places last night. Including in Swolgen, in Limburg.",
+    "sourceHash": "21d6ec23ac73",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:a1e2664c",
     "language": "en",
     "sourceLanguage": "nl",
@@ -21624,6 +22020,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:a202bed5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Little fireworks in Groningen: 'Being together is the most important thing'",
+    "lead": "RTL Nieuws rang in the new year in Groningen. On the street people thought they saw somewhat fewer fireworks than in recent years. For the first time a general firework ban applies during New Year's Eve.",
+    "sourceHash": "1313e6737ad1",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:a2089cab",
@@ -22704,6 +23111,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:a8ce5ef5",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Officers pelted, also quite a lot of banging: yet New Year's Eve seems to have passed more calmly",
+    "lead": "At midnight, plenty of fireworks were set off in many places, despite the fireworks ban. But the banging lasted less long than in previous years. It is still too early for firm conclusions, but on other fronts as well, New Year's Eve seems to have passed more calmly.",
+    "sourceHash": "a74c0c294670",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:a8d97306",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22803,17 +23221,6 @@
     "translated": "2026-12-11"
   },
   {
-    "id": "news:a998b61f",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Odido executive on the hack: 'The hardest moment? When my son received a message from the criminals'",
-    "lead": "In her first interview as Odido CEO, Tisha van Lammeren looks back on the gigantic data breach of February. Employees were harassed in the supermarket, and her family was not spared either.",
-    "sourceHash": "c4a54f4bd162",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:a99a9ef4",
     "language": "en",
     "sourceLanguage": "nl",
@@ -22867,6 +23274,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:a9d760d0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "In Gouda there is understanding for the fireworks ban: 'When the bangers came, things went wrong'",
+    "lead": null,
+    "sourceHash": "ee3c561959bf",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:aa040ea",
@@ -23155,6 +23573,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:ac2e6e39",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Provinces dare again: three times as many nitrogen permits in 2026",
+    "lead": "Farmers in particular, but also businesses, more often received a permit for new or additional activities. Half of the provinces say the trend will continue in 2027.",
+    "sourceHash": "5fa9f02cd35e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:ac305b60",
     "language": "en",
     "sourceLanguage": "nl",
@@ -23364,6 +23793,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:adbb181c",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "First euro came out of the wall 25 years ago, reporter Peet was there: 'Still a bit proud of our own currency'",
+    "lead": "It was 00.01 on 1 January 2002 when <entity id=\"pos:minister-van-financien\">minister van Financiën</entity> Gerrit Zalm withdrew the first euros ever from a cash machine: a historic moment. Reporter Peet Vogels stood by when Zalm, 25 years ago, withdrew the first euros. \"Everyone wanted to get their hands on the euro banknotes as quickly as possible.\"",
+    "sourceHash": "bce71b0b4e00",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:adbcb99b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -23540,6 +23980,17 @@
     "translated": "2026-12-31"
   },
   {
+    "id": "news:ae991ea1",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Man killed in fireworks incident in Oldenzaal, riot police deployed in several cities",
+    "lead": "In a fireworks incident in Oldenzaal, a forty-year-old man from that same city has died. It was a tragic accident, the <entity id=\"org:politie\">politie</entity> reports.",
+    "sourceHash": "dd82d8e1729d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:aea8b49a",
     "language": "en",
     "sourceLanguage": "nl",
@@ -23703,6 +24154,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-31"
+  },
+  {
+    "id": "news:afedf83d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Staatsloterij website down after midnight: these two half tickets won the main prize",
+    "lead": "The website of the Staatsloterij went down shortly after midnight. It had already been taken into account that this could happen, because many people want to check whether they have won a prize.",
+    "sourceHash": "2149108f19dd",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:b00d9c7",
@@ -24618,6 +25080,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:b6c52140",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Fine for driving too slowly on the motorway? Under these circumstances it is possible",
+    "lead": "Driving too slowly on the motorway is life-threatening. In the United Kingdom, nineteen people have died and more than 1,500 have been injured in the past ten years in accidents caused by driving too slowly. Does the Netherlands actually have a minimum speed?",
+    "sourceHash": "68e73ca20357",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:b6ce332",
     "language": "en",
     "sourceLanguage": "nl",
@@ -24893,17 +25366,6 @@
     "translated": "2026-12-31"
   },
   {
-    "id": "news:b8de5bbb",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Safe haven for people who really have something to say",
-    "lead": "COLUMN - Sargasso is celebrating its 25th anniversary. We asked former editors and authors to reflect on our jubilee and choose a memorable piece from their Sargasso oeuvre. Below is the contribution from Onno, one of the founders, who wrote for Sargasso under the pseudonym Grobbo from its founding in 2001 until 2010. Twenty-five years ago, […] Read more posts on Sargasso",
-    "sourceHash": "230595fae5fa",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:b8e84113",
     "language": "en",
     "sourceLanguage": "nl",
@@ -25001,6 +25463,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-18"
+  },
+  {
+    "id": "news:b9a4d1b",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "First New Year's Eve with national fireworks ban shows mixed picture: fewer casualties, but one dead and injured",
+    "lead": "Despite a national fireworks ban, the turn of the year from 2026 to 2027 saw one death and multiple injuries due to firework accidents. Nevertheless, New Year's Eve appears to have passed more calmly than in previous years.",
+    "sourceHash": "f6fc91f6e3bf",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:b9a909df",
@@ -25394,17 +25867,6 @@
     "title": "'I just drew a Christmas card for all my mentee students'",
     "lead": "Marijn Ruhaak teaches, writes articles, draws and paints, bakes cakes and is doing an acting course. \"When I was 17, I played a guest role in a hospital series. I would really like to do that again sometime.\"",
     "sourceHash": "1d33e16b3d9e",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
-    "id": "news:bc7744f7",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Jantine builds Dutch chatbot as an alternative to American tech",
-    "lead": "Quickly writing a text or looking up a fact with AI: there is a good chance you ask an American chatbot. Jantine Doornbos thinks we are too dependent and therefore started her own chatbot: Loes. \"If there is no alternative, I will build it myself.\"",
-    "sourceHash": "a43f1832bb73",
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
@@ -25936,6 +26398,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:c02e6778",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Trump reignites trade war with Canada and raises import tariffs on Canadian cars",
+    "lead": "The measure threatens to further worsen the already strained trade relations with Canada, one of the most important trading partners and allies of the United States.",
+    "sourceHash": "985852e7f03c",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:c0312761",
@@ -26576,6 +27049,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:c416a3c0",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "What is left after the golden years of the TV series?",
+    "lead": "On the first day of the new year, we conclude our week of looking back. And we do that with an episode about series.",
+    "sourceHash": "12f270517670",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:c4246577",
     "language": "en",
     "sourceLanguage": "nl",
@@ -26785,6 +27269,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:c54430fe",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "LIVE NEW YEAR'S EVE | Police pelted with fireworks in multiple places, Eye Hospital sees fewer patients than previous New Year's Eves",
+    "lead": "The new year was rung in with fireworks in many places in the Netherlands, despite the national ban that applied for the first time this New Year's Eve. However, there were significantly fewer bangs than in other years and it was quieter in the emergency department. Read everything about New Year's Eve in this liveblog.",
+    "sourceHash": "243b6b7f49e3",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:c54a15c8",
     "language": "en",
     "sourceLanguage": "nl",
@@ -26981,6 +27476,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-17"
+  },
+  {
+    "id": "news:c6739d32",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Feel free to be ashamed a little more often in 2027",
+    "lead": "Thomas Hogeling reflects weekly on public opinion. What is being said and, above all, not being said? This week: shame.",
+    "sourceHash": "da4b3c07cd6b",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:c674d084",
@@ -27731,17 +28237,6 @@
     "translated": "2026-12-27"
   },
   {
-    "id": "news:cd689740",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Christmas lights on the Westerstraat have been conspicuously absent in recent years - are they finally coming back?",
-    "lead": null,
-    "sourceHash": "4ae60a8ea6f9",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:cd91efd6",
     "language": "en",
     "sourceLanguage": "nl",
@@ -27971,6 +28466,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:cec545e8",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Notorious British woman who killed two other children as a ten-year-old has died",
+    "lead": "The British Mary Bell, who killed two other children as a ten-year-old, has died. That is reported by the BBC. Bell became notorious in the sixties after killing a four-year-old and a three-year-old child.",
+    "sourceHash": "2f2bcbcd0158",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:cf1d863",
@@ -28534,6 +29040,17 @@
     "translated": "2026-12-28"
   },
   {
+    "id": "news:d2419797",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Review of New Year's Eve show: Claudia de Breij sends us into the new year full of good cheer again",
+    "lead": null,
+    "sourceHash": "20b439bddb15",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:d24d455",
     "language": "en",
     "sourceLanguage": "nl",
@@ -28933,12 +29450,12 @@
     "id": "news:d4b2e03a",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Dutch boy (14) dead after skiing accident in Austria",
-    "lead": "A fourteen-year-old Dutch boy died in Austria on Thursday after a skiing accident, the <entity id=\"org:politie\">politie</entity> of the state of Tyrol reports. He was seriously injured a day earlier after a fall in the Austrian ski area Fiss-Ladis.",
-    "sourceHash": "23b9b2b922b1",
+    "title": "Dutch boy (14) dies after skiing accident in Austria",
+    "lead": "A fourteen-year-old Dutch boy died in Austria on Thursday after a skiing accident, reports the <entity id=\"org:politie\">politie</entity> of the state of Tyrol. The teenager was seriously injured a day earlier after a fall in the Austrian ski area Fiss-Ladis.",
+    "sourceHash": "b5b3144f5de8",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-31"
+    "translated": "2027-01-01"
   },
   {
     "id": "news:d4b3cf8b",
@@ -29082,6 +29599,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
+  },
+  {
+    "id": "news:d5be0285",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "IT professor Felienne Hermans: 'Employees must resist all that bullshit software'",
+    "lead": "Our lives are governed by software. And thus by the programmers of that software. They do not deserve that position of power at all, argues computer scientist Felienne Hermans.",
+    "sourceHash": "e38f983e13e2",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:d5e4a65",
@@ -29403,17 +29931,6 @@
     "translated": "2026-12-29"
   },
   {
-    "id": "news:d80cb563",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Football millionaire Quincy Promes was a big player in cocaine, Romario an amateur who started swallowing pellets",
-    "lead": "One is a top footballer, the other was named after a top footballer. The contemporaries stood trial on the same day by the IJ.",
-    "sourceHash": "6d4987d33055",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
-  },
-  {
     "id": "news:d8c16fc6",
     "language": "nl",
     "sourceLanguage": "en",
@@ -29566,6 +30083,28 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-28"
+  },
+  {
+    "id": "news:d9c06be6",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Oldenzaal firework incident 'terrible tragedy': 40-year-old man killed",
+    "lead": "The first firework death of this New Year's Eve is a 40-year-old man from Oldenzaal. Things went wrong on New Year's Eve around 21.00 hours in the Overijssel town.",
+    "sourceHash": "8dad13c1f6af",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
+    "id": "news:d9ceea2a",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "At the start of the new year I am too hungover for effort myself",
+    "lead": null,
+    "sourceHash": "0a0f97d1459d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:d9ecdcb6",
@@ -30316,6 +30855,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:def4bf7f",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "FTM Wrapped 2026",
+    "lead": "Follow the money and you end up with power. In 2026, that took us from the Catshuis to Brussels, and from the shadow fleet to the biggest tax avoiders in the Netherlands. We list the most important figures of our year: the stories you read the most, the dossier that grew the fastest, and the partners we worked with. Fun fact: reading all publications back to back takes you almost 56 hours.",
+    "sourceHash": "b4063e3bd513",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:defa6c3f",
     "language": "en",
     "sourceLanguage": "nl",
@@ -30347,6 +30897,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-30"
+  },
+  {
+    "id": "news:df3e5df4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Eye Hospital sees half as many firework casualties: 'We are very happy'",
+    "lead": "During the first New Year's Eve with a national fireworks ban, the Rotterdam Eye Hospital treated significantly fewer patients with eye injuries caused by fireworks. So far, six people have come in with eye injuries. Last year, there were fourteen at the same time.",
+    "sourceHash": "bf3f22d8fdec",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:df49de5f",
@@ -30646,6 +31207,17 @@
     "translated": "2026-12-29"
   },
   {
+    "id": "news:e12d9a30",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Actor sues makers of GTA 6 because character Boobie Ike 'strongly resembles' him",
+    "lead": "An actor has sued the makers of Grand Theft Auto 6 because they allegedly used his likeness without permission for one of the characters. George Anthony Richardson claims that 'Boobie Ike' in the popular game bears a 'strong resemblance' to his face. That is reported by the BBC.",
+    "sourceHash": "726d9ea7d560",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:e12f67bc",
     "language": "en",
     "sourceLanguage": "nl",
@@ -30732,6 +31304,17 @@
     "engine": "claude-haiku-5-5",
     "method": "opencode-zen",
     "translated": "2026-12-19"
+  },
+  {
+    "id": "news:e28dc42d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Firework cannons fired in Rotterdam, police also pelted",
+    "lead": "In several places in the Netherlands police were pelted with heavy fireworks. Including here in Rotterdam. People are also firing firework cannons low over the ground.",
+    "sourceHash": "5fd16fcbd553",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:e2910d3b",
@@ -30875,17 +31458,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-27"
-  },
-  {
-    "id": "news:e32d5e4",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Another year of the macho men?",
-    "lead": "All those macho men thwart every analysis with an unexpected bombardment. What can you still count on as a citizen, as a voter and as an investor?",
-    "sourceHash": "b233502cd86f",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:e343897c",
@@ -31381,17 +31953,6 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-30"
-  },
-  {
-    "id": "news:e62fd94f",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Pope Leo prays for peace on Christmas Eve and calls to help people who are 'wounded or humiliated'",
-    "lead": null,
-    "sourceHash": "552a78423dac",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-26"
   },
   {
     "id": "news:e6490d4f",
@@ -32208,6 +32769,17 @@
     "translated": "2026-12-27"
   },
   {
+    "id": "news:ecc61e2d",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "At least twenty injured after explosion at bonfire north of Paris",
+    "lead": "In Montataire, a town north of the French capital Paris, twenty people were injured in an explosion on Thursday evening just before midnight. Six of them are in a bad way.",
+    "sourceHash": "a2631efaa2eb",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:ecd4f0d0",
     "language": "en",
     "sourceLanguage": "nl",
@@ -32384,6 +32956,17 @@
     "translated": "2026-12-31"
   },
   {
+    "id": "news:edf565c4",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Despite ban, 2027 still started with many fireworks and emergency services were targeted",
+    "lead": "During the New Year's Eve where a national fireworks ban applied for the first time, rockets still went up into the air in many places in the Netherlands. In Oldenzaal, a forty-year-old man died due to a firework incident and emergency services were targeted with fireworks in several places.",
+    "sourceHash": "8e12e6df8034",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:ee4d214d",
     "language": "en",
     "sourceLanguage": "nl",
@@ -32448,6 +33031,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:eef94e18",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Chatting with neighbours is not an option during the fireworks show on Buikslotermeerplein, but in Floradorp it still is - just like setting off fireworks yourself",
+    "lead": null,
+    "sourceHash": "9da418794431",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:eefe03ab",
@@ -33264,15 +33858,15 @@
     "translated": "2026-12-29"
   },
   {
-    "id": "news:f63a4716",
+    "id": "news:f63da17e",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Haagse Zaken XXL: The big year-end review show 2026",
-    "lead": "In this year-end episode of Haagse Zaken we take time to look back on 2026. It was the year in which the minority cabinet-Jetten took office, from the search for the…",
-    "sourceHash": "1c85bb962db5",
-    "engine": "claude-haiku-5-5",
-    "method": "opencode-zen",
-    "translated": "2026-12-19"
+    "title": "First 'firework-free' New Year's Eve: still many fireworks, emergency orders, arrests and riot police charges, but less than before",
+    "lead": null,
+    "sourceHash": "ea55090275f4",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:f6472e86",
@@ -33443,12 +34037,12 @@
     "id": "news:f73f4ca3",
     "language": "en",
     "sourceLanguage": "nl",
-    "title": "Scheveningen and Duindorp bonfires lit an evening earlier",
-    "lead": "The bonfires on Scheveningen and in the The Hague district of Duindorp will already be lit on Wednesday evening at 23:00, and not Thursday evening when the wind is too strong during New Year's Eve.",
-    "sourceHash": "8f34f70d6706",
+    "title": "Firework machine guns and Molotov cocktails: unrest in various places during first New Year's Eve with firework ban",
+    "lead": "According to the municipality, it concerned fireworks from category F2, which are banned in the Netherlands as of this year. The <entity id=\"org:politie\">politie</entity> reports that heavier fireworks from category F3 were also found.",
+    "sourceHash": "350ba2152318",
     "engine": "gemini-helium",
     "method": "gemini-api",
-    "translated": "2026-12-30"
+    "translated": "2027-01-01"
   },
   {
     "id": "news:f75d8e47",
@@ -33680,6 +34274,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:f94fdfab",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "New Year's Eve lottery results announced: these ticket numbers are worth millions",
+    "lead": "The new year has only just begun, but the Netherlands is already two millionaires richer. The Staatsloterij has announced the winner of the New Year's Eve lottery. The jackpot fell on two half New Year's Eve tickets.",
+    "sourceHash": "b79d90bf2223",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:f95f0fbe",
@@ -33935,6 +34540,17 @@
     "translated": "2026-12-26"
   },
   {
+    "id": "news:fa4f5d39",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Police pelted with heavy fireworks in multiple places: 'Unacceptable'",
+    "lead": "The turn of the year to 2027 appears to have passed slightly more calmly than previous years. But despite the fireworks ban, there was a lot of banging to be heard. Riot police had to take action in several places because officers were pelted with fireworks. Follow all developments in this liveblog.",
+    "sourceHash": "c0ed57a32c3e",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
+  },
+  {
     "id": "news:fa54e17b",
     "language": "en",
     "sourceLanguage": "nl",
@@ -34021,6 +34637,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:fb4517b3",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Aan Zet",
+    "lead": null,
+    "sourceHash": "0ca9c42013e9",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:fb4d61f7",
@@ -34463,17 +35090,6 @@
     "translated": "2026-12-28"
   },
   {
-    "id": "news:fe1eb95b",
-    "language": "en",
-    "sourceLanguage": "nl",
-    "title": "Beau van Erven Dorens: 'I am made for commercial TV. After all, I am also an opportunist'",
-    "lead": "This spring, 'RTL Tonight' presenter Beau van Erven Dorens was \"unceremoniously dumped\". That hurt for a moment, but after a week he \"already had a hundred plans again\", like a handbook for empty-nesters says. \"I went, very tearfully, to lie in Bram's bed, the sheets still warm.\"",
-    "sourceHash": "6092e385a81f",
-    "engine": "gemini-helium",
-    "method": "gemini-api",
-    "translated": "2026-12-31"
-  },
-  {
     "id": "news:fe24df48",
     "language": "en",
     "sourceLanguage": "nl",
@@ -34494,6 +35110,17 @@
     "engine": "gemini-helium",
     "method": "gemini-api",
     "translated": "2026-12-26"
+  },
+  {
+    "id": "news:fe2e6e28",
+    "language": "en",
+    "sourceLanguage": "nl",
+    "title": "Bring it on, make my year",
+    "lead": "The AEX closed the year up 20.6%, my bank's in-house fund stands at +6%, and I am staring at a hefty loss in 2026, writes columnist Jort Kelder.",
+    "sourceHash": "0e878ee4168d",
+    "engine": "gemini-helium",
+    "method": "gemini-api",
+    "translated": "2027-01-01"
   },
   {
     "id": "news:fe30688",

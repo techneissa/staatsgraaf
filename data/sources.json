@@ -273,6 +273,18 @@
     "notes": "Onafhankelijke telling van gemeenten en provincies met de provincie per gemeente. Bron: Centraal Bureau voor de Statistiek (CBS), Gebieden in Nederland 2026 (CBS tabel 86247NED), geraadpleegd 2026-10-06."
   },
   {
+    "id": "src:cbs-86438ned-live",
+    "url": "https://opendata.cbs.nl/ODataApi/odata/86438NED/TypedDataSet",
+    "title": "Gebieden in Nederland 2027 (CBS tabel 86438NED)",
+    "publisher": "CBS",
+    "type": "api",
+    "published": null,
+    "retrieved": "2027-01-01",
+    "license": "CC-BY-4.0",
+    "archiveUrl": null,
+    "notes": "Onafhankelijke telling van gemeenten en provincies met de provincie per gemeente. Bron: Centraal Bureau voor de Statistiek (CBS), Gebieden in Nederland 2027 (CBS tabel 86438NED), geraadpleegd 2027-01-01."
+  },
+  {
     "id": "src:cbs-tk-1918-2006",
     "url": "https://opendata.cbs.nl/ODataApi/odata/37278/TypedDataSet",
     "title": "Verkiezingen; uitslagen Tweede Kamer, 1918-2006 (CBS StatLine tabel 37278)",
@@ -16215,7 +16227,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Overzicht van de 75 huidige Eerste Kamerleden met fractie en ancienniteit. Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/alle_leden, geraadpleegd 2026-09-17."
@@ -16635,7 +16647,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Martin van Rooijen sinds 2019-06-11."
@@ -16647,7 +16659,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Toine Beukering sinds 2025-11-18."
@@ -16659,7 +16671,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Ilona Lagas sinds 2023-06-13."
@@ -16671,7 +16683,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Theo Bovens sinds 2023-06-13."
@@ -16683,7 +16695,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Tineke Huizinga-Heringa sinds 2021-04-06."
@@ -16695,7 +16707,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Paul van Meenen sinds 2023-06-13."
@@ -16707,7 +16719,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Johan Dessing sinds 2022-03-31."
@@ -16719,7 +16731,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Karin van Bijsterveld sinds 2025-11-06."
@@ -16731,7 +16743,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Auke van der Goot sinds 2023-06-13."
@@ -16743,7 +16755,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Peter Nicolaï sinds 2025-11-10."
@@ -16755,7 +16767,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Alexander van Hattem sinds 2024-01-16."
@@ -16767,7 +16779,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Paul Rosenmöller sinds 2026-09-09."
@@ -16779,7 +16791,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Rik Janssen sinds 2022-01-25."
@@ -16791,7 +16803,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Peter Schalk sinds 2015-06-09."
@@ -16803,7 +16815,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Cees van de Sanden sinds 2025-10-08."
@@ -16815,7 +16827,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Ingrid Visseren-Hamakers sinds 2025-11-10."
@@ -16827,7 +16839,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Tanja Klip-Martin sinds 2025-01-01."
@@ -16839,7 +16851,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Gaby Perin-Gopie sinds 2023-06-13."
@@ -16851,7 +16863,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Fractiebestuur: fractievoorzitter Pim Walenkamp sinds 2025-09-23."
@@ -16959,7 +16971,7 @@
     "publisher": "Eerste Kamer",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC-BY-4.0",
     "archiveUrl": null,
     "notes": "Bron: Eerste Kamer der Staten-Generaal, https://www.eerstekamer.nl/persoon/dr_m_l_vos_pro, geraadpleegd 2026-09-17."
@@ -19549,7 +19561,7 @@
     "title": "Register van Overheidsorganisaties: export gemeenten (CSV)",
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "notes": "342 gemeenten met website, inwonertal, totaal aantal raadszetels en organisatiecode gm#### (join met CBS 86247NED).",
     "archiveUrl": null
@@ -20418,7 +20430,7 @@
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "archiveUrl": null,
     "notes": "Bestuurders per organisatie met functie. Het register noemt geen benoemingsdatum. Alleen personen met een gemodelleerde publieke functie worden overgenomen."
@@ -20442,7 +20454,7 @@
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "archiveUrl": null,
     "notes": "Bestuurders per organisatie met functie. Het register noemt geen benoemingsdatum. Alleen personen met een gemodelleerde publieke functie worden overgenomen."
@@ -20454,7 +20466,7 @@
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "archiveUrl": null,
     "notes": "Bestuurders per organisatie met functie. Het register noemt geen benoemingsdatum. Alleen personen met een gemodelleerde publieke functie worden overgenomen."
@@ -20741,7 +20753,7 @@
     "title": "Register van Overheidsorganisaties: export provincies (CSV)",
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "notes": "12 provincies met website en adresgegevens.",
     "archiveUrl": null
@@ -20785,7 +20797,7 @@
     "title": "Register van Overheidsorganisaties: export waterschappen (CSV)",
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "notes": "21 waterschappen met officiële naam en website.",
     "archiveUrl": null
@@ -20959,6 +20971,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-1071f7ba",
+    "url": "https://www.parool.nl/amsterdam-news/from-free-public-transport-for-children-to-higher-excise-duties-and-rents-what-changes-on-january-1-2027~b59e55dd",
+    "title": "From free public transport for children to higher excise duties and rents: what changes on January 1, 2027",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-1082070b",
     "url": "https://www.volkskrant.nl/films/vier-grote-filmrollen-en-de-nieuwe-james-bond-robert-pattinson-is-de-acteur-van-2026~b5ce9951",
     "title": "Vier grote filmrollen én de nieuwe James Bond: Robert Pattinson is dé acteur van 2026",
@@ -21053,6 +21077,18 @@
     "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NPO Radio 1. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-11570972",
+    "url": "https://www.volkskrant.nl/buitenland/live-trump-geeft-opdracht-om-importheffing-op-auto-s-canada-te-verhogen-tot-35-procent~b15e7a0a",
+    "title": "Live: Trump geeft opdracht om importheffing op auto’s Canada te verhogen tot 35 procent",
+    "publisher": "de Volkskrant",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-117111de",
@@ -21379,18 +21415,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-1341624e",
-    "url": "https://fd.nl/bedrijfsleven/1623481/hoe-een-ervaren-bankman-zijn-verbanning-overleefde",
-    "title": "Hoe bankier Chris Vogelzang zijn verbanning overleefde",
-    "publisher": "FD",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-13470c01",
     "url": "https://www.nrc.nl/nieuws/2026/12/26/in-pakistan-is-wilders-weer-het-onderwerp-van-demonstraties-en-dreigvideos-wat-zit-daarachter-a4944063",
     "title": "In Pakistan is Wilders weer het onderwerp van demonstraties en dreigvideo’s – wat zit daarachter?",
@@ -21425,6 +21449,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Binnenlands Bestuur. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-13640ad5",
+    "url": "https://fd.nl/financiele-markten/1624050/amerikaanse-aandelen-beleven-slechtste-slotdag-in-tien-jaar",
+    "title": "Amerikaanse aandelen beleven slechtste slotdag in tien jaar",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-13694b9a",
@@ -22423,13 +22459,13 @@
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-1a391add",
-    "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5672508/trump-patriots-oekraine-navo",
-    "title": "Trump: Oekraïne krijgt Patriots via NAVO-bondgenoten",
+    "id": "src:news-1a23150a",
+    "url": "https://www.rtl.nl/nieuws/binnenland/video/de0f758d-9e85-44a8-9eb9-f0a7dc35dd90/ondanks-verbod-toch-wat-vuurwerk",
+    "title": "Ondanks verbod toch vuurwerk afgestoken op sommige plekken",
     "publisher": "RTL Nieuws",
     "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
@@ -22579,6 +22615,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-1b34c67a",
+    "url": "https://www.nrc.nl/puzzels/koprol/2027/01/01",
+    "title": "Koprol",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-1b370df3",
     "url": "https://nltimes.nl/2026/12/28/netherlands-likely-record-fewer-100-murders-year",
     "title": "Netherlands likely to record fewer than 100 murders this year",
@@ -22598,18 +22646,6 @@
     "type": "news",
     "published": "2026-12-27",
     "retrieved": "2026-12-27",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-1b3ac2d7",
-    "url": "https://www.nrc.nl/nieuws/2026/12/23/lisa-ostermann-probeert-haar-woede-in-te-tomen-wat-ik-wil-overbrengen-is-dat-het-zoveel-oplevert-als-we-zacht-naar-elkaar-zijn-a4942839",
-    "title": "Lisa Ostermann probeert haar woede in te tomen: ‘Wat ik wil overbrengen is dat het zoveel oplevert als we zacht naar elkaar zijn’",
-    "publisher": "NRC",
-    "type": "news",
-    "published": "2026-12-23",
-    "retrieved": "2026-12-31",
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
@@ -22709,18 +22745,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-1c5ea34e",
-    "url": "https://www.nrc.nl/nieuws/2026/12/25/de-winterselectie-hoe-ai-je-seksistischer-maakt-a4944617",
-    "title": "De winterselectie: Hoe AI je seksistischer maakt",
-    "publisher": "NRC",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-1c7aee10",
@@ -22915,18 +22939,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-1dadbb43",
-    "url": "https://www.rtl.nl/nieuws/sport/artikel/5672496/kickbokser-overeem-slaat-zimmerman-neer-bij-boksdebuut",
-    "title": "Kickbokser Overeem slaat Zimmerman neer bij boksdebuut",
-    "publisher": "RTL Nieuws",
-    "type": "news",
-    "published": "2026-12-24",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-1db58120",
     "url": "https://www.binnenlandsbestuur.nl/sociaal/bescherming-tegen-huiselijk-geweld-in-rotterdam-moet-beter",
     "title": "Bescherming tegen huiselijk geweld in Rotterdam moet beter",
@@ -23093,6 +23105,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-1f65d69e",
+    "url": "https://www.nrc.nl/puzzels/cijferblok/2027/01/01",
+    "title": "Cijferblok",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-1f68311c",
@@ -23575,6 +23599,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Joop. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-220d32c8",
+    "url": "https://fd.nl/bedrijfsleven/1623995/ferrari-ceo-over-elektrisch-model-het-had-mij-verbaasd-als-er-geen-negatieve-reacties-op-waren-gekomen",
+    "title": "Ferrari-ceo over elektrisch model: ‘Het had mij verbaasd als er geen negatieve reacties op waren gekomen’",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-2216504",
     "url": "https://www.ad.nl/binnenland/vuurwerkknal-op-supermarkt-politie-bekogeld-en-me-grijpt-in-zo-verloopt-aanloop-naar-oud-en-nieuw~a25354bf",
     "title": "Vuurwerkknal op supermarkt, politie bekogeld en ME grijpt in: zo verloopt aanloop naar oud en nieuw",
@@ -23609,18 +23645,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-226129f6",
-    "url": "https://fd.nl/samenleving/1623715/theaterdirecteur-yassine-boussaid-ik-mag-meer-liefde-uiten",
-    "title": "Theaterdirecteur Yassine Boussaid: ‘Ik mag meer liefde uiten’",
-    "publisher": "FD",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-2263fd61",
@@ -23681,6 +23705,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-22df38f2",
+    "url": "https://www.nu.nl/jaarwisseling/6421512/zo-verliep-de-jaarwisseling-in-nederland-en-andere-landen.html",
+    "title": "In beeld | Zo verliep de jaarwisseling in Nederland en andere landen",
+    "publisher": "NU.nl",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-230d0ee2",
@@ -23887,18 +23923,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-249173ef",
-    "url": "https://www.nrc.nl/nieuws/2026/12/23/wael-al-dahdouh-het-voelde-alsof-ik-de-dood-van-mijn-familie-kon-wreken-door-te-blijven-werken-a4943284",
-    "title": "Chef Al Jazeera's Gaza-redactie: ‘Wij wisten dat we konden omkomen tijdens ons werk. Maar mijn gezin?’",
-    "publisher": "NRC",
-    "type": "news",
-    "published": "2026-12-23",
-    "retrieved": "2026-12-31",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-24962769",
     "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5673117/hacker-steelt-codes-ai-model-google",
     "title": "Hacker breekt in bij Google en steelt codes van AI-modellen Gemini",
@@ -24019,6 +24043,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-255ae98e",
+    "url": "https://www.parool.nl/amsterdam/live-jaarwisseling-in-amsterdam-amsterdamse-politie-lost-waarschuwingsschot-beschoten-met-vuurwerkmitrailleur~b20154a8",
+    "title": "Amsterdamse politie lost waarschuwingsschot in Oud-West, beschoten met vuurwerkmitrailleur",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-2581c8f2",
     "url": "https://www.trouw.nl/sport/nooit-eerder-werd-femke-kok-gediskwalificeerd-tot-zondag~b0425a5e",
     "title": "Nooit eerder werd Femke Kok gediskwalificeerd. Tot zondag",
@@ -24053,6 +24089,18 @@
     "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Joop. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-25cc2c4f",
+    "url": "https://www.nrc.nl/nieuws/2026/12/31/claudia-de-breij-in-haar-oudejaarsconference-we-polariseren-niet-we-worden-gepolariseerd-a4944877",
+    "title": "Claudia de Breij in haar oudejaarsconference: ‘We polariseren niet, we wórden gepolariseerd’",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-25cf1ba6",
@@ -25459,6 +25507,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Follow the Money. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-2f453156",
+    "url": "https://www.ad.nl/sport/slot-naar-dortmund-nieuwe-wereldrecords-en-een-vijfde-titel-voor-verstappen-2027-in-de-glazen-bol-van-onze-verslaggevers~a3944f8e",
+    "title": "Slot naar Dortmund, nieuwe wereldrecords en een vijfde titel voor Verstappen: 2027 in de glazen bol van onze verslaggevers",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-2f615306",
     "url": "https://www.nu.nl/achterklap/6421248/andre-hazes-en-vriendin-noa-zijn-verloofd-dankbaar-toekomst-te-delen.html",
     "title": "André Hazes en vriendin Noá zijn verloofd: 'Dankbaar toekomst te delen'",
@@ -26539,6 +26599,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-3757507d",
+    "url": "https://fd.nl/samenleving/1624039/ontwerper-en-kunstenaar-bas-kosters-ik-ben-nooit-heel-dicht-bij-mezelf-gekomen",
+    "title": "Ontwerper en kunstenaar Bas Kosters: ‘Ik ben nooit heel dicht bij mezelf gekomen’",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-375db34b",
     "url": "https://www.parool.nl/nederland/ook-donderdag-nog-geen-dienstverlening-voor-klanten-van-bng-bank~be6c71e8",
     "title": "Ook donderdag nog geen dienstverlening voor klanten van BNG Bank",
@@ -26885,6 +26957,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-397b8f4d",
+    "url": "https://www.parool.nl/de-klapstoel/rapper-en-top-notch-baas-vincent-patty-45-is-die-directeur-met-een-pet-of-ik-er-wel-of-niet-een-op-heb-zegt-niets-over-mijn-bekwaamheid~b20fab47",
+    "title": "Rapper en Top Notch-baas Vincent Patty (45) is die ‘directeur met een pet’: ‘Of ik er wel of niet een op heb, zegt niets over mijn bekwaamheid’",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-3988888",
@@ -27427,6 +27511,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-3cb054fc",
+    "url": "https://www.ad.nl/show/van-gollum-tot-de-kennedys-dit-zijn-de-opvallendste-films-en-series-voor-2027~a36685ba",
+    "title": "Van Gollum tot de Kennedy’s: dit zijn de opvallendste films en series voor 2027",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-3d26d313",
     "url": "https://www.rtl.nl/nieuws/buitenland/video/7ddb4aa5-1afd-4fde-974c-15bb964e3154/trump-over-aanval-op-cuba-probeer-niet",
     "title": "Trump over aanval op Cuba: ‘Probeer niet terug te slaan’",
@@ -27521,6 +27617,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-3e2a7d3b",
+    "url": "https://www.parool.nl/amsterdam/van-gratis-ov-voor-kinderen-tot-hogere-accijns-en-huren-dit-verandert-er-per-1-januari-2027~b5194a53",
+    "title": "Van gratis ov voor kinderen tot hogere accijns en huren: dit verandert er per 1 januari 2027",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2026-12-28",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-3e37735a",
@@ -28411,6 +28519,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-438a7be9",
+    "url": "https://www.nrc.nl/nieuws/2027/01/01/het-logo-van-het-harry-potter-toneelstuk-gestolen-we-halen-het-op-en-we-brengen-het-ook-weer-netjes-terug-a4944828",
+    "title": "Het logo van het Harry Potter-toneelstuk gestolen? 'We halen het op en we brengen het ook weer netjes terug'",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-439233f4",
     "url": "https://www.binnenlandsbestuur.nl/ruimte-en-milieu/coalitie-van-uitersten-springt-in-uitvoering-stikstofplannen",
     "title": "Coalitie van uitersten springt in uitvoering van de stikstofplannen",
@@ -28723,6 +28843,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-45edb637",
+    "url": "https://fd.nl/politiek/1621327/voor-rob-jetten-is-het-in-2027-erop-of-eronder",
+    "title": "Voor Rob Jetten is het in 2027 erop of eronder",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-460ed4d",
     "url": "https://www.trouw.nl/buitenland/trump-heeft-somaliers-herhaaldelijk-vernederd-nu-wil-hij-het-ze-verbieden-om-geld-over-te-maken-naar-hun-thuisland~b4f1cfc2",
     "title": "Trump heeft Somaliërs herhaaldelijk vernederd, nu wil hij het ze verbieden om geld over te maken naar hun thuisland",
@@ -28937,6 +29069,18 @@
     "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NL Times. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-47f405e7",
+    "url": "https://www.volkskrant.nl/binnenland/live-nieuwe-jaar-ingeluid-met-vijf-noodbevelen-en-bijna-vijftig-arrestaties-dode-door-vuurwerkincident-in-oldenzaal~b27d6b010",
+    "title": "Live: Nieuwe jaar ingeluid met vijf noodbevelen en bijna vijftig arrestaties • Dode door vuurwerkincident in Oldenzaal",
+    "publisher": "de Volkskrant",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-47fbfc58",
@@ -30907,6 +31051,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-542339f9",
+    "url": "https://www.nu.nl/jaarwisseling/6421449/hoofdprijs-staatsloterij-van-30-miljoen-euro-gevallen-in-delft-en-utrecht.html",
+    "title": "Hoofdprijs Staatsloterij van 30 miljoen euro gevallen in Delft en Utrecht",
+    "publisher": "NU.nl",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-54251856",
     "url": "https://www.parool.nl/amsterdam/sacha-33-en-haar-vriend-gingen-ruim-twee-keer-zo-groot-wonen-in-zuidoost-wat-ga-ik-met-al-deze-ruimte-doen~b0060dcd",
     "title": "Sacha (33) en haar vriend gingen ruim twee keer zo groot wonen in Zuidoost: ‘Wat ga ik met al deze ruimte doen?’",
@@ -31243,6 +31399,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NPO Radio 1. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-568d5691",
+    "url": "https://www.nrc.nl/puzzels/precies-vier/2027/01/01",
+    "title": "Precies vier",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-5691bb5a",
     "url": "https://bnnvara.nl/joop/artikelen/de-cubanen-hebben-nu-meer-dan-ooit-eleggua-nodig",
     "title": "De Cubanen hebben nu meer dan ooit Elegguá nodig",
@@ -31253,6 +31421,18 @@
     "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Joop. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-569c3c5",
+    "url": "https://www.ad.nl/binnenland/2027-begint-grijs-en-waterkoud-vanaf-vanmiddag-winterse-buien-met-eerste-natte-sneeuw~a8107cbf",
+    "title": "2027 begint grijs en waterkoud: vanaf vanmiddag winterse buien met eerste (natte) sneeuw",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-56a24366",
@@ -31337,6 +31517,30 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-56f5872f",
+    "url": "https://sargasso.nl/gelukkig-nieuwjaar-2",
+    "title": "Gelukkig nieuwjaar!",
+    "publisher": "Sargasso",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Sargasso. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-56f8afc9",
+    "url": "https://fd.nl/economie/1623918/wie-frankrijk-wil-begrijpen-kijkt-verder-dan-de-financien",
+    "title": "Wie Frankrijk wil begrijpen, kijkt verder dan de financiën",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-571fb52b",
@@ -31471,6 +31675,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-57bff9c6",
+    "url": "https://www.ad.nl/buitenland/live-vs-hooggerechtshof-californie-niet-akkoord-met-omzetten-doodstraffen-naar-levenslang~ae67dd9c",
+    "title": "LIVE VS | Hooggerechtshof Californië niet akkoord met omzetten doodstraffen naar levenslang",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-57ca97ba",
     "url": "https://www.parool.nl/columns-opinie/een-van-de-mannen-die-uit-de-ambulance-stapte-stak-een-sigaret-op-dus-van-een-spoedgeval-kon-nauwelijks-sprake-zijn~b4fef2d8",
     "title": "Een van de mannen die uit de ambulance stapte stak een sigaret op, dus van een spoedgeval kon nauwelijks sprake zijn",
@@ -31517,18 +31733,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-5840544f",
-    "url": "https://www.volkskrant.nl/buitenland/trump-zegt-komende-weken-besluit-te-nemen-over-militaire-interventie-op-cuba~ba7bd5d5",
-    "title": "Trump zegt ‘komende weken’ besluit te nemen over militaire interventie op Cuba",
-    "publisher": "de Volkskrant",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-27",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-58506bb1",
@@ -31601,18 +31805,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-58d0c55c",
-    "url": "https://www.volkskrant.nl/economie/raadselachtige-pakketjesrage-duikt-op-in-de-winkelstraat-het-gaat-om-de-verrassing-de-ervaring~b377aae38",
-    "title": "Raadselachtige pakketjesrage duikt op in de winkelstraat: ‘Het gaat om de verrassing, de ervaring’",
-    "publisher": "de Volkskrant",
-    "type": "news",
-    "published": "2026-12-24",
-    "retrieved": "2026-12-27",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-58ff5a1f",
@@ -32261,6 +32453,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-5cfbed5e",
+    "url": "https://www.nrc.nl/puzzels/woordzoeker/2027/01/01",
+    "title": "Woordzoeker",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-5d028ab5",
@@ -35035,6 +35239,54 @@
     "notes": "Kop en inleiding uit de RSS-feed van NOS. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-5e567dc",
+    "url": "https://nos.nl/l/2646035",
+    "title": "Vuurwerkdode in Oldenzaal bij eerste jaarwisseling met vuurwerkverbod",
+    "publisher": "NOS",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NOS. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-5e56801",
+    "url": "https://nos.nl/l/2646049",
+    "title": "Nachtelijke herdenking in Crans-Montana, jaar na fatale cafébrand",
+    "publisher": "NOS",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NOS. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-5e5681a",
+    "url": "https://nos.nl/l/2646051",
+    "title": "2027 ingeluid met feest, incidenten en tóch veel vuurwerk",
+    "publisher": "NOS",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NOS. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-5e5681e",
+    "url": "https://nos.nl/l/2646055",
+    "title": "Wekdienst 1/1: Het nieuwe jaar is begonnen • Nieuwjaarsbrand Zwitserland wordt herdacht",
+    "publisher": "NOS",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NOS. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-5e57e6d3",
     "url": "https://www.trouw.nl/buitenland/nog-zes-vermisten-na-instorten-flat-in-duitse-leverkusen~b363d856",
     "title": "Nog zes vermisten na instorten flat in Duitse Leverkusen",
@@ -35239,6 +35491,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-5fdb3e3",
+    "url": "https://www.nu.nl/binnenland/6421483/jaarwisseling-rust-keert-terug-na-nacht-met-toch-veel-vuurwerk.html",
+    "title": "Live | Jaarwisseling | Rust keert terug na nacht met tóch veel vuurwerk",
+    "publisher": "NU.nl",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-5fe870bf",
     "url": "https://www.trouw.nl/binnenland/den-haag-zet-eerste-stappen-voor-evacuatie-ghaith-6~bbb63269",
     "title": "Den Haag zet eerste stappen voor de evacuatie van Ghaith (6) na uitspraak",
@@ -35249,6 +35513,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-5ff4603e",
+    "url": "https://www.parool.nl/amsterdam/daan-kramer-55-is-de-enige-overgebleven-poppendokter-in-amsterdam-nieuwe-ogen-inzetten-is-het-lastigste~bad88445",
+    "title": "Daan Kramer (55) is de enige overgebleven poppendokter in Amsterdam: ‘Nieuwe ogen inzetten is het lastigste’",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-6001ccfd",
@@ -35273,6 +35549,18 @@
     "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NL Times. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-60033ec6",
+    "url": "https://www.volkskrant.nl/binnenland/er-gaat-heus-nog-wel-wat-de-lucht-in-boven-ijburg-maar-nooit-was-het-zo-weinig-dat-verbod-maakt-het-veel-gezelliger-ik-vind-het-weer-helemaal-leuk~b10c88b0",
+    "title": "Er gaat heus nog wel wat de lucht in boven IJburg, maar nooit was het zo weinig. ‘Dat verbod maakt het veel gezelliger. Ik vind het weer helemaal leuk’",
+    "publisher": "de Volkskrant",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-6006405",
@@ -35563,18 +35851,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-621600e0",
-    "url": "https://fd.nl/samenleving/1621212/totem-peperdure-design-autos-als-rebellie-tegen-de-wegwerpmaatschappij",
-    "title": "Totem: peperdure design-auto’s als rebellie tegen de wegwerp­maatschappij",
-    "publisher": "FD",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-62166e74",
     "url": "https://www.binnenlandsbestuur.nl/digitaal/signaalmanagement-bezig-aan-opmars",
     "title": "Signaalmanagement bezig aan opmars",
@@ -35693,6 +35969,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-62a6b7c2",
+    "url": "https://nltimes.nl/2027/01/01/january-snow-summer-drought-netherlands-records-unusually-dry-sunny-year",
+    "title": "From January snow to summer drought, Netherlands records unusually dry, sunny year",
+    "publisher": "NL Times",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NL Times. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-62cd7331",
@@ -35837,6 +36125,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-642424db",
+    "url": "https://www.nu.nl/binnenland/6421487/nederland-luidt-2027-in-dode-bij-vuurwerkincident-in-oldenzaal.html",
+    "title": "Nederland luidt 2027 in, dode bij vuurwerkincident in Oldenzaal",
+    "publisher": "NU.nl",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-64413655",
@@ -36259,6 +36559,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-6751a30b",
+    "url": "https://www.parool.nl/geschiedenis-van-amsterdam/naast-hotel-okura-zou-ooit-ook-de-opera-worden-gebouwd~b84e7517",
+    "title": "Naast hotel Okura zou ooit ook de opera worden gebouwd",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-675ef25f",
     "url": "https://www.ad.nl/buitenland/extreme-hitte-legt-grenzen-van-aanpassing-bloot-zeggen-klimaatexperts-na-recordzomer~afe02bef",
     "title": "Extreme hitte legt grenzen van aanpassing bloot, zeggen klimaatexperts na recordzomer",
@@ -36341,6 +36653,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-680fa1e5",
+    "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673424/oekraine-bubbels-joris",
+    "title": "Vrienden halen met verkoop van bubbels bijna twee ton op voor Oekraïne",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-6815da8e",
@@ -36955,18 +37279,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-6cb64621",
-    "url": "https://www.ewmagazine.nl/kennis/2026/12/kersttradities-waarom-kerstmis-onverminderd-populair-blijft-1597622",
-    "title": "Kracht van Kerst: verlangen naar licht als het donker wordt",
-    "publisher": "Elsevier Weekblad",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van Elsevier Weekblad. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-6cb8f1df",
     "url": "https://www.ad.nl/show/politie-reageert-op-getoond-hakenkruis-in-top-2000-uitzending-zijn-in-overleg-of-dit-strafbaar-is~a39c06a4",
     "title": "Politie reageert op getoond hakenkruis in Top 2000-uitzending: ‘Zijn in overleg of dit strafbaar is’",
@@ -37315,6 +37627,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-6f206c95",
+    "url": "https://www.rtl.nl/nieuws/weer/artikel/5673506/wolken-en-zon-later-vandaag-regen-en-natte-sneeuw",
+    "title": "Wolken en zon, later vandaag regen en natte sneeuw",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-6f60e549",
     "url": "https://www.binnenlandsbestuur.nl/sociaal/leegstand-in-gesloten-jeugdhulp-neemt-verder-toe",
     "title": "Leegstand in gesloten jeugdhulp neemt verder toe, meer vraag naar alternatieven",
@@ -37351,6 +37675,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-6fa5eeb3",
+    "url": "https://www.volkskrant.nl/theater/een-geraffineerde-mix-van-maatschappijkritiek-en-wat-plattere-grappen-de-oudejaarsformule-van-claudia-de-breij-werkt~bc3db2e6",
+    "title": "Een geraffineerde mix van maatschappijkritiek en wat plattere grappen: de oudejaarsformule van Claudia de Breij werkt",
+    "publisher": "de Volkskrant",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-6fa758a3",
     "url": "https://www.ad.nl/show/els-uit-benb-vol-liefde-emigreert-en-opent-eigen-bed-and-breakfast-dromen-hebben-geen-leeftijd~a17692b6e",
     "title": "Els uit B&B vol liefde emigreert en opent eigen bed and breakfast: ‘Dromen hebben geen leeftijd’",
@@ -37361,6 +37697,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-6fbce6f9",
+    "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5673508/gewonden-na-explosie-bij-nieuwjaarsvuur-frankrijk",
+    "title": "23 gewonden, van wie 6 kritiek, na explosie bij nieuwjaarsvuur Frankrijk",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-6fd3bdbf",
@@ -37507,6 +37855,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NPO Radio 1. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-70a5e9a2",
+    "url": "https://www.ad.nl/show/patty-brard-zingt-voor-grote-liefde-antoine-in-oudejaarsspecial-stars-on-stage-voortreffelijk-gedaan~a8e4fc28",
+    "title": "Patty Brard zingt voor grote liefde Antoine in oudejaarsspecial Stars on stage: ‘Voortreffelijk gedaan’",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-70f5e9cc",
     "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673405/wat-kunnen-verwachten-van-2027",
     "title": "Wat gaat 2027 brengen? Dit verwachten deskundigen",
@@ -37601,6 +37961,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-7193fb83",
+    "url": "https://www.nu.nl/333736/video/drones-filmen-vuurwerk-in-nederland-bij-jaarwisseling-ondanks-verbod.html",
+    "title": "Video | Drones filmen vuurwerk in Nederland bij jaarwisseling ondanks verbod",
+    "publisher": "NU.nl",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-719614c7",
@@ -37721,6 +38093,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Binnenlands Bestuur. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-72bd5918",
+    "url": "https://fd.nl/bedrijfsleven/1623456/henk-en-mark-betalen-onderhand-miljoenen-aan-advocaatskosten-in-hun-eindeloze-broedertwist",
+    "title": "Henk en Mark betalen onderhand miljoenen aan advocaatskosten in hun eindeloze broedertwist",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-72bef10e",
@@ -37937,18 +38321,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-740d0dbb",
-    "url": "https://www.nrc.nl/nieuws/2026/12/23/xillan-macrooy-als-ik-alleen-maar-bezig-ben-met-bruggenbouwen-wie-bouwt-er-dan-een-brug-voor-mij-a4942830",
-    "title": "Xillan Macrooy: ‘Als ik alleen maar bezig ben met bruggenbouwen, wie bouwt er dan een brug voor mij?’",
-    "publisher": "NRC",
-    "type": "news",
-    "published": "2026-12-23",
-    "retrieved": "2026-12-31",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-744e6ad6",
@@ -38177,6 +38549,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-758799fd",
+    "url": "https://www.nrc.nl/puzzels/vorto/2027/01/01",
+    "title": "Vorto",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-7593c460",
@@ -39199,18 +39583,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-7c210de3",
-    "url": "https://www.rtl.nl/nieuws/buitenland/artikel/5672491/verdachte-75-vast-moord-amerikaanse-marilee-ruth-burt",
-    "title": "Man (75) opgepakt voor moord op Amerikaanse tiener, 56 jaar geleden",
-    "publisher": "RTL Nieuws",
-    "type": "news",
-    "published": "2026-12-24",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-7c2fd0bc",
     "url": "http://www.cpb.nl/column/economie-een-minuut",
     "title": "Economie in één minuut",
@@ -39377,18 +39749,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-7d39e748",
-    "url": "https://www.nrc.nl/nieuws/2026/12/23/filosoof-alicja-gescinska-vindt-wegkijken-van-onrecht-en-ellende-mag-niet-je-hebt-niet-het-recht-om-niet-te-weten-a4943185",
-    "title": "Filosoof Alicja Gescinska vindt: wegkijken van onrecht en ellende mag niet. ‘Je hebt niet het recht om niet te weten’",
-    "publisher": "NRC",
-    "type": "news",
-    "published": "2026-12-23",
-    "retrieved": "2026-12-31",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-7d5ff55b",
@@ -40027,6 +40387,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-824d73d5",
+    "url": "https://www.parool.nl/columns-opinie/prullenbakken-weghalen-voor-een-schonere-stad-lezers-reageren-je-kunt-japan-wel-als-voorbeeld-nemen-maar-doe-dat-dan-wel-volledig~b2a54c5b",
+    "title": "Prullenbakken weghalen voor een schonere stad? Lezers reageren: ‘Je kunt Japan wel als voorbeeld nemen, maar doe dat dan wel volledig’",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-82599d10",
     "url": "https://www.parool.nl/amsterdam/waarom-de-situ-zo-populair-is-onder-jonge-amsterdammers-door-het-gesprek-te-mijden-loop-je-geen-risico-erachter-te-komen-dat-de-ander-iets-anders-wil-dan-jij~bec5689d",
     "title": "Waarom de ‘situ’ zo populair is: ‘Door het gesprek te mijden, loop je geen risico erachter te komen dat de ander iets anders wil dan jij’",
@@ -40085,6 +40457,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-83076528",
+    "url": "https://www.ad.nl/west-betuwe/dode-bij-ongeval-op-a15-politie-houdt-vijf-verdachten-aan~a6f49692",
+    "title": "Dode bij ongeval op A15, politie houdt vijf verdachten aan",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-831b75d6",
@@ -40459,6 +40843,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Binnenlands Bestuur. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-862a6c60",
+    "url": "https://eenvandaag.avrotros.nl/artikelen/nieuwjaarsduik-gezellig-en-veilig-houden-ernst-van-de-reddingsbrigade-geeft-een-inkijkje-165792",
+    "title": "Nieuwjaarsduik gezellig én veilig houden: Ernst van de Reddingsbrigade geeft een inkijkje",
+    "publisher": "EenVandaag",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van EenVandaag. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-862e64e0",
     "url": "https://www.nu.nl/buitenland/6421085/mexicaanse-tandarts-accepteert-pokemon-kaarten-als-betaling.html",
     "title": "Mexicaanse tandarts accepteert Pokémon-kaarten als betaling",
@@ -40670,6 +41066,18 @@
     "type": "news",
     "published": "2026-12-26",
     "retrieved": "2026-12-26",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-8798afaf",
+    "url": "https://www.nrc.nl/puzzels/cinco/2027/01/01",
+    "title": "Cinco",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
@@ -41419,6 +41827,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Binnenlands Bestuur. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-8d3acbaa",
+    "url": "https://www.trouw.nl/binnenland/live-jaarwisseling-beduidend-minder-vuurwerk-afgestoken-dan-andere-jaren-dode-door-vuurwerkincident-in-oldenzaal~bc4cbc8c",
+    "title": "Beduidend minder vuurwerk afgestoken dan andere jaren, dode door vuurwerkincident in Oldenzaal",
+    "publisher": "Trouw",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-8d4ad8e",
     "url": "https://nltimes.nl/2026/12/29/prosecutors-drop-criminal-probe-hengelo-arms-maker-destinus-ukraine-war-role",
     "title": "Prosecutors drop criminal probe into Hengelo arms maker Destinus over Ukraine war role",
@@ -42043,6 +42463,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-921c81f9",
+    "url": "https://www.nrc.nl/puzzels/briljant/2027/01/01",
+    "title": "Briljant",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-92207f7c",
     "url": "https://bnnvara.nl/joop/artikelen/de-pogingen-om-weer-te-bezuinigen-op-aow-en-aanvullend-pensioen-lijken-op-kabinets-kleptomanie",
     "title": "De pogingen om weer te bezuinigen op AOW en aanvullend pensioen lijken op kabinets-kleptomanie",
@@ -42437,6 +42869,18 @@
     "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NL Times. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-958e9a2a",
+    "url": "https://fd.nl/opinie/1623774/verander-in-2027-helemaal-niets",
+    "title": "Het beste managementvoornemen voor 2027? Verander eens helemaal niets",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-95aa60c",
@@ -43591,18 +44035,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-9c9b9438",
-    "url": "https://www.rtl.nl/nieuws/weer/artikel/5672503/kerstdagen-recordzacht-weer-jaarwisseling-kou",
-    "title": "Kerstdagen verlopen mogelijk recordzacht, kouder richting de jaarwisseling",
-    "publisher": "RTL Nieuws",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-9ca7d6ad",
     "url": "https://www.nu.nl/binnenland/6421111/kustwacht-redt-op-beide-kerstdagen-belgen-uit-zeeuws-natuurgebied.html",
     "title": "Kustwacht redt op beide kerstdagen Belgen uit Zeeuws natuurgebied",
@@ -43622,18 +44054,6 @@
     "type": "news",
     "published": "2026-12-28",
     "retrieved": "2026-12-28",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-9ceab317",
-    "url": "https://www.rtl.nl/nieuws/video/video/3c2bd937-9f2c-41ef-a263-5ec09bbc72a4/eeuwenoude-orgels-dreigen-te-verpieteren",
-    "title": "Eeuwenoude orgels dreigen te verpieteren: deze mensen houden ze in leven",
-    "publisher": "RTL Nieuws",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
@@ -43819,6 +44239,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-9e45606d",
+    "url": "https://www.nrc.nl/nieuws/2027/01/01/legaal-knallen-in-duitsland-vuurwerktoeristen-gaan-de-grens-over-a4945012",
+    "title": "Legaal knallen in Duitsland, vuurwerktoeristen gaan de grens over",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-9e5a7a08",
     "url": "https://www.nporadio1.nl/nieuws/achtergrond/c99b1db0-0c81-4b72-a124-2ffdd8258b31/een-stamceldonatie-redde-elina-als-kind-nu-werft-ze-als-kinderarts-nieuwe-stamceldonoren",
     "title": "Een stamceldonatie redde Elina als kind, nu werft ze als kinderarts nieuwe stamceldonoren",
@@ -43901,18 +44333,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-9f02634d",
-    "url": "https://fd.nl/samenleving/1623201/lezen-kijken-luisteren-het-beste-van-2026",
-    "title": "Lezen, kijken, luisteren: het beste van 2026",
-    "publisher": "FD",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-9f0fe85b",
@@ -44275,6 +44695,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-a0e56bb",
+    "url": "https://www.nrc.nl/nieuws/2027/01/01/herhaling-wat-kan-het-minderheidskabinet-leren-van-scandinavie-a4945017",
+    "title": "Herhaling: Wat kan het minderheidskabinet leren van Scandinavië?",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-a0ed774c",
     "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673228/politie-mes-poortugaal",
     "title": "Politie vindt mes in Poortugaal, meer aanhoudingen na dood Ben (39)",
@@ -44407,6 +44839,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-a1bb9d48",
+    "url": "https://www.rtl.nl/nieuws/binnenland/video/ab2f30c7-61ce-4acb-ba75-b9362d3c014f/dit-limburgse-dorp-mag-ondanks-verbod",
+    "title": "Dit Limburgse dorp mocht ondanks verbod tóch vuurwerk afsteken",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-a1e2664c",
     "url": "https://www.rtl.nl/nieuws/sport/artikel/5672737/darter-wattimena-voor-het-eerst-naar-achtste-finales-wk",
     "title": "Darter Wattimena voor het eerst naar achtste finales WK",
@@ -44414,6 +44858,18 @@
     "type": "news",
     "published": "2026-12-27",
     "retrieved": "2026-12-27",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-a202bed5",
+    "url": "https://www.rtl.nl/nieuws/binnenland/video/53c621c0-3ad6-4665-84db-5e61109fda0a/weinig-vuurwerk-groningen-samenzijn",
+    "title": "Weinig vuurwerk in Groningen: 'Samenzijn is het belangrijkst'",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
@@ -45595,6 +46051,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NPO Radio 1. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-a8ce5ef5",
+    "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673499/jaarwisseling-rustiger-verlopen-vuurwerkverbod-siervuurwerk",
+    "title": "Agenten bekogeld, ook flink wat geknal: toch lijkt jaarwisseling rustiger te zijn verlopen",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-a8d97306",
     "url": "https://bnnvara.nl/joop/artikelen/is-halal-nog-wel-echt-halal-als-het-niet-biologisch-is",
     "title": "Is halal nog wel écht halal als het niet biologisch is?",
@@ -45703,18 +46171,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van CPB. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Bron: CPB, Certificering enkele maatregelen uit de novelle Uitbreiding vermogenswinstbelasting box 3, geraadpleegd 2026-12-26. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-a998b61f",
-    "url": "https://fd.nl/bedrijfsleven/1623177/odido-topvrouw-over-de-hack-het-moeilijkste-moment-toen-mijn-zoon-bericht-kreeg-van-de-criminelen",
-    "title": "Odido-topvrouw over de hack: ‘Het moeilijkste moment? Toen mijn zoon bericht kreeg van de criminelen’",
-    "publisher": "FD",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-a99a9ef4",
     "url": "https://www.rtl.nl/nieuws/economie/artikel/5672623/bouwproject-zuidas-amsterdam-veel-hinder-trein-wegverkeer-2027",
     "title": "Bouwproject Zuidas zorgt ook in 2027 voor veel hinder op weg en spoor bij Amsterdam",
@@ -45770,6 +46226,18 @@
     "type": "news",
     "published": "2026-12-27",
     "retrieved": "2026-12-28",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-a9d760d0",
+    "url": "https://www.trouw.nl/binnenland/in-gouda-is-er-begrip-voor-het-vuurwerkverbod-toen-de-strijkers-kwamen-ging-het-mis~be67a6e0",
+    "title": "In Gouda is er begrip voor het vuurwerkverbod: ‘Toen de strijkers kwamen, ging het mis’",
+    "publisher": "Trouw",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
@@ -46087,6 +46555,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-ac2e6e39",
+    "url": "https://fd.nl/samenleving/1623720/provincies-durven-weer-drie-keer-zo-veel-stikstofvergunningen-in-2026",
+    "title": "Provincies durven weer: drie keer zo veel stikstofvergunningen in 2026",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-ac305b60",
     "url": "https://www.nrc.nl/nieuws/2026/12/23/het-jaar-2026-in-fotos-a4943414",
     "title": "Het jaar 2026 in foto’s",
@@ -46315,6 +46795,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Binnenlands Bestuur. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-adbb181c",
+    "url": "https://www.ad.nl/economie/eerste-euro-kwam-25-jaar-geleden-uit-muur-verslaggever-peet-was-erbij-toch-beetje-trots-op-eigen-munt~a1171fb4",
+    "title": "Eerste euro kwam 25 jaar geleden uit muur, verslaggever Peet was erbij: ‘Toch beetje trots op eigen munt’",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-adbcb99b",
     "url": "https://www.parool.nl/columns-opinie/mijn-man-is-overleden-zegt-de-vrouw-op-het-terras-in-de-watergraafsmeer-even-weet-ik-niet-goed-hoe-ik-moet-reageren~baa29916",
     "title": "‘Mijn man is overleden,’ zegt de vrouw op het terras in de Watergraafsmeer. Even weet ik niet goed hoe ik moet reageren",
@@ -46507,6 +46999,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-ae991ea1",
+    "url": "https://www.nu.nl/binnenland/6421502/man-omgekomen-bij-vuurwerkincident-oldenzaal-me-ingezet-in-meerdere-steden.html",
+    "title": "Man omgekomen bij vuurwerkincident Oldenzaal, ME ingezet in meerdere steden",
+    "publisher": "NU.nl",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-aea8b49a",
     "url": "https://www.parool.nl/ps/sterre-29-en-olaf-30-zoenden-weleens-maar-vonden-lange-tijd-hun-vriendschap-belangrijker-daarna-wist-ik-dat-ik-er-echt-voor-moest-gaan~b10866d1",
     "title": "Sterre (29) en Olaf (30) zoenden weleens, maar vonden lange tijd hun vriendschap belangrijker: ‘Daarna wist ik dat ik er écht voor moest gaan’",
@@ -46685,6 +47189,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-afedf83d",
+    "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673496/website-staatsloterij-oudejaarstrekking-twee-halve-loten-delft",
+    "title": "Website Staatsloterij na middernacht uit de lucht: deze twee halve loten wonnen de hoofdprijs",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-b00d9c7",
@@ -47683,6 +48199,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NL Times. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-b6c52140",
+    "url": "https://www.ad.nl/auto/boete-voor-te-langzaam-rijden-op-de-snelweg-onder-deze-omstandigheden-is-het-mogelijk~a8d499ac",
+    "title": "Boete voor te langzaam rijden op de snelweg? Onder deze omstandigheden is het mogelijk",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-b6ce332",
     "url": "https://www.rtl.nl/nieuws/sport/artikel/5672546/fc-twente-doet-aangifte-na-onherstelbaar-beschadigen-beeld-brama",
     "title": "FC Twente doet aangifte na onherstelbaar beschadigen beeld Brama",
@@ -47983,18 +48511,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van Elsevier Weekblad. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-b8de5bbb",
-    "url": "https://sargasso.nl/vrijplaats-voor-mensen-die-echt-iets-te-melden-hebben",
-    "title": "Vrijplaats voor mensen die écht iets te melden hebben",
-    "publisher": "Sargasso",
-    "type": "news",
-    "published": "2026-12-23",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van Sargasso. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-b8e84113",
     "url": "https://eenvandaag.avrotros.nl/uitlegvideos/wel-nieuwe-kerncentrales-nog-geen-keus-over-kernafval-waar-moet-dat-naartoe-165735",
     "title": "Wel nieuwe kerncentrales, nog geen keus over kernafval: waar moet dat naartoe?",
@@ -48101,6 +48617,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-b9a4d1b",
+    "url": "https://www.ad.nl/binnenland/eerste-jaarwisseling-met-nationaal-vuurwerkverbod-laat-dubbel-beeld-zien-minder-slachtoffers-wel-dode-en-gewonden~a0226c1fc",
+    "title": "Eerste jaarwisseling met nationaal vuurwerkverbod laat dubbel beeld zien: minder slachtoffers, wel dode en gewonden",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-b9a909df",
@@ -48533,18 +49061,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-bc7744f7",
-    "url": "https://eenvandaag.avrotros.nl/artikelen/jantine-bouwt-nederlandse-chatbot-als-alternatief-voor-amerikaanse-tech-165731",
-    "title": "Jantine bouwt Nederlandse chatbot als alternatief voor Amerikaanse tech",
-    "publisher": "EenVandaag",
-    "type": "news",
-    "published": "2026-12-24",
-    "retrieved": "2026-12-26",
-    "license": "Koppen en deep links; geen overname van artikeltekst of beeld.",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van EenVandaag. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-bc879f19",
@@ -49121,6 +49637,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-c02e6778",
+    "url": "https://www.nrc.nl/nieuws/2027/01/01/verenigde-staten-a4944906",
+    "title": "Trump wakkert handelsoorlog met Canada opnieuw aan en verhoogt imporheffingen op Canadese auto’s",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-c0312761",
@@ -49819,6 +50347,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-c416a3c0",
+    "url": "https://www.nrc.nl/nieuws/2027/01/01/wat-is-er-over-na-de-gouden-jaren-van-de-tv-serie-a4945016",
+    "title": "Wat is er over na de gouden jaren van de tv-serie?",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-c4246577",
     "url": "https://www.ad.nl/binnenland/politieachtervolging-na-vuurwerkcontrole-eindigt-in-zware-crash-vlak-over-duitse-grens-bestuurder-zwaargewond~a424490a",
     "title": "Politieachtervolging na vuurwerkcontrole eindigt in zware crash vlak over Duitse grens, bestuurder zwaargewond",
@@ -50047,6 +50587,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-c54430fe",
+    "url": "https://www.ad.nl/binnenland/live-jaarwisseling-politie-op-meerdere-plekken-bekogeld-met-vuurwerk-oogziekenhuis-ziet-minder-patienten-dan-vorige-jaarwisselingen~a7f65aaf",
+    "title": "LIVE JAARWISSELING | Politie op meerdere plekken bekogeld met vuurwerk, Oogziekenhuis ziet minder patiënten dan vorige jaarwisselingen",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-c54a15c8",
     "url": "https://bnnvara.nl/joop/artikelen/metas-muse-is-problematisch",
     "title": "Meta’s Muse is problematisch",
@@ -50261,6 +50813,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Binnenlands Bestuur. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-c6739d32",
+    "url": "https://www.nrc.nl/nieuws/2026/12/29/schaam-je-in-2027-gerust-wat-vaker-a4944521",
+    "title": "Schaam je in 2027 gerust wat vaker",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2026-12-29",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-c674d084",
@@ -51079,18 +51643,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van NL Times. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-cd689740",
-    "url": "https://www.parool.nl/amsterdam-news/christmas-lights-on-the-westerstraat-have-been-conspicuously-absent-in-recent-years-are-they-finally-coming-back~b05c7f25",
-    "title": "Christmas lights on the Westerstraat have been conspicuously absent in recent years – are they finally coming back?",
-    "publisher": "Het Parool",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-cd91efd6",
     "url": "https://bnnvara.nl/joop/artikelen/kerstmis-is-meer-dan-alleen-kopen-en-eten",
     "title": "Kerstmis is meer dan alleen kopen en eten",
@@ -51338,6 +51890,18 @@
     "type": "news",
     "published": "2026-12-28",
     "retrieved": "2026-12-28",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-cec545e8",
+    "url": "https://www.nu.nl/buitenland/6421507/beruchte-britse-vrouw-overleden-die-als-tienjarige-twee-andere-kinderen-doodde.html",
+    "title": "Beruchte Britse vrouw overleden die als tienjarige twee andere kinderen doodde",
+    "publisher": "NU.nl",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
@@ -51955,6 +52519,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-d2419797",
+    "url": "https://www.trouw.nl/cultuur-media/recensie-oudejaarsconference-claudia-de-breij-stuurt-ons-weer-vol-goede-moed-het-nieuwe-jaar-in~b68ed1fe",
+    "title": "Recensie oudejaarsconference: Claudia de Breij stuurt ons weer vol goede moed het nieuwe jaar in",
+    "publisher": "Trouw",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-d24d455",
     "url": "https://www.trouw.nl/buitenland/ai-maakt-het-hollywood-van-china-overbodig-een-filmset-is-niet-nodig-ai-kan-het-allemaal~b6990c7f",
     "title": "AI maakt het Hollywood van China overbodig: ‘Een filmset is niet nodig, AI kan het allemaal!’",
@@ -52555,6 +53131,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-d5be0285",
+    "url": "https://fd.nl/tech-en-innovatie/1620977/it-hoogleraar-felienne-hermans-werknemers-moeten-zich-verzetten-tegen-al-die-bullshitsoftware",
+    "title": "IT-hoogleraar Felienne Hermans: ‘Werknemers moeten zich verzetten tegen al die bullshitsoftware’",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-d5e4a65",
     "url": "https://www.volkskrant.nl/sport/ondanks-gemiste-seizoensstart-leidt-regerend-wereldkampioen-sprint-jenning-de-boo-na-eerste-dag-het-nk-sprint~bd35a5a1",
     "title": "Ondanks gemiste seizoensstart leidt regerend wereldkampioen sprint Jenning de Boo na eerste dag het NK sprint",
@@ -52903,18 +53491,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-d80cb563",
-    "url": "https://fd.nl/samenleving/1623548/voetbalmiljonair-quincy-promes-was-een-grote-speler-in-de-coke-romario-een-amateur-die-bolletjes-ging-slikken",
-    "title": "Voetbalmiljonair Quincy Promes was een grote speler in de coke, Romario een amateur die bolletjes ging slikken",
-    "publisher": "FD",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-d8c16fc6",
     "url": "https://www.dutchnews.nl/2026/12/yesilgoz-dismisses-russian-warmongering-claims",
     "title": "Yeşilgöz dismisses Russian “warmongering” claims",
@@ -53081,6 +53657,30 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-d9c06be6",
+    "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673495/vuurwerkdode-oldenzaal-40-jarige-man",
+    "title": "Vuurwerkincident Oldenzaal 'verschrikkelijk drama': 40-jarige man omgekomen",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-d9ceea2a",
+    "url": "https://www.parool.nl/columns-opinie/aan-het-begin-van-het-nieuwe-jaar-ben-ik-zelf-te-brak-voor-inspanning~b30ee0dc",
+    "title": "Aan het begin van het nieuwe jaar ben ik zelf te brak voor inspanning",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-d9ecdcb6",
@@ -53899,6 +54499,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-def4bf7f",
+    "url": "https://www.ftm.nl/artikelen/ftm-wrapped-jaaroverzicht",
+    "title": "FTM Wrapped 2026",
+    "publisher": "Follow the Money",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Follow the Money. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-defa6c3f",
     "url": "https://www.binnenlandsbestuur.nl/sociaal/moeten-mantelzorgers-eerder-kunnen-stoppen-met-werken",
     "title": "Moeten mantelzorgers eerder kunnen stoppen met werken?",
@@ -53933,6 +54545,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-df3e5df4",
+    "url": "https://www.rtl.nl/nieuws/binnenland/artikel/5673507/oogziekenhuis-minder-vuurwerkslachtoffers-jaarwisseling-verbod",
+    "title": "Oogziekenhuis ziet helft minder vuurwerkslachtoffers: 'We zijn heel blij'",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-df49de5f",
@@ -54259,6 +54883,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-e12d9a30",
+    "url": "https://www.ad.nl/tech/acteur-klaagt-makers-gta-6-aan-omdat-personage-boobie-ike-sterk-lijkt-op-hem~a29b2f0b",
+    "title": "Acteur klaagt makers GTA 6 aan omdat personage Boobie Ike ‘sterk lijkt’ op hem",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-e12f67bc",
     "url": "https://www.nu.nl/darts/6419951/darters-geven-fans-inkijkje-in-hun-leven-kan-tienduizenden-euros-opleveren.html",
     "title": "Darters geven fans inkijkje in hun leven: 'Kan tienduizenden euro's opleveren'",
@@ -54353,6 +54989,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Binnenlands Bestuur. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-e28dc42d",
+    "url": "https://www.rtl.nl/nieuws/binnenland/video/6742edc9-63f2-4098-bf71-57069e6c1a45/vuurwerk-kanonnen-afgeschoten",
+    "title": "Vuurwerk-kanonnen afgeschoten in Rotterdam, ook politie bekogeld",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-e2910d3b",
@@ -54509,18 +55157,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-e32d5e4",
-    "url": "https://fd.nl/opinie/1621765/weer-een-jaar-van-de-machomannetjes",
-    "title": "Weer een jaar van de machomannetjes?",
-    "publisher": "FD",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-e343897c",
@@ -55061,18 +55697,6 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
-    "id": "src:news-e62fd94f",
-    "url": "https://www.trouw.nl/religie-filosofie/paus-leo-bidt-in-kerstnacht-voor-vrede-en-roept-op-mensen-te-helpen-die-gewond-of-vernederd-zijn~b7cc7d00",
-    "title": "Paus Leo bidt in kerstnacht voor vrede en roept op mensen te helpen die ‘gewond of vernederd zijn’",
-    "publisher": "Trouw",
-    "type": "news",
-    "published": "2026-12-25",
-    "retrieved": "2026-12-26",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-e6490d4f",
@@ -55963,6 +56587,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van NPO Radio 1. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-ecc61e2d",
+    "url": "https://www.ad.nl/buitenland/zeker-twintig-gewonden-na-explosie-bij-vreugdevuur-ten-noorden-van-parijs~a6365fcb",
+    "title": "Zeker twintig gewonden na explosie bij vreugdevuur ten noorden van Parijs",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-ecd4f0d0",
     "url": "https://www.rtl.nl/nieuws/sport/artikel/5672817/popovic-stapt-op-als-bondscoach-australisch-voetbalelftal",
     "title": "Popovic stapt op als bondscoach Australisch voetbalelftal",
@@ -56155,6 +56791,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Trouw. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-edf565c4",
+    "url": "https://www.nu.nl/binnenland/6421513/ondanks-verbod-startte-2027-toch-met-veel-vuurwerk-en-werden-hulpdiensten-belaagd.html",
+    "title": "Ondanks verbod startte 2027 toch met veel vuurwerk en werden hulpdiensten belaagd",
+    "publisher": "NU.nl",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NU.nl. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-ee4d214d",
     "url": "https://www.ad.nl/buitenland/hevige-sneeuwval-legt-delen-oostenrijk-plat-dorpen-volledig-afgesloten-van-buitenwereld~af8ed7ae",
     "title": "Hevige sneeuwval legt delen Oostenrijk plat: dorpen volledig afgesloten van buitenwereld",
@@ -56225,6 +56873,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-eef94e18",
+    "url": "https://www.parool.nl/amsterdam/bijkletsen-met-buren-is-er-tijdens-vuurwerkshow-op-buikslotermeerplein-niet-bij-maar-in-floradorp-nog-wel-net-als-zelf-vuurwerk-afsteken~bef2119a",
+    "title": "Bijkletsen met buren is er tijdens vuurwerkshow op Buikslotermeerplein niet bij, maar in Floradorp nog wel – net als zelf vuurwerk afsteken",
+    "publisher": "Het Parool",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-eefe03ab",
@@ -57115,16 +57775,16 @@
     "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-f63a4716",
-    "url": "https://www.nrc.nl/nieuws/2026/12/19/haagse-zaken-xxl-de-grote-terugblikshow-2026-a4944176",
-    "title": "Haagse Zaken XXL: De grote terugblikshow 2026",
-    "publisher": "NRC",
+    "id": "src:news-f63da17e",
+    "url": "https://www.volkskrant.nl/binnenland/eerste-vuurwerkvrije-jaarwisseling-nog-steeds-veel-vuurwerk-noodbevelen-arrestaties-en-me-charges-maar-minder-dan-voorheen~b3545da8",
+    "title": "Eerste ‘vuurwerkvrije’ jaarwisseling: nog steeds veel vuurwerk, noodbevelen, arrestaties en ME-charges, maar minder dan voorheen",
+    "publisher": "de Volkskrant",
     "type": "news",
-    "published": "2026-12-19",
-    "retrieved": "2026-12-26",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
     "license": "all-rights-reserved",
     "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+    "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-f6472e86",
@@ -57571,6 +58231,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van de Volkskrant. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-f94fdfab",
+    "url": "https://www.ad.nl/binnenland/uitslag-oudejaarsloterij-bekend-deze-lotnummers-zijn-miljoenen-waard~a01cd808",
+    "title": "Uitslag Oudejaarsloterij bekend: deze lotnummers zijn miljoenen waard",
+    "publisher": "AD",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van AD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-f95f0fbe",
     "url": "https://www.parool.nl/kunst-media/dit-zijn-de-10-beste-boeken-van-dit-moment~b261d6ce",
     "title": "Dit zijn de 10 beste boeken van dit moment",
@@ -57847,6 +58519,18 @@
     "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
+    "id": "src:news-fa4f5d39",
+    "url": "https://www.rtl.nl/nieuws/binnenland/liveblog/5673383/politie-op-meerdere-plekken-bekogeld-met-zwaar-vuurwerk",
+    "title": "Politie op meerdere plekken bekogeld met zwaar vuurwerk: 'Onacceptabel'",
+    "publisher": "RTL Nieuws",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van RTL Nieuws. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
     "id": "src:news-fa54e17b",
     "url": "https://fd.nl/bedrijfsleven/1623721/fusie-en-overnamespecialist-marktlink-opent-kantoor-in-lyon-voor-frans-mkb",
     "title": "Fusie- en overnamespecialist Marktlink opent kantoor in Lyon voor Frans mkb",
@@ -57941,6 +58625,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Het Parool. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-fb4517b3",
+    "url": "https://www.nrc.nl/puzzels/aan-zet/2027/01/01",
+    "title": "Aan Zet",
+    "publisher": "NRC",
+    "type": "news",
+    "published": "2027-01-01",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-fb4d61f7",
@@ -58423,18 +59119,6 @@
     "notes": "Kop en inleiding uit de RSS-feed van Joop. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
-    "id": "src:news-fe1eb95b",
-    "url": "https://www.nrc.nl/nieuws/2026/12/23/beau-van-erven-dorens-ik-ben-voor-commerciele-tv-gemaakt-ik-ben-namelijk-ook-een-opportunist-a4942709",
-    "title": "Beau van Erven Dorens: ‘Ik ben voor commerciële tv gemaakt. Ik ben namelijk óók een opportunist’",
-    "publisher": "NRC",
-    "type": "news",
-    "published": "2026-12-23",
-    "retrieved": "2026-12-31",
-    "license": "all-rights-reserved",
-    "archiveUrl": null,
-    "notes": "Kop en inleiding uit de RSS-feed van NRC. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
-  },
-  {
     "id": "src:news-fe24df48",
     "url": "https://www.nrc.nl/nieuws/2026/12/07/singles-hebben-het-zwaar-tijdens-de-kerst-ben-je-nou-nog-steeds-single-a4943183",
     "title": "Singles hebben het zwaar tijdens de Kerst. Maar je hoort nooit de vraag: ‘Ben je nou nog steeds getrouwd?’",
@@ -58457,6 +59141,18 @@
     "license": "all-rights-reserved",
     "archiveUrl": null,
     "notes": "Kop en inleiding uit de RSS-feed van Binnenlands Bestuur. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
+  },
+  {
+    "id": "src:news-fe2e6e28",
+    "url": "https://fd.nl/opinie/1623740/kom-maar-op-maak-mijn-jaar",
+    "title": "Kom maar op, maak mijn jaar",
+    "publisher": "FD",
+    "type": "news",
+    "published": "2026-12-31",
+    "retrieved": "2027-01-01",
+    "license": "all-rights-reserved",
+    "archiveUrl": null,
+    "notes": "Kop en inleiding uit de RSS-feed van FD. Samenvatting is een originele Nederlandse weergave van kop en inleiding; niets buiten de feed is beweerd. Feiten uit dit bericht mogen worden gebruikt; de tekst en het beeld van de bron niet."
   },
   {
     "id": "src:news-fe30688",
@@ -62616,7 +63312,7 @@
     "publisher": "Rijksoverheid",
     "type": "page",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "archiveUrl": null,
     "notes": "Overzichtspagina met de huidige ministers en staatssecretarissen."
@@ -62699,7 +63395,7 @@
     "title": "Overzicht commissarissen van de Koning per provincie (bijgewerkt 28-01-2026)",
     "publisher": "Rijksoverheid",
     "type": "page",
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "notes": "Naam, partij, datum van benoeming en geboortedatum per provincie.",
     "archiveUrl": null
@@ -71433,7 +72129,7 @@
     "publisher": "Tweede Kamer der Staten-Generaal",
     "type": "api",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "archiveUrl": null,
     "notes": "Fractienamen en afkortingen."
@@ -71481,7 +72177,7 @@
     "publisher": "Tweede Kamer OData API",
     "type": "api",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "archiveUrl": null,
     "notes": "OData v4, $filter=TotEnMet eq null met $expand=Persoon,FractieZetel($expand=Fractie). De filter alleen levert ook 7 verwijderde tombstones; die worden overgeslagen."
@@ -71505,7 +72201,7 @@
     "publisher": "Tweede Kamer OData API",
     "type": "api",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "archiveUrl": null,
     "notes": "OData v4. Gesloten rijen met TotEnMet (de officiële einddatum van een zetel of fractievoorzitterschap), opgehaald op de wijzigingsmarkering ApiGewijzigdOp, niet op Van."
@@ -71565,7 +72261,7 @@
     "publisher": "Tweede Kamer OData API",
     "type": "api",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "CC0-1.0",
     "archiveUrl": null,
     "notes": "OData v4. De commissie PRES (Presidium); Functie Voorzitter, EersteOndVzTk en TweedeOndVzTk, met Van en TotEnMet."
@@ -71661,7 +72357,7 @@
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "unknown",
     "archiveUrl": null,
     "notes": "Officiële organisatiecodes, begin- en einddata en herindelingen (JSON-LD). Een licentieverklaring staat niet op de set of op standaarden.overheid.nl/tooi; alleen feiten (codes, data) worden gebruikt. Licentie niet vastgesteld; endpoint: https://identifier.overheid.nl/tooi/id/gemeente?format=json"
@@ -71673,7 +72369,7 @@
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "unknown",
     "archiveUrl": null,
     "notes": "Officiële organisatiecodes, begin- en einddata en herindelingen (JSON-LD). Een licentieverklaring staat niet op de set of op standaarden.overheid.nl/tooi; alleen feiten (codes, data) worden gebruikt. Licentie niet vastgesteld; endpoint: https://identifier.overheid.nl/tooi/id/provincie?format=json"
@@ -71685,7 +72381,7 @@
     "publisher": "KOOP / Overheid.nl",
     "type": "register",
     "published": null,
-    "retrieved": "2026-12-31",
+    "retrieved": "2027-01-01",
     "license": "unknown",
     "archiveUrl": null,
     "notes": "Officiële organisatiecodes, begin- en einddata en herindelingen (JSON-LD). Een licentieverklaring staat niet op de set of op standaarden.overheid.nl/tooi; alleen feiten (codes, data) worden gebruikt. Licentie niet vastgesteld; endpoint: https://identifier.overheid.nl/tooi/id/waterschap?format=json"

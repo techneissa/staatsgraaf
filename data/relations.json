@@ -15662,7 +15662,7 @@
     "validFrom": null,
     "validTo": null,
     "supersededBy": null,
-    "seatsAppointed": 38,
+    "seatsAppointed": 9,
     "source": {
       "source": "src:grondwet",
       "retrieved": "2026-09-19",
@@ -28239,6 +28239,24 @@
     "source": {
       "source": "src:gemeentewet",
       "retrieved": "2026-09-17",
+      "confidence": "high"
+    }
+  },
+  {
+    "id": "rel:gemeente-wijdemeren-succeeded-by-gemeente-hilversum",
+    "from": "org:gemeente-wijdemeren",
+    "to": "org:gemeente-hilversum",
+    "type": "succeeded_by",
+    "metadata": {
+      "herindeling": "Uitbreiding"
+    },
+    "validFrom": "2027-01-01",
+    "validTo": null,
+    "supersededBy": null,
+    "seatsAppointed": 0,
+    "source": {
+      "source": "src:tooi-gemeenten",
+      "retrieved": "2027-01-01",
       "confidence": "high"
     }
   },

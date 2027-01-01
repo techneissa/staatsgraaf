@@ -6897,16 +6897,16 @@
     "position": "pos:burgemeester-wijdemeren",
     "seat": null,
     "start": "2024-04-01",
-    "end": null,
+    "end": "2026-12-31",
     "acting": true,
     "entryMode": "waarnemend",
     "appointedBy": null,
     "predecessor": null,
     "successor": null,
-    "endReason": null,
+    "endReason": "reorganisatie",
     "source": {
-      "source": "src:koop-medewerkers-gemeenten",
-      "retrieved": "2026-10-06",
+      "source": "src:tooi-gemeenten",
+      "retrieved": "2027-01-01",
       "confidence": "high"
     }
   },

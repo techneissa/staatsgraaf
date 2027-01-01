@@ -16,7 +16,7 @@ Photos are not under the dataset licence. Each one keeps the licence its author 
 
 ## Source families
 
-Where facts come from, grouped by publisher and licence. 6,554 sources are recorded in all: 3,179 in the table, 2,925 news links and 450 with no established licence (each below).
+Where facts come from, grouped by publisher and licence. 6,853 sources are recorded in all: 3,180 in the table, 3,223 news links and 450 with no established licence (each below).
 
 | Publisher or website | What we use it for | Licence | Terms | Sources |
 | --- | --- | --- | --- | ---: |
@@ -28,7 +28,7 @@ Where facts come from, grouped by publisher and licence. 6,554 sources are recor
 | Eerste Kamer | Members, committees (facts only, no photos) | CC BY 4.0 (recorded as such; custom reuse right: source URL, extraction date and annotation) | <https://www.eerstekamer.nl/begrip/colofon> | 133 |
 | Rechtspraak | Courts and judges (facts only, no photos) | CC BY 4.0 (recorded as such; custom attribution right: name the source, imply no endorsement) | <https://www.rechtspraak.nl/colofon> | 21 |
 | Kiesraad and verkiezingsuitslagen.nl | Election results and dates | CC0 1.0 | <https://www.kiesraad.nl/service/copyright> | 29 |
-| Centraal Bureau voor de Statistiek | Statistics | CC BY 4.0 | <https://www.cbs.nl/nl-nl/over-ons/website/copyright> | 25 |
+| Centraal Bureau voor de Statistiek | Statistics | CC BY 4.0 | <https://www.cbs.nl/nl-nl/over-ons/website/copyright> | 26 |
 | CPB | Publications and figures | CC BY 3.0 NL | <https://www.cpb.nl/copyright> | 4 |
 | PBL | Publications and figures | CC BY 4.0 | <https://www.pbl.nl/over-het-pbl/copyright> | 3 |
 | Wikipedia | Lists of mayors and dijkgraven (facts) | CC BY-SA 4.0 | <https://nl.wikipedia.org/wiki/Wikipedia:Auteursrechten> | 228 |
@@ -46,7 +46,7 @@ The site shows scaled-down and cropped copies, and says so in the credit. For CC
 
 ## News
 
-2,925 sources are news articles or news-outlet pages. Their publishers keep all rights. Staatsgraaf shows the headline and the short lead from the outlet's own feed and, for some items, the picture, which loads from the outlet's server and is not copied. It never shows the article text. Every item names its outlet and links to the article.
+3,223 sources are news articles or news-outlet pages. Their publishers keep all rights. Staatsgraaf shows the headline and the short lead from the outlet's own feed and, for some items, the picture, which loads from the outlet's server and is not copied. It never shows the article text. Every item names its outlet and links to the article.
 
 ## Sources with no established licence
 
