@@ -1,6 +1,7 @@
 import { follow, OMEGA, place, track, type Track } from "@/lib/motion";
 import { WHEEL_RINGS, WHEEL_VOTERS } from "@/lib/wheel";
 import { NO_FOCUS, type FocusTie, type Ribbon, type WheelFocus } from "@/lib/wheel-focus";
+import { hoverBloomExtra, neighborPartOffset } from "@/lib/wheel-hover";
 import { planWay, wayPoints, type Point, type Polar, type Way, type WayEnd } from "@/lib/wheel-lanes";
 import { turnTo, type SceneBody, type SceneCell, type SceneSeat, type SceneTitle, type WheelScene } from "@/lib/wheel-scene";
 
@@ -15,7 +16,12 @@ type Placed = {
   show: Track;
   light: Track;
   hover: Track;
+  /** Smooth 0..1 hover focus bloom for small marks. */
+  bloom: Track;
   pick: Track;
+  /** Gentle CSS-pixel displacement when an immediate small neighbor is hovered. */
+  ox: Track;
+  oy: Track;
   /** 0 a filled shape, 1 an open one: a seat without a known person, a body nothing dated speaks for on a past date. */
   hollow: Track;
   /** Not before this time (ms): the first appearance runs outward from the core. */
@@ -25,7 +31,7 @@ type Placed = {
   px: number;
   py: number;
   ps: number;
-  /** The same place without the magnifier. */
+  /** The base place without hover parting, used for stable pointer hit-testing. */
   bx: number;
   by: number;
 };
@@ -44,8 +50,6 @@ export type Cell = {
   hover: Track;
   pick: Track;
   light: Track;
-  /** How far the magnifier is open in this cell. */
-  lens: Track;
   /** Where its name stands, from the middle. */
   name: Track;
   /** How far a tie of the pick has reached it. */
@@ -106,8 +110,9 @@ export class WheelState {
   readonly past = track(0);
   hovered: string | null = null;
   hoveredCell: string | null = null;
-  /** The mouse, in CSS pixels, as the middle of the magnifier; null for a finger, which would cover it. */
-  lens: Point | null = null;
+  /** True while a mouse/pen pointer is active and motion is allowed, enabling gentle neighbor parting. */
+  parting = false;
+  private parted = new Set<string>();
   /** Titles and cells whose name can be read in the last frame. */
   readonly readable = new Set<string>();
   /** The tie the pointer or the keyboard is on. */
@@ -139,7 +144,6 @@ export class WheelState {
         hover: track(0),
         pick: track(0),
         light: track(LIGHT.rest),
-        lens: track(0),
         reach: track(0),
         name: track(entry.nameAt),
         wake: wake(entry.r0),
@@ -183,7 +187,10 @@ export class WheelState {
         show: track(0),
         light: track(LIGHT.rest),
         hover: track(0),
+        bloom: track(0),
         pick: track(0),
+        ox: track(0),
+        oy: track(0),
         hollow: track(isOpen(entry) ? 1 : 0),
         wake: wake(entry.r),
         gone: false,
@@ -307,6 +314,7 @@ export class WheelState {
       body.light.target = own ? LIGHT.lit : kept ? LIGHT.rest : LIGHT.back;
       body.pick.target = own ? 1 : 0;
       body.hover.target = this.hovered === body.id ? 1 : 0;
+      body.bloom.target = this.hovered === body.id ? 1 : 0;
     }
     for (const seat of this.seats.values()) {
       const own = seat.id === focus.self;
@@ -315,16 +323,14 @@ export class WheelState {
       if (focus.dim && !bright && focus.self !== seat.scene.hall && focus.self?.startsWith(seat.scene.hall) !== true) seat.light.target = 0.3;
       seat.pick.target = own ? 1 : 0;
       seat.hover.target = this.hovered === seat.id ? 1 : 0;
+      seat.bloom.target = this.hovered === seat.id ? 1 : 0;
     }
     this.dim.target = focus.dim ? 1 : 0;
-    // A cell that ties run to stays as it is: its bodies are where the ties end.
-    const tied = new Set(focus.ties.map((tie) => this.scene?.body.get(tie.far)?.cell ?? tie.far));
     const group = this.scene?.cell.get(this.hoveredCell ?? "")?.group ?? null;
     for (const cell of this.cells.values()) {
       cell.pick.target = focus.cells.has(cell.id) || focus.self === cell.id || focus.goal === cell.id ? 1 : 0;
       // Hovering a part lights its whole group a little, so it reads as one body with its parts.
       cell.hover.target = this.hoveredCell === cell.id ? 1 : group !== null && cell.scene.group === group ? 0.35 : 0;
-      cell.lens.target = this.lens !== null && this.hoveredCell === cell.id && !tied.has(cell.id) && cell.pick.target === 0 ? 1 : 0;
       cell.light.target = focus.dim ? LIGHT.back : LIGHT.rest;
     }
     const out = (tie: FocusTie) => this.only !== null && !this.only.has(tie.key);
@@ -397,7 +403,62 @@ export class WheelState {
     return ends ? wayPoints(band.way, ...ends, (id) => this.cells.get(id)?.a0.value ?? 0) : [];
   }
 
-  step(dt: number, now: number): boolean {
+  /** Clear transient hover and parting state immediately (e.g. when tearing down the stage). */
+  resetHover(): void {
+    this.hovered = this.hoveredCell = this.pointed = this.followed = this.only = null;
+    this.parting = false;
+    this.parted.clear();
+    for (const cell of this.cells.values()) place(cell.hover, 0);
+    for (const mark of [...this.bodies.values(), ...this.seats.values()]) {
+      place(mark.hover, 0);
+      place(mark.bloom, 0);
+      place(mark.ox, 0);
+      place(mark.oy, 0);
+    }
+    this.aim();
+  }
+
+  /**
+   * Compute gentle parting offsets for the immediate neighbors of the currently
+   * hovered small mark. The hovered mark itself never moves; only its closest
+   * same-cell neighbors smoothly nudge aside by a few pixels.
+   */
+  private updateParting(scale: number): void {
+    for (const id of this.parted) {
+      const mark = this.mark(id);
+      if (mark) {
+        mark.ox.target = 0;
+        mark.oy.target = 0;
+      }
+    }
+    this.parted.clear();
+    if (!this.parting || !this.hovered || scale <= 0) return;
+    const anchor = this.mark(this.hovered);
+    if (!anchor || anchor.gone) return;
+    const chair = anchor.kind === "seat" && anchor.scene.chair ? 1.12 : 1;
+    const basePs = anchor.size.value * scale * chair * Math.min(1, Math.max(0, anchor.show.value));
+    const extra = hoverBloomExtra(basePs);
+    if (extra <= 0.02) return;
+    const anchorCell = anchor.kind === "body" ? anchor.scene.cell : anchor.scene.hall;
+    const ax = Math.cos(anchor.a.value) * anchor.r.value * scale;
+    const ay = Math.sin(anchor.a.value) * anchor.r.value * scale;
+    const siblings = anchor.kind === "body" ? this.bodies.values() : this.seats.values();
+    for (const mark of siblings) {
+      if (mark === anchor || mark.gone) continue;
+      if ((mark.kind === "body" ? mark.scene.cell : mark.scene.hall) !== anchorCell) continue;
+      // Picked and connected tie endpoints stay anchored where their arrows meet them.
+      if (mark.pick.target > 0 || mark.light.target > 1.02 || this.lastReached.has(mark.id)) continue;
+      const dx = Math.cos(mark.a.value) * mark.r.value * scale - ax;
+      const dy = Math.sin(mark.a.value) * mark.r.value * scale - ay;
+      const offset = neighborPartOffset(dx, dy, extra);
+      if (!offset) continue;
+      mark.ox.target = offset.x;
+      mark.oy.target = offset.y;
+      this.parted.add(mark.id);
+    }
+  }
+
+  step(dt: number, now: number, scale = 0): boolean {
     let moving = false;
     const go = (state: Track, omega: number, epsilon?: number) => {
       if (follow(state, omega, dt, epsilon)) moving = true;
@@ -411,7 +472,6 @@ export class WheelState {
       go(cell.hover, OMEGA.hover);
       go(cell.pick, OMEGA.light);
       go(cell.light, OMEGA.light);
-      go(cell.lens, OMEGA.light);
       if (now < cell.wake) moving = true;
       else go(cell.show, OMEGA.layout);
       if (cell.gone && cell.show.value < 0.004) this.cells.delete(cell.id);
@@ -473,12 +533,17 @@ export class WheelState {
     go(this.past, OMEGA.layout);
     go(this.rimAngle, OMEGA.layout);
 
+    this.updateParting(scale);
+
     const marks = <T extends Mark>(map: Map<string, T>) => {
       for (const mark of map.values()) {
         go(mark.a, OMEGA.layout, 0.0001);
         go(mark.r, OMEGA.layout, 0.02);
         go(mark.size, OMEGA.layout, 0.01);
         go(mark.hover, OMEGA.hover);
+        go(mark.bloom, OMEGA.part);
+        go(mark.ox, OMEGA.part, 0.03);
+        go(mark.oy, OMEGA.part, 0.03);
         go(mark.pick, OMEGA.light);
         const held = mark.light.target;
         if (this.lastReached.has(mark.id)) mark.light.target = LIGHT.lit;
@@ -538,7 +603,6 @@ export class WheelState {
     for (const cell of [...this.cells.values()]) {
       if (cell.gone) this.cells.delete(cell.id);
       end(cell.a0, cell.a1, cell.r0, cell.r1, cell.show, cell.hover, cell.pick, cell.light, cell.name);
-      place(cell.lens, 0);
       place(cell.reach, reachedCells.has(cell.id) ? 1 : 0);
       cell.wake = 0;
     }
@@ -547,9 +611,12 @@ export class WheelState {
       end(title.a0, title.a1, title.r, title.show, title.yields);
       title.wake = 0;
     }
+    this.parted.clear();
     for (const mark of [...this.bodies.values(), ...this.seats.values()]) {
       if (mark.gone) (mark.kind === "body" ? this.bodies : this.seats).delete(mark.id);
-      end(mark.a, mark.r, mark.size, mark.show, mark.hover, mark.pick, mark.light);
+      end(mark.a, mark.r, mark.size, mark.show, mark.hover, mark.bloom, mark.pick, mark.light);
+      place(mark.ox, 0);
+      place(mark.oy, 0);
       if (reached.has(mark.id)) place(mark.light, LIGHT.lit);
       if (mark.kind === "seat") end(mark.tint);
       end(mark.hollow);

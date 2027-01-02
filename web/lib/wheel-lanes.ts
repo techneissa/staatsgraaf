@@ -1,8 +1,8 @@
 /**
  * The way a tie takes: through the lanes between the rings and the gutters
- * between the groups, so it never lies over a group it has nothing to do with.
- * Where no gutter is near, it goes straight under a ring and comes out on the
- * other side; the plates are drawn over it.
+ * between the groups, so it avoids unrelated groups whenever a clean lane is
+ * nearby. Where no gutter is near, it bridges straight across a ring with a
+ * subtle casing so it remains continuous and legible.
  *
  * `planWay` chooses the lanes once, for where things are going. `wayPoints`
  * draws that way for where things are in this frame, so the line moves with
@@ -29,8 +29,8 @@ const { core, national, decentraal, koninkrijk } = WHEEL_RINGS;
 /** The middle of each lane, from the core out. Beside the branch names it runs along the outer edge, clear of the letters. */
 export const LANES = [(core + national[0][0]) / 2, WHEEL_LANES.inner.r, decentraal[0] - 3.2, WHEEL_LANES.outer.r, koninkrijk[1] + 7] as const;
 
-/** Under a plate a tie can not be seen, so it goes there only to save a long way round. */
-const UNDER = 2.6;
+/** Crossing an unrelated plate is penalized so ties prefer open lanes and gutters when nearby. */
+const CROSS = 3.0;
 /** A way with fewer turns is easier to follow. */
 const TURN = 45;
 
@@ -96,11 +96,11 @@ export function planWay(scene: WheelScene, start: WayEnd, end: WayEnd): Way {
       const turn = turnTo(angles[gate], angles[other]);
       // A cell that spans the lane (the advisory bodies) lies over it.
       const covered = lane === 1 && wide.some((cell) => [0.15, 0.5, 0.85].some((t) => Math.abs(turnTo((cell.a0 + cell.a1) / 2, angles[gate] + turn * t)) < (cell.a1 - cell.a0) / 2));
-      step(node(lane, other), LANES[lane] * Math.abs(turn) * (covered ? UNDER : 1));
+      step(node(lane, other), LANES[lane] * Math.abs(turn) * (covered ? CROSS : 1));
     }
     for (const next of [lane - 1, lane + 1]) {
       if (next < 0 || next >= LANES.length) continue;
-      step(node(next, gate), Math.abs(LANES[next] - LANES[lane]) * (open(Math.min(lane, next), angles[gate]) ? 1 : UNDER) + TURN);
+      step(node(next, gate), Math.abs(LANES[next] - LANES[lane]) * (open(Math.min(lane, next), angles[gate]) ? 1 : CROSS) + TURN);
     }
   }
   if (best.node < 0) return null;

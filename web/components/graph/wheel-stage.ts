@@ -79,7 +79,7 @@ export class WheelStage {
   destroy(): void {
     cancelAnimationFrame(this.frame);
     this.frame = 0;
-    this.state.hovered = this.state.hoveredCell = this.state.pointed = this.state.followed = this.state.only = this.state.lens = null;
+    this.state.resetHover();
     if (this.state.scene) left = { state: this.state, view: { k: this.camera.k.target, x: this.camera.x.target, y: this.camera.y.target } };
   }
 
@@ -123,7 +123,10 @@ export class WheelStage {
   hold(key: string | null): void {
     this.held = key;
     // The keyboard spoke last: a mouse at rest waits until it moves.
-    if (key !== null) this.pointer = null;
+    if (key !== null) {
+      this.pointer = null;
+      this.state.parting = false;
+    }
     this.look();
     this.wake();
   }
@@ -262,13 +265,14 @@ export class WheelStage {
 
   point(x: number, y: number, reach: number, touch = false): void {
     this.pointer = { x, y, reach };
-    this.state.lens = touch || this.still ? null : { x, y };
+    this.state.parting = !touch && !this.still;
     this.look();
     this.wake();
   }
 
   unpoint(): void {
     this.pointer = null;
+    this.state.parting = false;
     this.look();
     this.wake();
   }
@@ -320,7 +324,7 @@ export class WheelStage {
       place(this.show, 1);
     } else {
       moving = this.camera.step(dt);
-      moving = this.state.step(dt, now) || moving;
+      moving = this.state.step(dt, now, this.camera.scale) || moving;
       moving = follow(this.show, OMEGA.layout, dt) || moving;
     }
     // In the middle of a move the places are chosen a few times a second, and once more where it ends.

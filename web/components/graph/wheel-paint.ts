@@ -1,5 +1,6 @@
 import type { GlyphClass } from "@/lib/graph";
 import { WHEEL_GUTTER, WHEEL_RINGS, type WheelCell } from "@/lib/wheel";
+import { hoverBloomExtra } from "@/lib/wheel-hover";
 import type { Point } from "@/lib/wheel-lanes";
 import { TITLE_BAND, TITLE_INSET, turnTo } from "@/lib/wheel-scene";
 import { glyphPath } from "./glyph";
@@ -102,11 +103,10 @@ function plate({ ctx, x, y }: Frame, shape: PlateShape, dy = 0): boolean {
 }
 
 /**
- * The plates are opaque: a tie that has to cross a ring goes under it. Each is
- * graded from its inner to its outer edge, from the lighter to the deeper end
- * of its own hue, and lies a little above the ground.
+ * Each plate is graded from its inner to its outer edge, from the lighter to
+ * the deeper end of its own hue, and lies a little above the ground.
  */
-function paintPlates(frame: Frame, state: WheelState, plates: Plates, between: () => void): void {
+function paintPlates(frame: Frame, state: WheelState, plates: Plates): void {
   const { ctx, x, y, palette } = frame;
   const { dark, ground } = palette;
   for (const { shape, branch, show } of plates.groups) {
@@ -117,8 +117,6 @@ function paintPlates(frame: Frame, state: WheelState, plates: Plates, between: (
     ctx.fillStyle = rgb(mixed(ground, palette.branch[branch], dark ? 0.1 : 0.14));
     if (plate(frame, shape)) ctx.fill();
   }
-  // The ties run above the ground of a group and under its plates.
-  between();
   for (const cell of state.cells.values()) {
     const show = cell.show.value;
     const shape = plates.cells.get(cell.id)!;
@@ -324,7 +322,8 @@ function paintSeat({ ctx, ratio, palette }: Frame, seat: Seat): void {
   }
 }
 
-function paintHalo({ ctx, ratio, palette }: Frame, mark: Mark): void {
+/** Soft radial glow behind a picked mark, drawn before ribbons so it never washes out arrows. */
+function paintHaloGlow({ ctx, ratio, palette }: Frame, mark: Mark): void {
   const pick = mark.pick.value;
   if (pick < 0.01) return;
   ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
@@ -338,10 +337,38 @@ function paintHalo({ ctx, ratio, palette }: Frame, mark: Mark): void {
   ctx.beginPath();
   ctx.arc(mark.px, mark.py, radius * 2.8, 0, Math.PI * 2);
   ctx.fill();
+}
+
+/** Crisp selection ring around a picked mark, drawn in the foreground pass so ribbon casings never clip it. */
+function paintHaloRing({ ctx, ratio, palette }: Frame, mark: Mark): void {
+  const pick = mark.pick.value;
+  if (pick < 0.01) return;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  const radius = mark.ps + 4.5 - pick;
+  ctx.globalAlpha = clamp01(pick) * clamp01(mark.show.value);
   ctx.beginPath();
   ctx.arc(mark.px, mark.py, radius, 0, Math.PI * 2);
   ctx.strokeStyle = rgb(palette.ink);
   ctx.lineWidth = 1.6;
+  ctx.stroke();
+}
+
+/** Crisp double-contrast ring around a hovered mark, so the active dot or seat reads cleanly in a dense group. */
+function paintHoverRing({ ctx, ratio, palette }: Frame, mark: Mark): void {
+  const hover = mark.hover.value * (1 - mark.pick.value);
+  if (hover < 0.02 || mark.ps < 0.5) return;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  const show = clamp01(mark.show.value);
+  const radius = mark.ps + 1.9;
+  ctx.beginPath();
+  ctx.arc(mark.px, mark.py, radius, 0, Math.PI * 2);
+  ctx.globalAlpha = hover * show * (palette.dark ? 0.86 : 0.92);
+  ctx.strokeStyle = rgb(palette.ground);
+  ctx.lineWidth = 2.6;
+  ctx.stroke();
+  ctx.globalAlpha = hover * show * 0.78;
+  ctx.strokeStyle = rgb(palette.ink);
+  ctx.lineWidth = 1.3;
   ctx.stroke();
 }
 
@@ -353,6 +380,24 @@ function stretch(line: readonly Point[], grown: number, start: number, end: numb
   const fit = Math.min(1, (whole * 0.7) / Math.max(0.001, start + end));
   const low = start * fit;
   const high = low + (whole - (start + end) * fit) * grown;
+  const point = (distance: number): Point => {
+    let index = 1;
+    while (index < at.length - 1 && at[index] < distance) index += 1;
+    const t = clamp01((distance - at[index - 1]) / (at[index] - at[index - 1] || 1));
+    return { x: lerp(line[index - 1].x, line[index].x, t), y: lerp(line[index - 1].y, line[index].y, t) };
+  };
+  return [point(low), ...line.filter((_, index) => at[index] > low && at[index] < high), point(high)];
+}
+
+/** Cut `fromStart` / `fromEnd` CSS pixels off a polyline so a ribbon shaft meets its arrowhead cleanly without poking through. */
+function trimPolyline(line: readonly Point[], fromStart: number, fromEnd: number): Point[] {
+  if (line.length < 2 || (fromStart <= 0 && fromEnd <= 0)) return [...line];
+  const at = [0];
+  for (let index = 1; index < line.length; index += 1) at.push(at[index - 1] + Math.hypot(line[index].x - line[index - 1].x, line[index].y - line[index - 1].y));
+  const whole = at[at.length - 1];
+  if (whole <= fromStart + fromEnd + 0.5) return [];
+  const low = Math.max(0, fromStart);
+  const high = whole - Math.max(0, fromEnd);
   const point = (distance: number): Point => {
     let index = 1;
     while (index < at.length - 1 && at[index] < distance) index += 1;
@@ -382,15 +427,31 @@ function traceRibbon(ctx: CanvasRenderingContext2D, line: readonly Point[], wide
   ctx.closePath();
 }
 
-type Strand = { band: Band; line: Point[]; wide: number; thin: number; ink: CanvasGradient; alpha: number; colors: [Rgb, Rgb]; far: string; near: string };
+type EndKind = (typeof WHEEL_LINK_STYLE)[keyof typeof WHEEL_LINK_STYLE]["end"];
+/** How far back from the tip (in multiples of `headSize`) the ribbon shaft stops so nothing bleeds through hollow or double markers. */
+const HEAD_TRIM: Record<EndKind, number> = { filled: 0.75, open: 0.98, double: 1.42, dot: 0.42, ring: 0.74 };
+type Strand = {
+  band: Band;
+  line: Point[];
+  shaft: Point[];
+  wide: number;
+  thin: number;
+  headSize: number;
+  ink: CanvasGradient;
+  alpha: number;
+  colors: [Rgb, Rgb];
+  far: string;
+  near: string;
+};
 
-/** Every ribbon of this frame, the broadest first, so that ribbons that share a lane lie in each other. */
+/** Every ribbon of this frame, dimmest/broadest first so highlighted ties sit cleanly on top. */
 function strandsOf(frame: Frame, state: WheelState): Strand[] {
   const { ctx, x, y, s, palette } = frame;
   const out: Strand[] = [];
   const branchOf = (id: string) => (id === WHEEL_VOTERS ? null : (state.mark(id)?.scene.branch ?? state.cells.get(id)?.scene.branch ?? null));
   // Narrower on a small wheel, never thinner than reads.
-  const scale = Math.min(1.25, Math.max(0.72, s / 0.62));
+  const scale = Math.min(1.25, Math.max(0.78, s / 0.62));
+  const headScale = Math.min(1.22, Math.max(0.86, s / 0.62));
   for (const band of state.bands.values()) {
     band.line = [];
     const grown = clamp01(band.grow.value);
@@ -400,71 +461,123 @@ function strandsOf(frame: Frame, state: WheelState): Strand[] {
     const { ribbon } = band;
     const clear = (id: string) => {
       const mark = state.mark(id);
-      return mark ? mark.ps + 3.5 + mark.pick.value * 2 : 0;
+      return mark ? mark.ps + 4 + mark.pick.value * 2.5 + mark.hover.value * 1.6 : 0;
     };
     const line = stretch(whole, grown, clear(ribbon.near), clear(ribbon.far));
     band.line = line;
     const count = ribbon.ties.length;
-    const wide = (3.1 + Math.min(3.6, Math.sqrt(count - 1) * 0.8)) * scale;
-    const thin = (count > 1 ? 2 : 1.3) * scale;
+    const light = band.light.value;
+    const focusLift = clamp01(light - 1);
+    const hoverBoost = 1 + 0.18 * focusLift;
+    const wide = (3.4 + Math.min(3.4, Math.sqrt(count - 1) * 0.8)) * scale * hoverBoost;
+    const thin = (count > 1 ? 2.2 : 1.75) * scale * hoverBoost;
     // Broad where it comes from, fine where it goes.
     const [first, last] = ribbon.outgoing ? [wide, thin] : [thin, wide];
-    const light = band.light.value;
-    const lift = Math.max(0, light - 1) * (palette.dark ? 0.3 : -0.15);
-    const colors = [branchOf(ribbon.near), branchOf(ribbon.far)].map((branch) => graded(branch === null ? palette.voters : palette.branch[branch], 0, 0.12 + lift)) as [Rgb, Rgb];
+    const headSize = 8.4 * headScale * (1 + 0.16 * focusLift) * (ribbon.outgoing ? smooth(0.65, 1, grown) : smooth(0, 0.25, grown));
+    const { end } = WHEEL_LINK_STYLE[ribbon.type];
+    const headTrim = headSize > 0.5 ? headSize * HEAD_TRIM[end] : 0;
+    const shaft = headTrim > 0 ? trimPolyline(line, ribbon.outgoing ? 0 : headTrim, ribbon.outgoing ? headTrim : 0) : line;
+    // Deepen in light mode and brighten in dark mode so ribbons contrast clearly against tinted plates.
+    const tone = palette.dark ? 0.18 + focusLift * 0.22 : -0.14 - focusLift * 0.18;
+    const colors = [branchOf(ribbon.near), branchOf(ribbon.far)].map((branch) =>
+      graded(branch === null ? palette.voters : palette.branch[branch], 0, tone),
+    ) as [Rgb, Rgb];
     const ink = ctx.createLinearGradient(whole[0].x, whole[0].y, whole[whole.length - 1].x + 0.01, whole[whole.length - 1].y);
     ink.addColorStop(0.1, rgb(colors[0]));
     ink.addColorStop(0.9, rgb(colors[1]));
-    const alpha = (light > 1 ? 1 : lerp(0, 0.95, light)) * Math.min(1, grown * 5) * lerp(1, 0.4, band.doubt.value);
+    const alpha = (light > 1 ? 1 : lerp(0, 0.92, light)) * Math.min(1, grown * 5) * lerp(1, 0.45, band.doubt.value);
     if (alpha < 0.01) continue;
-    out.push({ band, line, wide: first, thin: lerp(first, last, grown), ink, alpha, colors, far: ribbon.far, near: ribbon.near });
+    out.push({ band, line, shaft, wide: first, thin: lerp(first, last, grown), headSize, ink, alpha, colors, far: ribbon.far, near: ribbon.near });
   }
   return out.sort((a, b) => a.band.light.value - b.band.light.value || Math.max(b.wide, b.thin) - Math.max(a.wide, a.thin));
 }
 
-/** The ribbons in the lanes. Drawn before the plates, so what is on a plate is never crossed. */
-function paintStrands({ ctx, ratio }: Frame, strands: readonly Strand[]): void {
+/**
+ * The ribbons of the active ties, drawn above plates and background items with
+ * a ground-colored casing so every tie stays continuous and cleanly separated
+ * from plates, titles and neighboring marks.
+ */
+function paintStrands({ ctx, ratio, palette }: Frame, strands: readonly Strand[]): void {
+  if (strands.length === 0) return;
   ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-  for (const { line, wide, thin, ink, alpha } of strands) {
+  const casing = rgb(palette.ground);
+  const casingAlpha = palette.dark ? 0.8 : 0.88;
+  for (const { shaft, wide, thin, ink, alpha } of strands) {
+    if (shaft.length < 2) continue;
+    ctx.globalAlpha = alpha * casingAlpha;
+    ctx.fillStyle = casing;
+    traceRibbon(ctx, shaft, wide + 2.4, thin + 2.4);
+    ctx.fill();
     ctx.globalAlpha = alpha;
     ctx.fillStyle = ink;
-    traceRibbon(ctx, line, wide, thin);
+    traceRibbon(ctx, shaft, wide, thin);
     ctx.fill();
   }
   ctx.globalAlpha = 1;
 }
 
-/** What of a tie lies on the plates it belongs to: its last stretch to a body, under the names and shapes there. */
-function paintOnPlates(frame: Frame, state: WheelState, plates: Plates, strands: readonly Strand[]): void {
-  const { ctx, x, y, ratio } = frame;
-  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-  const cellOf = (id: string) => {
-    const mark = state.mark(id);
-    return mark ? (mark.kind === "body" ? mark.scene.cell : mark.scene.hall) : null;
-  };
-  for (const strand of strands) {
-    const { line, wide, thin, ink, alpha, near, far } = strand;
-    const own = [cellOf(near), cellOf(far)].flatMap((id) => (id ? [plates.cells.get(id)] : [])).filter((shape) => shape !== undefined);
-    if (own.length > 0) {
-      ctx.save();
-      ctx.beginPath();
-      for (const shape of own) tracePlate(ctx, x, y, ...shape);
-      ctx.clip();
-      ctx.globalAlpha = alpha;
-      ctx.fillStyle = ink;
-      traceRibbon(ctx, line, wide, thin);
-      ctx.fill();
-      ctx.restore();
-    }
+/** Draw one end marker (arrow, double arrow, dot or ring) with a crisp ground-colored casing behind it. */
+function paintMarker(
+  ctx: CanvasRenderingContext2D,
+  palette: WheelPalette,
+  tip: Point,
+  ux: number,
+  uy: number,
+  size: number,
+  end: EndKind,
+  color: string,
+  alpha: number,
+): void {
+  const ground = rgb(palette.ground);
+  const casingAlpha = alpha * (palette.dark ? 0.88 : 0.94);
+  ctx.lineJoin = "round";
+  if (end === "dot" || end === "ring") {
+    ctx.beginPath();
+    ctx.arc(tip.x - ux * size * 0.35, tip.y - uy * size * 0.35, size * 0.42, 0, Math.PI * 2);
+    ctx.globalAlpha = casingAlpha;
+    ctx.strokeStyle = ground;
+    ctx.lineWidth = 3.4;
+    ctx.stroke();
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = end === "ring" ? ground : color;
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.6;
+    ctx.fill();
+    ctx.stroke();
+    return;
   }
-  ctx.globalAlpha = 1;
+  const shifts = end === "double" ? [size * 0.68, 0] : [0];
+  const trace = (shift: number) => {
+    const tx = tip.x - ux * shift;
+    const ty = tip.y - uy * shift;
+    ctx.beginPath();
+    ctx.moveTo(tx, ty);
+    ctx.lineTo(tx - ux * size - uy * size * 0.56, ty - uy * size + ux * size * 0.56);
+    ctx.lineTo(tx - ux * size + uy * size * 0.56, ty - uy * size - ux * size * 0.56);
+    ctx.closePath();
+  };
+  // Draw rear chevron then front chevron, each with its own ground casing so double arrows separate crisply.
+  for (const shift of shifts) {
+    trace(shift);
+    ctx.globalAlpha = casingAlpha;
+    ctx.strokeStyle = ground;
+    ctx.lineWidth = 3.6;
+    ctx.stroke();
+    ctx.globalAlpha = alpha;
+    ctx.fillStyle = end === "open" ? ground : color;
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 1.6;
+    ctx.fill();
+    ctx.stroke();
+  }
 }
 
-/** The ends of the ties: the mark at the body a tie points to, and the edge that lights up along several bodies. */
+/** The ends of the ties: arrowheads and cell-edge highlights, always drawn above marks so no arrow is hidden under items. */
 function paintEnds(frame: Frame, state: WheelState, strands: readonly Strand[]): void {
   const { ctx, x, y, s, ratio, palette } = frame;
   ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-  for (const { band, line, alpha, colors, far } of strands) {
+  const ground = rgb(palette.ground);
+  for (const { band, line, headSize, alpha, colors, far } of strands) {
     const grown = clamp01(band.grow.value);
     const { ribbon } = band;
     const cell = state.cells.get(far);
@@ -484,68 +597,66 @@ function paintEnds(frame: Frame, state: WheelState, strands: readonly Strand[]):
         high = Math.max(high, turn + (mark.size.value * s) / r);
       }
       if (open > 0.01) {
-        ctx.globalAlpha = alpha;
-        ctx.strokeStyle = rgb(colors[1]);
         ctx.lineCap = "round";
-        ctx.lineWidth = 2.4;
         ctx.beginPath();
         ctx.arc(x, y, r, mid + low * open, mid + high * open);
+        ctx.globalAlpha = alpha * (palette.dark ? 0.8 : 0.88);
+        ctx.strokeStyle = ground;
+        ctx.lineWidth = 5;
+        ctx.stroke();
+        ctx.globalAlpha = alpha;
+        ctx.strokeStyle = rgb(colors[1]);
+        ctx.lineWidth = 2.8;
         ctx.stroke();
       }
     }
+    if (headSize < 0.5) continue;
     const { end } = WHEEL_LINK_STYLE[ribbon.type];
     const toward = ribbon.outgoing ? line : [...line].reverse();
-    const size = 7 * Math.min(1.15, Math.max(0.8, s / 0.62)) * (ribbon.outgoing ? smooth(0.7, 1, grown) : smooth(0, 0.25, grown));
-    if (size < 0.5) continue;
     const tip = toward[toward.length - 1];
     let back = toward[toward.length - 2] ?? tip;
-    for (let index = toward.length - 2; index >= 0 && Math.hypot(tip.x - back.x, tip.y - back.y) < size; index -= 1) back = toward[index];
+    for (let index = toward.length - 2; index >= 0 && Math.hypot(tip.x - back.x, tip.y - back.y) < headSize; index -= 1) back = toward[index];
     const length = Math.hypot(tip.x - back.x, tip.y - back.y) || 1;
     const ux = (tip.x - back.x) / length;
     const uy = (tip.y - back.y) / length;
     const color = rgb(ribbon.outgoing ? colors[1] : colors[0]);
-    ctx.globalAlpha = alpha;
-    ctx.lineWidth = 1.4;
-    ctx.lineJoin = "round";
-    ctx.strokeStyle = color;
-    if (end === "dot" || end === "ring") {
-      ctx.beginPath();
-      ctx.arc(tip.x - ux * size * 0.35, tip.y - uy * size * 0.35, size * 0.42, 0, Math.PI * 2);
-      ctx.fillStyle = end === "ring" ? rgb(palette.ground) : color;
-      ctx.fill();
-      ctx.stroke();
-      continue;
-    }
-    for (const shift of end === "double" ? [0, size * 0.7] : [0]) {
-      const tx = tip.x - ux * shift;
-      const ty = tip.y - uy * shift;
-      ctx.beginPath();
-      ctx.moveTo(tx, ty);
-      ctx.lineTo(tx - ux * size - uy * size * 0.58, ty - uy * size + ux * size * 0.58);
-      ctx.lineTo(tx - ux * size + uy * size * 0.58, ty - uy * size - ux * size * 0.58);
-      ctx.closePath();
-      ctx.fillStyle = end === "open" ? rgb(palette.ground) : color;
-      ctx.fill();
-      ctx.stroke();
-    }
+    paintMarker(ctx, palette, tip, ux, uy, headSize, end, color, alpha);
   }
   // Only the tie that is pointed at shows its last stretch to one body of many.
   for (const { tie, grow } of state.branches.values()) {
     const mark = state.mark(tie.far);
-    if (!mark || grow.value < 0.01) continue;
+    const g = clamp01(grow.value);
+    if (!mark || g < 0.01) continue;
     const strand = strands.find(({ band }) => band.ribbon.ties.some((entry) => entry.key === tie.key));
     const pick = state.mark(tie.near);
     const from = strand ? strand.line[strand.line.length - 1] : pick ? { x: pick.px, y: pick.py } : null;
     if (!from) continue;
-    const line = stretch([from, { x: mark.px, y: mark.py }], clamp01(grow.value), strand ? 0 : (pick?.ps ?? 0) + 5, mark.ps + 3);
-    ctx.globalAlpha = clamp01(grow.value);
-    ctx.strokeStyle = rgb(graded(palette.branch[mark.scene.branch], 0, palette.dark ? 0.35 : -0.2));
-    ctx.lineWidth = 2;
-    ctx.lineCap = "round";
-    ctx.beginPath();
-    ctx.moveTo(line[0].x, line[0].y);
-    ctx.lineTo(line[1].x, line[1].y);
-    ctx.stroke();
+    const line = stretch([from, { x: mark.px, y: mark.py }], g, strand ? 0 : (pick?.ps ?? 0) + 5, mark.ps + 4 + mark.hover.value * 1.6);
+    const color = rgb(graded(palette.branch[mark.scene.branch], 0, palette.dark ? 0.3 : -0.22));
+    const dx = line[1].x - line[0].x;
+    const dy = line[1].y - line[0].y;
+    const len = Math.hypot(dx, dy);
+    const end = WHEEL_LINK_STYLE[tie.type].end;
+    const hasMarker = tie.outgoing && g > 0.25 && len > 4;
+    const markerSize = 6.8 * g;
+    const shaftEnd = hasMarker ? Math.max(0, len - markerSize * HEAD_TRIM[end]) : len;
+    if (shaftEnd > 0.5 && len > 0.5) {
+      const ex = line[0].x + (dx / len) * shaftEnd;
+      const ey = line[0].y + (dy / len) * shaftEnd;
+      ctx.lineCap = "round";
+      ctx.beginPath();
+      ctx.moveTo(line[0].x, line[0].y);
+      ctx.lineTo(ex, ey);
+      ctx.globalAlpha = g * (palette.dark ? 0.85 : 0.9);
+      ctx.strokeStyle = ground;
+      ctx.lineWidth = 4.6;
+      ctx.stroke();
+      ctx.globalAlpha = g;
+      ctx.strokeStyle = color;
+      ctx.lineWidth = 2.2;
+      ctx.stroke();
+    }
+    if (hasMarker) paintMarker(ctx, palette, line[1], dx / len, dy / len, markerSize, end, color, g);
   }
   ctx.globalAlpha = 1;
 }
@@ -621,7 +732,7 @@ function paintRimText(frame: Frame, text: string, show: number): void {
   ctx.globalAlpha = 1;
 }
 
-function paintCore({ ctx, x, y, s, ratio, palette }: Frame, text: CoreText, show: number): void {
+function paintCoreGlow({ ctx, x, y, s, ratio, palette }: Frame, show: number): void {
   const r = WHEEL_RINGS.core * s;
   ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
   ctx.globalAlpha = show;
@@ -632,6 +743,13 @@ function paintCore({ ctx, x, y, s, ratio, palette }: Frame, text: CoreText, show
   ctx.beginPath();
   ctx.arc(x, y, r * 1.35, 0, Math.PI * 2);
   ctx.fill();
+  ctx.globalAlpha = 1;
+}
+
+function paintCore({ ctx, x, y, s, ratio, palette }: Frame, text: CoreText, show: number): void {
+  const r = WHEEL_RINGS.core * s;
+  ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+  ctx.globalAlpha = show;
   ctx.beginPath();
   ctx.arc(x, y, r, 0, Math.PI * 2);
   ctx.fillStyle = rgb(palette.surface);
@@ -678,38 +796,33 @@ function paintGlow({ ctx, ratio, palette }: Frame, mark: Mark, few: number): voi
   ctx.fill();
 }
 
-/** The magnifier: how far it reaches, and how much it opens the smallest shapes, in CSS pixels. */
-const LENS = 52;
-const LENS_POWER = 1.25;
-
 /**
- * Small shapes near the mouse make room and grow. The mouse is the one point
- * that does not move, and nothing passes anything else, so what is aimed at
- * stays under the pointer. Larger shapes need no help and stay put.
+ * Apply a mark's gentle hover-parting offset while keeping it safely inside its
+ * own cell and clear of its curved cell title.
  */
-function magnify(mark: Mark, state: WheelState, frame: Frame): void {
+function applyParting(mark: Mark, state: WheelState, frame: Frame): void {
   const cell = state.cells.get(mark.kind === "body" ? mark.scene.cell : mark.scene.hall);
-  if (!cell || !state.lens || cell.lens.value < 0.01) return;
-  const dx = mark.bx - state.lens.x;
-  const dy = mark.by - state.lens.y;
-  const distance = Math.hypot(dx, dy);
-  const power = LENS_POWER * cell.lens.value * smooth(9, 4, mark.ps);
-  if (distance >= LENS || distance < 0.01 || power < 0.01) {
-    if (distance < 0.01) mark.ps *= 1 + power * 0.7;
+  if (!cell) {
+    mark.px = mark.bx + mark.ox.value;
+    mark.py = mark.by + mark.oy.value;
     return;
   }
-  const near = distance / LENS;
-  const spread = (power + 1) / (power * near + 1);
-  mark.ps *= Math.min(1.9, 1 + (((power + 1) / (power * near + 1) ** 2 - 1) * (1 - near)) * 0.75);
-  // No shape leaves its own cell or covers its name.
   const rim = cell.r1.value - (cell.scene.named ? TITLE_BAND - 1 : 0);
-  const x = state.lens.x + dx * spread - frame.x;
-  const y = state.lens.y + dy * spread - frame.y;
+  const baseX = mark.bx - frame.x;
+  const baseY = mark.by - frame.y;
+  const rBase = Math.hypot(baseX, baseY);
+  const aBase = Math.atan2(baseY, baseX);
+  const relX = baseX + mark.ox.value;
+  const relY = baseY + mark.oy.value;
   const edge = mark.ps + 1.5;
-  const r = Math.min(rim * frame.s - edge, Math.max(cell.r0.value * frame.s + edge, Math.hypot(x, y)));
+  // Never pull a boundary mark inward past its own resting position, so clamping is identity at (0, 0).
+  const minR = Math.min(rBase, cell.r0.value * frame.s + edge);
+  const maxR = Math.max(rBase, rim * frame.s - edge);
+  const r = Math.min(maxR, Math.max(minR, Math.hypot(relX, relY)));
   const mid = (cell.a0.value + cell.a1.value) / 2;
-  const half = Math.max(0, (cell.a1.value - cell.a0.value) / 2 - (edge + 1.5) / r);
-  const a = mid + Math.min(half, Math.max(-half, turnTo(mid, Math.atan2(y, x))));
+  const baseHalf = Math.abs(turnTo(mid, aBase));
+  const half = Math.max(baseHalf, (cell.a1.value - cell.a0.value) / 2 - (edge + 1.5) / Math.max(1, r));
+  const a = mid + Math.min(half, Math.max(-half, turnTo(mid, Math.atan2(relY, relX))));
   mark.px = frame.x + Math.cos(a) * r;
   mark.py = frame.y + Math.sin(a) * r;
 }
@@ -730,14 +843,19 @@ export function paintWheel(frame: Frame, state: WheelState, text: CoreText, show
       mark.px = mark.bx = x + Math.cos(mark.a.value) * r;
       mark.py = mark.by = y + Math.sin(mark.a.value) * r;
       const chair = mark.kind === "seat" && mark.scene.chair ? 1.12 : 1;
-      mark.ps = mark.size.value * s * chair * clamp01(mark.show.value) * (1 + 0.22 * mark.hover.value + 0.25 * mark.pick.value);
-      if (visible(mark)) magnify(mark, state, frame);
+      const basePs = mark.size.value * s * chair * clamp01(mark.show.value);
+      const lift = 1 + 0.14 * mark.hover.value + 0.22 * mark.pick.value;
+      mark.ps = basePs * lift + hoverBloomExtra(basePs) * mark.bloom.value;
+      if (Math.abs(mark.ox.value) > 0.01 || Math.abs(mark.oy.value) > 0.01) applyParting(mark, state, frame);
     }
   }
   const strands = strandsOf(frame, state);
-  paintPlates(frame, state, plates, () => paintStrands(frame, strands));
+  const passiveStrands = strands.filter(({ band }) => band.light.value <= 1.05);
+  const activeStrands = strands.filter(({ band }) => band.light.value > 1.05);
+
+  paintPlates(frame, state, plates);
   paintLight(frame, show);
-  paintOnPlates(frame, state, plates, strands);
+  paintCoreGlow(frame, show);
   paintRimText(frame, text.voters, show);
   paintTitles(frame, state);
 
@@ -749,13 +867,21 @@ export function paintWheel(frame: Frame, state: WheelState, text: CoreText, show
       else paintSeat(frame, mark);
     }
   }
-  paintEnds(frame, state, strands);
+  front.sort((a, b) => a.pick.value - b.pick.value || a.hover.value - b.hover.value);
   const few = 1 - smooth(12, 60, state.focus.ties.length);
   for (const mark of front) paintGlow(frame, mark, few);
+  for (const mark of front) paintHaloGlow(frame, mark);
+  // Ties sit above plates, titles, dimmed items and glows so they are never buried.
+  paintStrands(frame, passiveStrands);
+  // Core disc sits crisp above nearby glows and inner-lane casings, while active ties and arrowheads stay on top.
+  paintCore(frame, text, show);
   for (const mark of front) {
-    paintHalo(frame, mark);
+    paintHaloRing(frame, mark);
     if (mark.kind === "body") paintBody(frame, mark, state.past.value, depthOf(state, mark));
     else paintSeat(frame, mark);
+    paintHoverRing(frame, mark);
   }
-  paintCore(frame, text, show);
+  // Hovered/followed ties and all arrowheads sit above every mark so direction is always legible.
+  paintStrands(frame, activeStrands);
+  paintEnds(frame, state, strands);
 }

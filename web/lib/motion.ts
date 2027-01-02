@@ -24,6 +24,8 @@ export const OMEGA = {
   light: 16,
   /** The answer to the pointer. */
   hover: 30,
+  /** Calm hover focus bloom and gentle neighbor parting. */
+  part: 12,
   /** A tie growing from the picked body, and drawing back. */
   tie: 9,
   tieBack: 18,
